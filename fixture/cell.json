@@ -1,0 +1,88 @@
+{
+  "resolution": [
+    1080,
+    760
+  ],
+  "K": [
+    [
+      1000,
+      0,
+      540
+    ],
+    [
+      0,
+      1000,
+      380
+    ],
+    [
+      0,
+      0,
+      1
+    ]
+  ],
+  "tag_m": 0.105,
+  "tags": {
+    "0": [
+      -0.41,
+      -0.31
+    ],
+    "1": [
+      0.41,
+      -0.31
+    ],
+    "2": [
+      0.41,
+      0.31
+    ],
+    "3": [
+      -0.41,
+      0.31
+    ]
+  },
+  "table": [
+    1.65,
+    0.98,
+    0.05
+  ],
+  "voxel_m": 0.006,
+  "objects": [
+    {
+      "id": "Meter",
+      "description": "single light gray benchtop measurement instrument with teal front and dark display, including its upper housing",
+      "bounds": [
+        [
+          -0.198,
+          -0.166,
+          0
+        ],
+        [
+          0.198,
+          0.166,
+          0.278
+        ]
+      ],
+      "check_size_m": [
+        0.396,
+        0.332,
+        0.278
+      ]
+    }
+  ],
+  "robot": {
+    "asset": "test.usda",
+    "xyz": [
+      -0.58,
+      0.12,
+      0
+    ],
+    "rpy": [
+      0,
+      0,
+      0
+    ],
+    "trajectory": "joints.csv"
+  },
+  "holdout": [
+    "view007"
+  ]
+}

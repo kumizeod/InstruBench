@@ -1,0 +1,103 @@
+{
+  "tag_rms_px": {
+    "view000": 0.996376123884065,
+    "view001": 0.6349255558642125,
+    "view002": 0.6160201246464975,
+    "view003": 0.9577025541463493,
+    "view004": 0.803159099566402,
+    "view005": 0.7422938897985609,
+    "view007": 1.1335845785309342
+  },
+  "instruments": {
+    "housingA": {
+      "program": null,
+      "assembly": "assemblyA",
+      "fused_views": [
+        "view000",
+        "view001",
+        "view002",
+        "view003",
+        "view004",
+        "view005"
+      ],
+      "estimated_bounds": [
+        [
+          -0.2139242158031267,
+          -0.18234722163793698,
+          -0.009847245084460096
+        ],
+        [
+          0.21419896167488933,
+          0.1822874524370075,
+          0.2940426840994181
+        ]
+      ],
+      "unsupported_face_fraction_removed": 0.00697757481439909,
+      "depth_holdout": {
+        "view007": {
+          "mask_pixels": 82078,
+          "sensor_valid": 0.9355734788859378,
+          "paired_coverage": 0.9178220716879066,
+          "paired_pixels": 75333,
+          "median_abs_mm": 0.7797479629516602,
+          "p95_abs_mm": 2.571868896484375,
+          "bias_mm": 1.3650771379470825,
+          "within_1mm_fraction": 0.6088168531719167,
+          "review": "inspect calibration or rescan"
+        }
+      },
+      "poorly_seen_face_fraction": 0.3183616581242694,
+      "extents_m": [
+        0.4030695743858814,
+        0.3393768258392811,
+        0.279656944796443
+      ],
+      "xyz": [
+        -0.0003894284015697469,
+        -0.0006588085096801977,
+        0.1389812270306393
+      ],
+      "rpy": null,
+      "views": {
+        "view000": {
+          "iou": 0.9785341241037444,
+          "holdout": false
+        },
+        "view001": {
+          "iou": 0.9791732561251552,
+          "holdout": false
+        },
+        "view002": {
+          "iou": 0.9734158535779575,
+          "holdout": false
+        },
+        "view003": {
+          "iou": 0.983846486086259,
+          "holdout": false
+        },
+        "view004": {
+          "iou": 0.9841251748614062,
+          "holdout": false
+        },
+        "view005": {
+          "iou": 0.9805178398074391,
+          "holdout": false
+        },
+        "view007": {
+          "iou": 0.9777158774373259,
+          "holdout": true
+        }
+      }
+    }
+  },
+  "isaac": "pending",
+  "base_alignment": {},
+  "colliders": 6,
+  "assets_resolved": true,
+  "segmentation": {
+    "model": "gpt-6.3-astra",
+    "objects": [
+      "housingA"
+    ]
+  }
+}

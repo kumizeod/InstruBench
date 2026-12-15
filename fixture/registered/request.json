@@ -1,0 +1,34 @@
+{
+  "objects": [
+    {
+      "id": "Meter",
+      "description": "single light gray benchtop measurement instrument with teal front and dark display, including its upper housing",
+      "bounds": [
+        [
+          -0.198,
+          -0.166,
+          0
+        ],
+        [
+          0.198,
+          0.166,
+          0.278
+        ]
+      ],
+      "check_size_m": [
+        0.396,
+        0.332,
+        0.278
+      ]
+    }
+  ],
+  "views": [
+    "view000",
+    "view001",
+    "view002",
+    "view003",
+    "view004",
+    "view005",
+    "view007"
+  ]
+}

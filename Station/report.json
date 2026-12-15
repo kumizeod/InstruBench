@@ -1,0 +1,72 @@
+{
+  "tag_rms_px": {
+    "view000": 0.996376123884065,
+    "view001": 0.6349255558642125,
+    "view002": 0.6160201246464975,
+    "view003": 0.9577025541463493,
+    "view004": 0.803159099566402,
+    "view005": 0.7422938897985609,
+    "view007": 1.1335845785309342
+  },
+  "instruments": {
+    "Meter": {
+      "poorly_seen_face_fraction": 0.1929391138029965,
+      "extents_m": [
+        0.396,
+        0.332,
+        0.278
+      ],
+      "xyz": [
+        0.0,
+        0.0,
+        0.139
+      ],
+      "rpy": null,
+      "views": {
+        "view000": {
+          "iou": 0.9640675055318868,
+          "holdout": false
+        },
+        "view001": {
+          "iou": 0.9611592796944158,
+          "holdout": false
+        },
+        "view002": {
+          "iou": 0.9618897394603896,
+          "holdout": false
+        },
+        "view003": {
+          "iou": 0.9720122800744695,
+          "holdout": false
+        },
+        "view004": {
+          "iou": 0.9703763424188864,
+          "holdout": false
+        },
+        "view005": {
+          "iou": 0.9547966180680381,
+          "holdout": false
+        },
+        "view007": {
+          "iou": 0.969551456946415,
+          "holdout": true
+        }
+      },
+      "size_error_mm": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "isaac": "pending",
+  "base_alignment": {},
+  "colliders": 6,
+  "assets_resolved": true,
+  "segmentation": {
+    "model": "gpt-6.3-astra",
+    "objects": [
+      "Meter"
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "view004_Meter",
+    "view005_Meter",
+    "view007_Meter"
+  ],
+  "properties": {
+    "view004_Meter": {
+      "type": "array",
+      "items": {
+        "type": "number"
+      }
+    },
+    "view005_Meter": {
+      "type": "array",
+      "items": {
+        "type": "number"
+      }
+    },
+    "view007_Meter": {
+      "type": "array",
+      "items": {
+        "type": "number"
+      }
+    }
+  }
+}

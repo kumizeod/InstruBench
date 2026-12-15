@@ -1,0 +1,26 @@
+{
+  "source": "synthetic, no bottom, no additional registration, analytic dimensions used only for scoring",
+  "size_error_mm": [
+    7.069585561752319,
+    7.3768370151519775,
+    1.6569466590881348
+  ],
+  "truth_to_mesh": {
+    "samples": 50000,
+    "median_mm": 0.1690245066137755,
+    "p95_mm": 0.7646875314141307,
+    "within_1mm": 0.9671
+  },
+  "ledge_to_mesh": {
+    "samples": 3204,
+    "median_mm": 0.18310501404364143,
+    "p95_mm": 0.7448498427039837,
+    "within_1mm": 0.9712858926342073
+  },
+  "mesh_to_truth": {
+    "samples": 50000,
+    "median_mm": 0.17071103759397488,
+    "p95_mm": 0.7076114048491078,
+    "within_1mm": 0.97396
+  }
+}

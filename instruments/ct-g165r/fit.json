@@ -1,0 +1,93 @@
+{
+  "lid_slope": -0.47751080114864297,
+  "hinge_y_mm": 50.044613672819054,
+  "axis_y_mm": -93.43147270411949,
+  "rim_z_mm": 220.82835212349892,
+  "pitch_mm": 38.740781673715134,
+  "mouth_mm": 7.6,
+  "face_to_photo": [
+    [
+      2.4521535750958767,
+      0.09260912160085942,
+      362.0759175418732
+    ],
+    [
+      0.15617134281983547,
+      -2.2253961015458197,
+      230.46749138658
+    ],
+    [
+      0.0006444466409041654,
+      0.00021632257480066008,
+      1.0
+    ]
+  ],
+  "landmark_rms_pixels": {
+    "36": 1.16850459167287,
+    "29": 1.5399200554306485,
+    "32": 1.4417198882667968
+  },
+  "detail_sources": {
+    "view029": {
+      "in_global_fit": false,
+      "positive_depth_fraction": 0.688352217316524,
+      "laplacian_variance": 1171.79833984375,
+      "local_use": "hub top and spacing"
+    },
+    "view030": {
+      "in_global_fit": true,
+      "positive_depth_fraction": 0.7795083632423647,
+      "laplacian_variance": 108.41165924072266,
+      "local_use": "reference"
+    },
+    "view031": {
+      "in_global_fit": false,
+      "positive_depth_fraction": 0.858133461411461,
+      "laplacian_variance": 344.1231994628906,
+      "local_use": "reference"
+    },
+    "view032": {
+      "in_global_fit": true,
+      "positive_depth_fraction": 0.7700925717992864,
+      "laplacian_variance": 254.0561981201172,
+      "local_use": "spacing cross-check"
+    },
+    "view033": {
+      "in_global_fit": false,
+      "positive_depth_fraction": 0.7323946486952685,
+      "laplacian_variance": 137.2352294921875,
+      "local_use": "reference"
+    },
+    "view034": {
+      "in_global_fit": false,
+      "positive_depth_fraction": 0.7524319553924224,
+      "laplacian_variance": 378.5411376953125,
+      "local_use": "reference"
+    },
+    "view035": {
+      "in_global_fit": true,
+      "positive_depth_fraction": 0.8625983374207726,
+      "laplacian_variance": 252.08619689941406,
+      "local_use": "reference"
+    },
+    "view036": {
+      "in_global_fit": false,
+      "positive_depth_fraction": 0.7707691424415823,
+      "laplacian_variance": 858.462158203125,
+      "local_use": "numbered dial and hole positions"
+    },
+    "view037": {
+      "in_global_fit": true,
+      "positive_depth_fraction": 0.7699796934546163,
+      "laplacian_variance": 354.3287353515625,
+      "local_use": "reference"
+    },
+    "view038": {
+      "in_global_fit": true,
+      "positive_depth_fraction": 0.7160784823707268,
+      "laplacian_variance": 210.5350341796875,
+      "local_use": "reference"
+    }
+  },
+  "limits": "All estimates for visualization. Depth of individual holes is not validated."
+}

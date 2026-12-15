@@ -1,0 +1,12 @@
+{
+  "objects": [
+    {
+      "id": "housingA",
+      "description": "Single central two-tier rectangular housing. The lower block has a blue front face, light gray sides, a darker gray rear face and a narrow white upper perimeter ledge. A smaller centered rectangular upper block has a white flat top, blue front and gray sides and rear. The lower front contains a dark rectangular area with four mint-green horizontal lines on the left and three vertically stacked pale rectangles on the right.",
+      "assembly": "assemblyA"
+    }
+  ],
+  "views": [
+    "view007"
+  ]
+}

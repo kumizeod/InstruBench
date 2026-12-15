@@ -1,0 +1,15 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "view007_housingA"
+  ],
+  "properties": {
+    "view007_housingA": {
+      "type": "array",
+      "items": {
+        "type": "number"
+      }
+    }
+  }
+}

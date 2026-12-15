@@ -1,0 +1,27 @@
+{
+  "cameras": 7,
+  "layers": 3,
+  "missing": [],
+  "articulations": [
+    "/World/Arm/Robot/base_mount"
+  ],
+  "joints": [
+    "j1",
+    "j2",
+    "j3"
+  ],
+  "benchmark": {
+    "view007": {
+      "iou": 0.978239572873552,
+      "holdout": true
+    },
+    "synthetic": true,
+    "size_and_position_prior_used": true,
+    "robot_visible_in_inputs": false,
+    "size_error_mm": [
+      -2.1457672305658093e-06,
+      -1.2636184709702292e-05,
+      -2.8610229740877458e-06
+    ]
+  }
+}

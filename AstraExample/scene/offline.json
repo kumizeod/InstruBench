@@ -1,0 +1,13 @@
+{
+  "cameras": 7,
+  "layers": 3,
+  "missing": [],
+  "articulations": [
+    "/World/Arm/Robot/base_mount"
+  ],
+  "joints": [
+    "j1",
+    "j2",
+    "j3"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "robot": {
+    "asset": "robot.usdz",
+    "xyz": [
+      -0.58,
+      0.12,
+      0
+    ],
+    "rpy": [
+      0,
+      0,
+      0
+    ],
+    "trajectory": "joints.csv"
+  },
+  "resolution": [
+    1080,
+    760
+  ],
+  "cameras": [
+    "view000",
+    "view001",
+    "view002",
+    "view003",
+    "view004",
+    "view005",
+    "view007"
+  ],
+  "fps": 30
+}

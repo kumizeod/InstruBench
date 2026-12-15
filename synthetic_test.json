@@ -1,0 +1,38 @@
+{
+  "input": "synthetic analytic depth, 1mm Gaussian noise, 5 percent random dropout, poses shared with generator",
+  "holdout": {
+    "mask_pixels": 81348,
+    "sensor_valid": 0.9440428775138909,
+    "paired_coverage": 0.9252593794561637,
+    "paired_pixels": 75268,
+    "median_abs_mm": 0.7892847061157227,
+    "p95_abs_mm": 2.5625228881835938,
+    "bias_mm": 1.715118646621704,
+    "within_1mm_fraction": 0.6061672955306372,
+    "review": "inspect calibration or rescan"
+  },
+  "initial_offset_mm": [
+    5.0,
+    -4.0,
+    3.0
+  ],
+  "residual_offset_mm": [
+    0.009247952053125126,
+    -0.0033415431418305774,
+    -0.005320118037231095
+  ],
+  "slide_correction_mm": -4.000106242537121,
+  "offline": {
+    "cameras": 7,
+    "layers": 3,
+    "missing": [],
+    "articulations": [
+      "/World/Arm/Robot/base_mount"
+    ],
+    "joints": [
+      "j1",
+      "j2",
+      "j3"
+    ]
+  }
+}
