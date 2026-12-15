@@ -17,6 +17,11 @@ Real2Sim 仪器重建工作台。支持 RGB-D 采集、相机配准、几何重�
 - [OpenUSD 入口](robot/sr5_rg75/usd/xMateSR5_RG75/xMateSR5_RG75.usda) · 在 Isaac Sim 中选择 `Physics` 变体 `physx`。
 - [URDF 入口](robot/sr5_rg75/urdf/xMateSR5_RG75.urdf) · 网格依赖同级资产目录 `sr5/` 和 `rg75/`。
 
+## Consumables
+
+- [Solarbio YA1030 离心管](consumables/centrifuge_tube_YA1030/) · `YA1030.usdc`
+- [离心管架](consumables/tube_rack/) · `TubeRack.usda`
+
 ## 本地预览
 
 Windows 安装 Python 3.11，运行 Install.cmd 后双击 Start.cmd。也可以在独立的 Python 3.11 环境中运行以下命令。

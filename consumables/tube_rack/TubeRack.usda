@@ -1,0 +1,488 @@
+#usda 1.0
+(
+    customLayerData = {
+        dictionary dimensionsM = {
+            double baseThickness = 0.005
+            double innerDiameter = 0.018
+            double outerDiameter = 0.028
+            double totalHeight = 0.04999999999999993
+            double wallHeight = 0.04499999999999993
+        }
+        double3 originalWorldTranslateM = (0.3, 0.3, 0.8)
+        string source = "CT_G165R_YA1030 loading fixture / TubeRack"
+    }
+    defaultPrim = "TubeRack"
+    metersPerUnit = 1
+    timeCodesPerSecond = 60
+    upAxis = "Z"
+)
+
+def Xform "TubeRack" (
+    customData = {
+        string doc = "Standalone centrifuge tube rack. Local origin at bottom center; original scene pose translate=(0.300, 0.300, 0.800) m."
+    }
+)
+{
+    def Cube "Base" (
+        prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI"]
+    )
+    {
+        custom float physxCollision:contactOffset = 0.0001
+        custom float physxCollision:restOffset = 0
+        color3f[] primvars:displayColor = [(0.62, 0.66, 0.72)]
+        double size = 1
+        float xformOp:rotateZ = 0
+        float3 xformOp:scale = (0.028, 0.028, 0.005)
+        double3 xformOp:translate = (0, 0, 0.0025)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+    }
+
+    def Cube "Wall_00" (
+        prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI"]
+    )
+    {
+        custom float physxCollision:contactOffset = 0.0001
+        custom float physxCollision:restOffset = 0
+        color3f[] primvars:displayColor = [(0.62, 0.66, 0.72)]
+        double size = 1
+        float xformOp:rotateZ = 0
+        float3 xformOp:scale = (0.005, 0.0027577593, 0.045)
+        double3 xformOp:translate = (0.0115, 0, 0.027499999999999965)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+    }
+
+    def Cube "Wall_01" (
+        prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI"]
+    )
+    {
+        custom float physxCollision:contactOffset = 0.0001
+        custom float physxCollision:restOffset = 0
+        color3f[] primvars:displayColor = [(0.62, 0.66, 0.72)]
+        double size = 1
+        float xformOp:rotateZ = 11.25
+        float3 xformOp:scale = (0.005, 0.0027577593, 0.045)
+        double3 xformOp:translate = (0.01127903072463715, 0.002243538703185475, 0.027499999999999965)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+    }
+
+    def Cube "Wall_02" (
+        prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI"]
+    )
+    {
+        custom float physxCollision:contactOffset = 0.0001
+        custom float physxCollision:restOffset = 0
+        color3f[] primvars:displayColor = [(0.62, 0.66, 0.72)]
+        double size = 1
+        float xformOp:rotateZ = 22.5
+        float3 xformOp:scale = (0.005, 0.0027577593, 0.045)
+        double3 xformOp:translate = (0.010624614623879798, 0.004400859472198532, 0.027499999999999965)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+    }
+
+    def Cube "Wall_03" (
+        prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI"]
+    )
+    {
+        custom float physxCollision:contactOffset = 0.0001
+        custom float physxCollision:restOffset = 0
+        color3f[] primvars:displayColor = [(0.62, 0.66, 0.72)]
+        double size = 1
+        float xformOp:rotateZ = 33.75
+        float3 xformOp:scale = (0.005, 0.0027577593, 0.045)
+        double3 xformOp:translate = (0.00956190054147927, 0.006389057679725425, 0.027499999999999965)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+    }
+
+    def Cube "Wall_04" (
+        prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI"]
+    )
+    {
+        custom float physxCollision:contactOffset = 0.0001
+        custom float physxCollision:restOffset = 0
+        color3f[] primvars:displayColor = [(0.62, 0.66, 0.72)]
+        double size = 1
+        float xformOp:rotateZ = 45
+        float3 xformOp:scale = (0.005, 0.0027577593, 0.045)
+        double3 xformOp:translate = (0.008131727983645297, 0.008131727983645295, 0.027499999999999965)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+    }
+
+    def Cube "Wall_05" (
+        prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI"]
+    )
+    {
+        custom float physxCollision:contactOffset = 0.0001
+        custom float physxCollision:restOffset = 0
+        color3f[] primvars:displayColor = [(0.62, 0.66, 0.72)]
+        double size = 1
+        float xformOp:rotateZ = 56.25
+        float3 xformOp:scale = (0.005, 0.0027577593, 0.045)
+        double3 xformOp:translate = (0.006389057679725426, 0.00956190054147927, 0.027499999999999965)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+    }
+
+    def Cube "Wall_06" (
+        prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI"]
+    )
+    {
+        custom float physxCollision:contactOffset = 0.0001
+        custom float physxCollision:restOffset = 0
+        color3f[] primvars:displayColor = [(0.62, 0.66, 0.72)]
+        double size = 1
+        float xformOp:rotateZ = 67.5
+        float3 xformOp:scale = (0.005, 0.0027577593, 0.045)
+        double3 xformOp:translate = (0.004400859472198533, 0.010624614623879798, 0.027499999999999965)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+    }
+
+    def Cube "Wall_07" (
+        prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI"]
+    )
+    {
+        custom float physxCollision:contactOffset = 0.0001
+        custom float physxCollision:restOffset = 0
+        color3f[] primvars:displayColor = [(0.62, 0.66, 0.72)]
+        double size = 1
+        float xformOp:rotateZ = 78.75
+        float3 xformOp:scale = (0.005, 0.0027577593, 0.045)
+        double3 xformOp:translate = (0.0022435387031854758, 0.01127903072463715, 0.027499999999999965)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+    }
+
+    def Cube "Wall_08" (
+        prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI"]
+    )
+    {
+        custom float physxCollision:contactOffset = 0.0001
+        custom float physxCollision:restOffset = 0
+        color3f[] primvars:displayColor = [(0.62, 0.66, 0.72)]
+        double size = 1
+        float xformOp:rotateZ = 90
+        float3 xformOp:scale = (0.005, 0.0027577593, 0.045)
+        double3 xformOp:translate = (7.041719095097281e-19, 0.0115, 0.027499999999999965)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+    }
+
+    def Cube "Wall_09" (
+        prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI"]
+    )
+    {
+        custom float physxCollision:contactOffset = 0.0001
+        custom float physxCollision:restOffset = 0
+        color3f[] primvars:displayColor = [(0.62, 0.66, 0.72)]
+        double size = 1
+        float xformOp:rotateZ = 101.25
+        float3 xformOp:scale = (0.005, 0.0027577593, 0.045)
+        double3 xformOp:translate = (-0.002243538703185474, 0.01127903072463715, 0.027499999999999965)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+    }
+
+    def Cube "Wall_10" (
+        prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI"]
+    )
+    {
+        custom float physxCollision:contactOffset = 0.0001
+        custom float physxCollision:restOffset = 0
+        color3f[] primvars:displayColor = [(0.62, 0.66, 0.72)]
+        double size = 1
+        float xformOp:rotateZ = 112.5
+        float3 xformOp:scale = (0.005, 0.0027577593, 0.045)
+        double3 xformOp:translate = (-0.004400859472198532, 0.010624614623879798, 0.027499999999999965)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+    }
+
+    def Cube "Wall_11" (
+        prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI"]
+    )
+    {
+        custom float physxCollision:contactOffset = 0.0001
+        custom float physxCollision:restOffset = 0
+        color3f[] primvars:displayColor = [(0.62, 0.66, 0.72)]
+        double size = 1
+        float xformOp:rotateZ = 123.75
+        float3 xformOp:scale = (0.005, 0.0027577593, 0.045)
+        double3 xformOp:translate = (-0.006389057679725423, 0.009561900541479273, 0.027499999999999965)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+    }
+
+    def Cube "Wall_12" (
+        prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI"]
+    )
+    {
+        custom float physxCollision:contactOffset = 0.0001
+        custom float physxCollision:restOffset = 0
+        color3f[] primvars:displayColor = [(0.62, 0.66, 0.72)]
+        double size = 1
+        float xformOp:rotateZ = 135
+        float3 xformOp:scale = (0.005, 0.0027577593, 0.045)
+        double3 xformOp:translate = (-0.008131727983645295, 0.008131727983645297, 0.027499999999999965)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+    }
+
+    def Cube "Wall_13" (
+        prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI"]
+    )
+    {
+        custom float physxCollision:contactOffset = 0.0001
+        custom float physxCollision:restOffset = 0
+        color3f[] primvars:displayColor = [(0.62, 0.66, 0.72)]
+        double size = 1
+        float xformOp:rotateZ = 146.25
+        float3 xformOp:scale = (0.005, 0.0027577593, 0.045)
+        double3 xformOp:translate = (-0.009561900541479271, 0.006389057679725425, 0.027499999999999965)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+    }
+
+    def Cube "Wall_14" (
+        prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI"]
+    )
+    {
+        custom float physxCollision:contactOffset = 0.0001
+        custom float physxCollision:restOffset = 0
+        color3f[] primvars:displayColor = [(0.62, 0.66, 0.72)]
+        double size = 1
+        float xformOp:rotateZ = 157.5
+        float3 xformOp:scale = (0.005, 0.0027577593, 0.045)
+        double3 xformOp:translate = (-0.010624614623879798, 0.004400859472198534, 0.027499999999999965)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+    }
+
+    def Cube "Wall_15" (
+        prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI"]
+    )
+    {
+        custom float physxCollision:contactOffset = 0.0001
+        custom float physxCollision:restOffset = 0
+        color3f[] primvars:displayColor = [(0.62, 0.66, 0.72)]
+        double size = 1
+        float xformOp:rotateZ = 168.75
+        float3 xformOp:scale = (0.005, 0.0027577593, 0.045)
+        double3 xformOp:translate = (-0.01127903072463715, 0.002243538703185479, 0.027499999999999965)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+    }
+
+    def Cube "Wall_16" (
+        prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI"]
+    )
+    {
+        custom float physxCollision:contactOffset = 0.0001
+        custom float physxCollision:restOffset = 0
+        color3f[] primvars:displayColor = [(0.62, 0.66, 0.72)]
+        double size = 1
+        float xformOp:rotateZ = 180
+        float3 xformOp:scale = (0.005, 0.0027577593, 0.045)
+        double3 xformOp:translate = (-0.0115, 1.4083438190194562e-18, 0.027499999999999965)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+    }
+
+    def Cube "Wall_17" (
+        prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI"]
+    )
+    {
+        custom float physxCollision:contactOffset = 0.0001
+        custom float physxCollision:restOffset = 0
+        color3f[] primvars:displayColor = [(0.62, 0.66, 0.72)]
+        double size = 1
+        float xformOp:rotateZ = 191.25
+        float3 xformOp:scale = (0.005, 0.0027577593, 0.045)
+        double3 xformOp:translate = (-0.01127903072463715, -0.002243538703185476, 0.027499999999999965)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+    }
+
+    def Cube "Wall_18" (
+        prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI"]
+    )
+    {
+        custom float physxCollision:contactOffset = 0.0001
+        custom float physxCollision:restOffset = 0
+        color3f[] primvars:displayColor = [(0.62, 0.66, 0.72)]
+        double size = 1
+        float xformOp:rotateZ = 202.5
+        float3 xformOp:scale = (0.005, 0.0027577593, 0.045)
+        double3 xformOp:translate = (-0.010624614623879798, -0.004400859472198531, 0.027499999999999965)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+    }
+
+    def Cube "Wall_19" (
+        prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI"]
+    )
+    {
+        custom float physxCollision:contactOffset = 0.0001
+        custom float physxCollision:restOffset = 0
+        color3f[] primvars:displayColor = [(0.62, 0.66, 0.72)]
+        double size = 1
+        float xformOp:rotateZ = 213.75
+        float3 xformOp:scale = (0.005, 0.0027577593, 0.045)
+        double3 xformOp:translate = (-0.009561900541479273, -0.006389057679725423, 0.027499999999999965)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+    }
+
+    def Cube "Wall_20" (
+        prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI"]
+    )
+    {
+        custom float physxCollision:contactOffset = 0.0001
+        custom float physxCollision:restOffset = 0
+        color3f[] primvars:displayColor = [(0.62, 0.66, 0.72)]
+        double size = 1
+        float xformOp:rotateZ = 225
+        float3 xformOp:scale = (0.005, 0.0027577593, 0.045)
+        double3 xformOp:translate = (-0.008131727983645299, -0.008131727983645295, 0.027499999999999965)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+    }
+
+    def Cube "Wall_21" (
+        prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI"]
+    )
+    {
+        custom float physxCollision:contactOffset = 0.0001
+        custom float physxCollision:restOffset = 0
+        color3f[] primvars:displayColor = [(0.62, 0.66, 0.72)]
+        double size = 1
+        float xformOp:rotateZ = 236.25
+        float3 xformOp:scale = (0.005, 0.0027577593, 0.045)
+        double3 xformOp:translate = (-0.006389057679725425, -0.00956190054147927, 0.027499999999999965)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+    }
+
+    def Cube "Wall_22" (
+        prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI"]
+    )
+    {
+        custom float physxCollision:contactOffset = 0.0001
+        custom float physxCollision:restOffset = 0
+        color3f[] primvars:displayColor = [(0.62, 0.66, 0.72)]
+        double size = 1
+        float xformOp:rotateZ = 247.5
+        float3 xformOp:scale = (0.005, 0.0027577593, 0.045)
+        double3 xformOp:translate = (-0.004400859472198539, -0.010624614623879794, 0.027499999999999965)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+    }
+
+    def Cube "Wall_23" (
+        prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI"]
+    )
+    {
+        custom float physxCollision:contactOffset = 0.0001
+        custom float physxCollision:restOffset = 0
+        color3f[] primvars:displayColor = [(0.62, 0.66, 0.72)]
+        double size = 1
+        float xformOp:rotateZ = 258.75
+        float3 xformOp:scale = (0.005, 0.0027577593, 0.045)
+        double3 xformOp:translate = (-0.0022435387031854797, -0.011279030724637148, 0.027499999999999965)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+    }
+
+    def Cube "Wall_24" (
+        prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI"]
+    )
+    {
+        custom float physxCollision:contactOffset = 0.0001
+        custom float physxCollision:restOffset = 0
+        color3f[] primvars:displayColor = [(0.62, 0.66, 0.72)]
+        double size = 1
+        float xformOp:rotateZ = 270
+        float3 xformOp:scale = (0.005, 0.0027577593, 0.045)
+        double3 xformOp:translate = (-2.1125157285291842e-18, -0.0115, 0.027499999999999965)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+    }
+
+    def Cube "Wall_25" (
+        prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI"]
+    )
+    {
+        custom float physxCollision:contactOffset = 0.0001
+        custom float physxCollision:restOffset = 0
+        color3f[] primvars:displayColor = [(0.62, 0.66, 0.72)]
+        double size = 1
+        float xformOp:rotateZ = 281.25
+        float3 xformOp:scale = (0.005, 0.0027577593, 0.045)
+        double3 xformOp:translate = (0.0022435387031854753, -0.01127903072463715, 0.027499999999999965)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+    }
+
+    def Cube "Wall_26" (
+        prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI"]
+    )
+    {
+        custom float physxCollision:contactOffset = 0.0001
+        custom float physxCollision:restOffset = 0
+        color3f[] primvars:displayColor = [(0.62, 0.66, 0.72)]
+        double size = 1
+        float xformOp:rotateZ = 292.5
+        float3 xformOp:scale = (0.005, 0.0027577593, 0.045)
+        double3 xformOp:translate = (0.004400859472198535, -0.010624614623879796, 0.027499999999999965)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+    }
+
+    def Cube "Wall_27" (
+        prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI"]
+    )
+    {
+        custom float physxCollision:contactOffset = 0.0001
+        custom float physxCollision:restOffset = 0
+        color3f[] primvars:displayColor = [(0.62, 0.66, 0.72)]
+        double size = 1
+        float xformOp:rotateZ = 303.75
+        float3 xformOp:scale = (0.005, 0.0027577593, 0.045)
+        double3 xformOp:translate = (0.006389057679725421, -0.009561900541479273, 0.027499999999999965)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+    }
+
+    def Cube "Wall_28" (
+        prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI"]
+    )
+    {
+        custom float physxCollision:contactOffset = 0.0001
+        custom float physxCollision:restOffset = 0
+        color3f[] primvars:displayColor = [(0.62, 0.66, 0.72)]
+        double size = 1
+        float xformOp:rotateZ = 315
+        float3 xformOp:scale = (0.005, 0.0027577593, 0.045)
+        double3 xformOp:translate = (0.008131727983645294, -0.008131727983645299, 0.027499999999999965)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+    }
+
+    def Cube "Wall_29" (
+        prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI"]
+    )
+    {
+        custom float physxCollision:contactOffset = 0.0001
+        custom float physxCollision:restOffset = 0
+        color3f[] primvars:displayColor = [(0.62, 0.66, 0.72)]
+        double size = 1
+        float xformOp:rotateZ = 326.25
+        float3 xformOp:scale = (0.005, 0.0027577593, 0.045)
+        double3 xformOp:translate = (0.00956190054147927, -0.006389057679725425, 0.027499999999999965)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+    }
+
+    def Cube "Wall_30" (
+        prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI"]
+    )
+    {
+        custom float physxCollision:contactOffset = 0.0001
+        custom float physxCollision:restOffset = 0
+        color3f[] primvars:displayColor = [(0.62, 0.66, 0.72)]
+        double size = 1
+        float xformOp:rotateZ = 337.5
+        float3 xformOp:scale = (0.005, 0.0027577593, 0.045)
+        double3 xformOp:translate = (0.010624614623879794, -0.00440085947219854, 0.027499999999999965)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+    }
+
+    def Cube "Wall_31" (
+        prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI"]
+    )
+    {
+        custom float physxCollision:contactOffset = 0.0001
+        custom float physxCollision:restOffset = 0
+        color3f[] primvars:displayColor = [(0.62, 0.66, 0.72)]
+        double size = 1
+        float xformOp:rotateZ = 348.75
+        float3 xformOp:scale = (0.005, 0.0027577593, 0.045)
+        double3 xformOp:translate = (0.011279030724637148, -0.00224353870318548, 0.027499999999999965)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:rotateZ", "xformOp:scale"]
+    }
+}
+
