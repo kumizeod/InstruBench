@@ -1,0 +1,41 @@
+{
+  "repository": "https://github.com/fiveages-sim/robot-descriptions-common",
+  "revision": "3464e5484c737af8c8f5b733538c6422d3d9fba7",
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "5d91685476495d893e8ce752a071e87095a7b841fc368fe3c960c37ba738fd0d",
+      "bytes": 11343
+    },
+    {
+      "path": "gripper/jodell_description/README.md",
+      "sha256": "e9012c8d7d16fc69f0dcb68ec3e367d69075ed7c9228b3e1918870e8f6338fbc",
+      "bytes": 1386
+    },
+    {
+      "path": "gripper/jodell_description/xacro/RG75-300.xacro",
+      "sha256": "3bb3fcc4db27fe39662907d45db203803c128d95d489f84fa6a46a4205a0e871",
+      "bytes": 22207
+    },
+    {
+      "path": "gripper/jodell_description/meshes/RG75/base.glb",
+      "sha256": "437a768845edafc8c0d8d24077a116c0b86b9aaff9345c94ef97f4d9aef37f5d",
+      "bytes": 1419540
+    },
+    {
+      "path": "gripper/jodell_description/meshes/RG75/finger.glb",
+      "sha256": "633dcdae30591254af92f8e18c5abdd1174465f5ed4a9c481fa384d6f642678e",
+      "bytes": 33188
+    },
+    {
+      "path": "gripper/jodell_description/meshes/RG75/finger_support.glb",
+      "sha256": "b9528ad49786ab896402252d980514d50bd9f9dcbe77492d3d39e5812c9bf471",
+      "bytes": 27668
+    },
+    {
+      "path": "gripper/jodell_description/meshes/RG75/pad_fiveages.glb",
+      "sha256": "90199ef05bc13517d891ffdc1d4a6b7d2b26db52ebc585f3e3a839bb6ad98f45",
+      "bytes": 179260
+    }
+  ]
+}

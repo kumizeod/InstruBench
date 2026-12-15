@@ -1,0 +1,21 @@
+{
+  "description": "2026-11-29 用户确认：外露长40mm、指端宽18mm、厚12mm；根部与斜肩沿用照片拟合，非厂家CAD",
+  "exposed_length_mm": 40.0,
+  "length_mm": 40.0,
+  "face_width_mm": 18.0,
+  "root_thickness_mm": 16.0,
+  "tip_thickness_mm": 12.0,
+  "root_length_mm": 10.0,
+  "shoulder_end_mm": 18.0,
+  "tip_chamfer_mm": 0.6,
+  "closed_clearance_mm": 0.5,
+  "mount_overlap_mm": 7.0,
+  "density_kg_m3": 2700.0,
+  "rgba": [
+    0.035,
+    0.038,
+    0.042,
+    1.0
+  ],
+  "estimated_mass_per_finger_kg": 0.026032104
+}

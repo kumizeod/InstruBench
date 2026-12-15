@@ -10,6 +10,13 @@ Real2Sim 仪器重建工作台。支持 RGB-D 采集、相机配准、几何重�
 
 下载整个模型目录后打开 lab.usda，保持相邻 PNG 的相对路径。也可单独下载 model.glb。USD 以米为单位，Z 轴向上。模型包含 61 组网格，保留实拍转子、屏幕和警示贴，公开版已去除现场背景和设备铭牌信息。外壳为拟合曲面，底面、孔深和部分内腔含估算。仅供静态外观展示，未做物理或毫米级验收。
 
+## Robot
+
+[珞石 xMate SR5 + 钧舵 RG75-300](robot/README.md) 包含六轴机械臂、双指夹爪和直指模型。请保留整个 `robot/` 目录以解析相对路径。
+
+- [OpenUSD 入口](robot/sr5_rg75/usd/xMateSR5_RG75/xMateSR5_RG75.usda) · 在 Isaac Sim 中选择 `Physics` 变体 `physx`。
+- [URDF 入口](robot/sr5_rg75/urdf/xMateSR5_RG75.urdf) · 网格依赖同级资产目录 `sr5/` 和 `rg75/`。
+
 ## 本地预览
 
 Windows 安装 Python 3.11，运行 Install.cmd 后双击 Start.cmd。也可以在独立的 Python 3.11 环境中运行以下命令。

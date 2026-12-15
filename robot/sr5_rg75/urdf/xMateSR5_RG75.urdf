@@ -1,0 +1,381 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="xMateSR5_RG75">
+  <material name="black">
+    <color rgba="0.0 0.0 0.0 1.0" />
+  </material>
+  <material name="blue">
+    <color rgba="0.0 0.0 0.8 1.0" />
+  </material>
+  <material name="green">
+    <color rgba="0.0 0.8 0.0 1.0" />
+  </material>
+  <material name="grey">
+    <color rgba="0.2 0.2 0.2 1.0" />
+  </material>
+  <material name="orange">
+    <color rgba="1.0 0.423529411765 0.0392156862745 1.0" />
+  </material>
+  <material name="brown">
+    <color rgba="0.870588235294 0.811764705882 0.764705882353 1.0" />
+  </material>
+  <material name="red">
+    <color rgba="0.8 0.0 0.0 1.0" />
+  </material>
+  <material name="white">
+    <color rgba="1.0 1.0 1.0 1.0" />
+  </material>
+  <material name="Beige">
+    <color rgba="1.0 0.784 0.5765 1.0" />
+  </material>
+  <link name="xMateSR5_base">
+    <visual>
+      <geometry>
+        <mesh filename="../../sr5/source/rokae_description/meshes/xMateSR5/visual/xMateSR5_base.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0.0 0.0 0.0" />
+      <material name="white" />
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="../../sr5/source/rokae_description/meshes/xMateSR5/collision/xMateSR5_base.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0.0 0.0 0.0" />
+    </collision>
+    <inertial>
+      <mass value="3.5" />
+      <origin rpy="0 0 0" xyz="-0.02 0.01 0.05" />
+      <inertia ixx="0.018" ixy="0" ixz="0" iyy="0.017" iyz="0" izz="0.012" />
+    </inertial>
+  </link>
+  <joint name="joint1" type="revolute">
+    <parent link="xMateSR5_base" />
+    <child link="xMateSR5_link1" />
+    <limit effort="113" lower="-6.2832" upper="6.2832" velocity="3.141592653589793" />
+    <axis xyz="0 0 1" />
+    <origin rpy="0 0 0" xyz="0.0 0.0 0.328" />
+  </joint>
+  <link name="xMateSR5_link1">
+    <visual>
+      <geometry>
+        <mesh filename="../../sr5/source/rokae_description/meshes/xMateSR5/visual/xMateSR5_link1.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <material name="white" />
+    </visual>
+    <inertial>
+      <mass value="3.167" />
+      <inertia ixx="0.03116799" ixy="-0.00000065" ixz="-0.00000427" iyy="0.03071271" iyz="-0.00223656" izz="0.00587740" />
+      <origin rpy="0 0 0" xyz="1.1e-05 -0.007992 0.23584200000000002" />
+    </inertial>
+    <collision>
+      <geometry>
+        <mesh filename="../../sr5/source/rokae_description/meshes/xMateSR5/collision/xMateSR5_link1.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  </link>
+  <joint name="joint2" type="revolute">
+    <parent link="xMateSR5_link1" />
+    <child link="xMateSR5_link2" />
+    <limit effort="113" lower="-2.7925" upper="2.618" velocity="3.141592653589793" />
+    <axis xyz="0 1 0" />
+    <origin rpy="0 0 0" xyz="0.0 0.0 0.0" />
+  </joint>
+  <link name="xMateSR5_link2">
+    <visual>
+      <geometry>
+        <mesh filename="../../sr5/source/rokae_description/meshes/xMateSR5/visual/xMateSR5_link2.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0.0" />
+      <material name="white" />
+    </visual>
+    <inertial>
+      <mass value="4.291" />
+      <inertia ixx="0.14042515" ixy="0.00039009" ixz="0.01494819" iyy="0.14040198" iyz="-0.00255277" izz="0.01264775" />
+      <origin rpy="0 0 0" xyz="0.016666 -0.069301 0.184671" />
+    </inertial>
+    <collision>
+      <geometry>
+        <mesh filename="../../sr5/source/rokae_description/meshes/xMateSR5/collision/xMateSR5_link2.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0.0" />
+    </collision>
+  </link>
+  <joint name="joint3" type="revolute">
+    <parent link="xMateSR5_link2" />
+    <child link="xMateSR5_link3" />
+    <limit effort="70" lower="-2.9671" upper="2.4435" velocity="3.141592653589793" />
+    <axis xyz="0 -1 0" />
+    <origin rpy="0 0 0" xyz="0.05 0.0 0.4" />
+  </joint>
+  <link name="xMateSR5_link3">
+    <visual>
+      <geometry>
+        <mesh filename="../../sr5/source/rokae_description/meshes/xMateSR5/visual/xMateSR5_link3.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <material name="white" />
+    </visual>
+    <inertial>
+      <mass value="2.018" />
+      <inertia ixx="0.02103842" ixy="-0.00048390" ixz="0.00402665" iyy="0.02167667" iyz="-0.00170490" izz="0.00429357" />
+      <origin rpy="0 0 0" xyz="0.0249 0.009986 0.08373900000000001" />
+    </inertial>
+    <collision>
+      <geometry>
+        <mesh filename="../../sr5/source/rokae_description/meshes/xMateSR5/collision/xMateSR5_link3.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  </link>
+  <joint name="joint4" type="revolute">
+    <parent link="xMateSR5_link3" />
+    <child link="xMateSR5_link4" />
+    <limit effort="25" lower="-6.2832" upper="6.2832" velocity="3.141592653589793" />
+    <axis xyz="0 0 1" />
+    <origin rpy="0 0 0" xyz="-0.05 0.0 0.4" />
+  </joint>
+  <link name="xMateSR5_link4">
+    <visual>
+      <geometry>
+        <mesh filename="../../sr5/source/rokae_description/meshes/xMateSR5/visual/xMateSR5_link4.stl" scale=".001 0.001 0.001" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0.0 0.0 0.0" />
+      <material name="white" />
+    </visual>
+    <inertial>
+      <mass value="2.005" />
+      <inertia ixx="0.01325119" ixy="0.00000061" ixz="0.00000278" iyy="0.01255684" iyz="-0.00115731" izz="0.00274485" />
+      <origin rpy="0 0 0" xyz="6.6e-05 -0.008515 -0.068865" />
+    </inertial>
+    <collision>
+      <geometry>
+        <mesh filename="../../sr5/source/rokae_description/meshes/xMateSR5/collision/xMateSR5_link4.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0.0 0.0 0.0" />
+    </collision>
+  </link>
+  <joint name="joint5" type="revolute">
+    <parent link="xMateSR5_link4" />
+    <child link="xMateSR5_link5" />
+    <limit effort="25" lower="-6.2832" upper="6.2832" velocity="3.141592653589793" />
+    <axis xyz="0 -1 0" />
+    <origin rpy="0 0 0" xyz="0.0 0.136 0.0" />
+  </joint>
+  <link name="xMateSR5_link5">
+    <visual>
+      <geometry>
+        <mesh filename="../../sr5/source/rokae_description/meshes/xMateSR5/visual/xMateSR5_link5.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+      <material name="white" />
+    </visual>
+    <inertial>
+      <mass value="1.507" />
+      <inertia ixx="0.00503262" ixy="-0.00000608" ixz="-0.00000129" iyy="0.00261442" iyz="-0.00033165" izz="0.00394480" />
+      <origin rpy="0 0 0" xyz="3e-06 0.029172999999999998 0.007019" />
+    </inertial>
+    <collision>
+      <geometry>
+        <mesh filename="../../sr5/source/rokae_description/meshes/xMateSR5/collision/xMateSR5_link5.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0 0 0" />
+    </collision>
+  </link>
+  <joint name="joint6" type="revolute">
+    <parent link="xMateSR5_link5" />
+    <child link="xMateSR5_link6" />
+    <limit effort="19" lower="-6.2832" upper="6.2832" velocity="3.141592653589793" />
+    <axis xyz="0 0 1" />
+    <origin rpy="0.0 0.0 0" xyz="0.0 0.0 0.1035" />
+  </joint>
+  <link name="xMateSR5_link6">
+    <visual>
+      <geometry>
+        <mesh filename="../../sr5/source/rokae_description/meshes/xMateSR5/visual/xMateSR5_link6.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0.0 0.0 0.0" />
+      <material name="white" />
+    </visual>
+    <inertial>
+      <mass value="0.634" />
+      <inertia ixx="0.00099702" ixy="-0.00000138" ixz="0.00000090" iyy="0.00100253" iyz="0.00000158" izz="0.00044795" />
+      <origin rpy="0 0 0" xyz="7.3e-05 7.9e-05 -0.044853000000000004" />
+    </inertial>
+    <collision>
+      <geometry>
+        <mesh filename="../../sr5/source/rokae_description/meshes/xMateSR5/collision/xMateSR5_link6.stl" scale="0.001 0.001 0.001" />
+      </geometry>
+      <origin rpy="0 0 0" xyz="0.0 0.0 0.0" />
+    </collision>
+  </link>
+  <link name="rg75_gripper_base">
+    <inertial>
+      <origin xyz="2.54466221427663E-08 -7.0698058304508E-05 0.0686943290848626" />
+      <mass value="1.414350609278224" />
+      <inertia ixx="0.0017728181735860023" ixy="1.5739359030067351e-09" ixz="-1.3747499108106555e-09" iyy="0.001542391875336702" iyz="-1.4339976846329896e-06" izz="0.0010683353915236036" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="../../rg75/meshes/base/base.obj" />
+      </geometry>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="../../rg75/meshes/base/base.obj" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="rg75_left_finger">
+    <inertial>
+      <origin xyz="-0.00622314924233969 -0.0138600974249246 -0.000918462021462396" />
+      <mass value="0.04282460004254461" />
+      <inertia ixx="1.0411356794170812e-05" ixy="3.6445251538949283e-07" ixz="7.625816586761984e-07" iyy="5.3594051936108204e-06" iyz="-4.004165516749284e-07" izz="7.965763853719037e-06" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="../../rg75/meshes/finger/finger.obj" />
+      </geometry>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="../../rg75/meshes/finger/finger.obj" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="rg75_gripper_joint" type="prismatic">
+    <origin xyz="0.01475 0.005263 0.13525" />
+    <parent link="rg75_gripper_base" />
+    <child link="rg75_left_finger" />
+    <axis xyz="0 1 0" />
+    <limit lower="0" upper="0.0375" effort="300" velocity="0.075" />
+  </joint>
+  <link name="rg75_right_finger">
+    <inertial>
+      <origin xyz="0.00622319002372818 -0.00413996361274716 -0.000668369659342583" />
+      <mass value="0.04282479067923155" />
+      <inertia ixx="1.0411392412870995e-05" ixy="3.6445633292737636e-07" ixz="-7.625818000875274e-07" iyy="5.359447721067613e-06" iyz="4.0041811458776984e-07" izz="7.965776808041805e-06" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="../../rg75/meshes/finger/finger.obj" />
+      </geometry>
+      <origin rpy="0 0 3.141592653589793" />
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="../../rg75/meshes/finger/finger.obj" />
+      </geometry>
+      <origin rpy="0 0 3.141592653589793" />
+    </collision>
+  </link>
+  <joint name="rg75_right_finger_joint" type="prismatic">
+    <origin xyz="-0.01475 -0.005263 0.13525" />
+    <parent link="rg75_gripper_base" />
+    <child link="rg75_right_finger" />
+    <axis xyz="0 -1 0" />
+    <limit lower="0" upper="0.0375" effort="300" velocity="0.075" />
+  </joint>
+  <link name="rg75_left_finger_pad">
+    <inertial>
+      <origin xyz="0 0.006 0.02" />
+      <mass value="0.026032104" />
+      <inertia ixx="4.0262987520000004e-06" iyy="4.173814008e-06" izz="1.25821836e-06" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="../../rg75/photo_fingers/straight_finger.obj" />
+      </geometry>
+      <material name="photo_finger_black">
+        <color rgba="0.035 0.038 0.042 1.0" />
+      </material>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="../../rg75/photo_fingers/collision_0.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="../../rg75/photo_fingers/collision_1.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="../../rg75/photo_fingers/collision_2.obj" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="rg75_right_finger_pad">
+    <inertial>
+      <origin xyz="0 0.006 0.02" />
+      <mass value="0.026032104" />
+      <inertia ixx="4.0262987520000004e-06" iyy="4.173814008e-06" izz="1.25821836e-06" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <geometry>
+        <mesh filename="../../rg75/photo_fingers/straight_finger.obj" />
+      </geometry>
+      <material name="photo_finger_black">
+        <color rgba="0.035 0.038 0.042 1.0" />
+      </material>
+    </visual>
+    <collision>
+      <geometry>
+        <mesh filename="../../rg75/photo_fingers/collision_0.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="../../rg75/photo_fingers/collision_1.obj" />
+      </geometry>
+    </collision>
+    <collision>
+      <geometry>
+        <mesh filename="../../rg75/photo_fingers/collision_2.obj" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="rg75_left_finger_pad_joint" type="fixed">
+    <origin xyz="-0.01475 -0.005013 -0.007" rpy="0 0 0" />
+    <parent link="rg75_left_finger" />
+    <child link="rg75_left_finger_pad" />
+  </joint>
+  <joint name="rg75_right_finger_pad_joint" type="fixed">
+    <origin xyz="0.01475 0.005013 -0.007" rpy="0 0 3.141592653589793" />
+    <parent link="rg75_right_finger" />
+    <child link="rg75_right_finger_pad" />
+  </joint>
+  <link name="rg75_adapter">
+    <inertial>
+      <mass value="0.05" />
+      <origin xyz="0 0 0.006" />
+      <inertia ixx="0.00002" iyy="0.00002" izz="0.00004" ixy="0" ixz="0" iyz="0" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0.006" />
+      <geometry>
+        <cylinder radius="0.0315" length="0.012" />
+      </geometry>
+      <material name="adapter_black">
+        <color rgba="0.08 0.08 0.08 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0.006" />
+      <geometry>
+        <cylinder radius="0.0315" length="0.012" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="sr5_tool_mount" type="fixed">
+    <parent link="xMateSR5_link6" />
+    <child link="rg75_adapter" />
+    <origin xyz="0 0 0" rpy="0 0 0" />
+  </joint>
+  <joint name="rg75_mount" type="fixed">
+    <parent link="rg75_adapter" />
+    <child link="rg75_gripper_base" />
+    <origin xyz="0 0 0.012" rpy="0 0 0" />
+  </joint>
+</robot>
