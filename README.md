@@ -8,15 +8,15 @@ Real2Sim 仪器重建工作台。支持 RGB-D 采集、相机配准、几何重�
 | --- | --- |
 | [MI52-N 倒置显微镜](instruments/mi52-n/) | [六孔板版](instruments/mi52-n/MI52-N-6Well/MI52-N-6Well.usdc) · [空槽版](instruments/mi52-n/MI52-N-6Well/MI52-N-Pocket.usdc) · [演示](instruments/mi52-n/MI52-N-6Well/seating.mp4) |
 | [BCE224-1CCN 分析天平](instruments/bce224-1ccn/) | [asset.usda](instruments/bce224-1ccn/asset.usda)，保留整个模型目录 |
-| [CT-G165R 离心机](instruments/ct-g165r/) | [lab.usda](instruments/ct-g165r/lab.usda) · [GLB](instruments/ct-g165r/model.glb) |
+| [CT-G165R 离心机](instruments/ct-g165r/) | [12 管场景](instruments/ct-g165r/FinalFull.usda) · [单管场景](instruments/ct-g165r/Final.usda) · [开盖演示](instruments/ct-g165r/DoorCycle.mp4) |
 
 ## CT-G165R
 
-![CT-G165R 实际 GLB 渲染](instruments/ct-g165r/preview.png)
+![CT-G165R 外盖打开状态](instruments/ct-g165r/Open.png)
 
-[模型目录](instruments/ct-g165r) · [GLB](instruments/ct-g165r/model.glb) · [OpenUSD](instruments/ct-g165r/lab.usda) · [拟合说明](instruments/ct-g165r/report.json)
+[模型目录](instruments/ct-g165r/) · [双盖交互说明](instruments/ct-g165r/README.md) · [开盖演示](instruments/ct-g165r/DoorCycle.mp4)
 
-下载整个模型目录后打开 lab.usda，保持相邻 PNG 的相对路径。也可单独下载 model.glb。USD 以米为单位，Z 轴向上。模型包含 61 组网格，保留实拍转子、屏幕和警示贴，公开版已去除现场背景和设备铭牌信息。外壳为拟合曲面，底面、孔深和部分内腔含估算。仅供静态外观展示，未做物理或毫米级验收。
+下载完整的 `instruments/ct-g165r/` 目录并保留内部路径。在安装了 Isaac Sim 5.1 的 Python 环境中进入该目录，运行 `bash run.sh` 启动 12 管场景，或运行 `bash run.sh --gui` 启动单管场景。通过启动脚本可操作外盖和旋转内盖。直接打开 USD 文件可查看初始姿态和物理关节。
 
 ## Robot
 

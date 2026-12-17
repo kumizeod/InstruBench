@@ -1,0 +1,695 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    subLayers = [
+        @./Threaded.usda@
+    ]
+    upAxis = "Z"
+)
+
+over "World"
+{
+    def Xform "Tube02" (
+        prepend apiSchemas = ["PhysxRigidBodyAPI"]
+        prepend references = @./CT-G165R/Tube_5ml.usda@
+    )
+    {
+        int physxRigidBody:solverPositionIterationCount = 20
+        quatf xformOp:orient = (0.9330127, -0.06698729, -0.24999996, -0.24999996)
+        double3 xformOp:translate = (0.03363204936753695, -0.11284750000280193, 0.21067330127231387)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+
+        over "Visual"
+        {
+            bool physics:collisionEnabled = 0
+        }
+
+        over "Material"
+        {
+            over "PBR"
+            {
+                float inputs:opacity = 1
+            }
+        }
+
+        def Sphere "Bottom" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI"]
+        )
+        {
+            float physxCollision:contactOffset = 0.000035
+            float physxCollision:restOffset = 0
+            double radius = 0.00625
+            token visibility = "invisible"
+            double3 xformOp:translate = (0, 0, -0.043750000000000004)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+
+        def Cylinder "Barrel" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI"]
+        )
+        {
+            double height = 0.047450000000000006
+            float physxCollision:contactOffset = 0.000035
+            float physxCollision:restOffset = 0
+            double radius = 0.00625
+            token visibility = "invisible"
+            double3 xformOp:translate = (0, 0, -0.020024999999999998)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+
+        def Cylinder "Cap" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI"]
+        )
+        {
+            double height = 0.0013
+            float physxCollision:contactOffset = 0.000035
+            float physxCollision:restOffset = 0
+            double radius = 0.00715
+            token visibility = "invisible"
+            double3 xformOp:translate = (0, 0, 0.00435)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+    }
+
+    def Xform "Tube03" (
+        prepend apiSchemas = ["PhysxRigidBodyAPI"]
+        prepend references = @./CT-G165R/Tube_5ml.usda@
+    )
+    {
+        int physxRigidBody:solverPositionIterationCount = 20
+        quatf xformOp:orient = (0.8365163, -0.12940949, -0.22414389, -0.48296288)
+        double3 xformOp:translate = (0.019417499995851045, -0.12706204936616045, 0.21067330126961906)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+
+        over "Visual"
+        {
+            bool physics:collisionEnabled = 0
+        }
+
+        over "Material"
+        {
+            over "PBR"
+            {
+                float inputs:opacity = 1
+            }
+        }
+
+        def Sphere "Bottom" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI"]
+        )
+        {
+            float physxCollision:contactOffset = 0.000035
+            float physxCollision:restOffset = 0
+            double radius = 0.00625
+            token visibility = "invisible"
+            double3 xformOp:translate = (0, 0, -0.043750000000000004)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+
+        def Cylinder "Barrel" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI"]
+        )
+        {
+            double height = 0.047450000000000006
+            float physxCollision:contactOffset = 0.000035
+            float physxCollision:restOffset = 0
+            double radius = 0.00625
+            token visibility = "invisible"
+            double3 xformOp:translate = (0, 0, -0.020024999999999998)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+
+        def Cylinder "Cap" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI"]
+        )
+        {
+            double height = 0.0013
+            float physxCollision:contactOffset = 0.000035
+            float physxCollision:restOffset = 0
+            double radius = 0.00715
+            token visibility = "invisible"
+            double3 xformOp:translate = (0, 0, 0.00435)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+    }
+
+    def Xform "Tube04" (
+        prepend apiSchemas = ["PhysxRigidBodyAPI"]
+        prepend references = @./CT-G165R/Tube_5ml.usda@
+    )
+    {
+        int physxRigidBody:solverPositionIterationCount = 20
+        quatf xformOp:orient = (0.6830127, -0.18301268, -0.18301268, -0.68301266)
+        double3 xformOp:translate = (-6.384695050432044e-13, -0.13226500000217067, 0.2106733012714425)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+
+        over "Visual"
+        {
+            bool physics:collisionEnabled = 0
+        }
+
+        over "Material"
+        {
+            over "PBR"
+            {
+                float inputs:opacity = 1
+            }
+        }
+
+        def Sphere "Bottom" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI"]
+        )
+        {
+            float physxCollision:contactOffset = 0.000035
+            float physxCollision:restOffset = 0
+            double radius = 0.00625
+            token visibility = "invisible"
+            double3 xformOp:translate = (0, 0, -0.043750000000000004)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+
+        def Cylinder "Barrel" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI"]
+        )
+        {
+            double height = 0.047450000000000006
+            float physxCollision:contactOffset = 0.000035
+            float physxCollision:restOffset = 0
+            double radius = 0.00625
+            token visibility = "invisible"
+            double3 xformOp:translate = (0, 0, -0.020024999999999998)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+
+        def Cylinder "Cap" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI"]
+        )
+        {
+            double height = 0.0013
+            float physxCollision:contactOffset = 0.000035
+            float physxCollision:restOffset = 0
+            double radius = 0.00715
+            token visibility = "invisible"
+            double3 xformOp:translate = (0, 0, 0.00435)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+    }
+
+    def Xform "Tube05" (
+        prepend apiSchemas = ["PhysxRigidBodyAPI"]
+        prepend references = @./CT-G165R/Tube_5ml.usda@
+    )
+    {
+        int physxRigidBody:solverPositionIterationCount = 20
+        quatf xformOp:orient = (-0.4829629, 0.2241439, 0.1294095, 0.8365163)
+        double3 xformOp:translate = (-0.019417499996204426, -0.12706204936499413, 0.2106733012691379)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+
+        over "Visual"
+        {
+            bool physics:collisionEnabled = 0
+        }
+
+        over "Material"
+        {
+            over "PBR"
+            {
+                float inputs:opacity = 1
+            }
+        }
+
+        def Sphere "Bottom" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI"]
+        )
+        {
+            float physxCollision:contactOffset = 0.000035
+            float physxCollision:restOffset = 0
+            double radius = 0.00625
+            token visibility = "invisible"
+            double3 xformOp:translate = (0, 0, -0.043750000000000004)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+
+        def Cylinder "Barrel" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI"]
+        )
+        {
+            double height = 0.047450000000000006
+            float physxCollision:contactOffset = 0.000035
+            float physxCollision:restOffset = 0
+            double radius = 0.00625
+            token visibility = "invisible"
+            double3 xformOp:translate = (0, 0, -0.020024999999999998)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+
+        def Cylinder "Cap" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI"]
+        )
+        {
+            double height = 0.0013
+            float physxCollision:contactOffset = 0.000035
+            float physxCollision:restOffset = 0
+            double radius = 0.00715
+            token visibility = "invisible"
+            double3 xformOp:translate = (0, 0, 0.00435)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+    }
+
+    def Xform "Tube06" (
+        prepend apiSchemas = ["PhysxRigidBodyAPI"]
+        prepend references = @./CT-G165R/Tube_5ml.usda@
+    )
+    {
+        int physxRigidBody:solverPositionIterationCount = 20
+        quatf xformOp:orient = (-0.25, 0.25, 0.0669873, 0.9330127)
+        double3 xformOp:translate = (-0.03363204936534979, -0.11284750000023398, 0.21067330127047898)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+
+        over "Visual"
+        {
+            bool physics:collisionEnabled = 0
+        }
+
+        over "Material"
+        {
+            over "PBR"
+            {
+                float inputs:opacity = 1
+            }
+        }
+
+        def Sphere "Bottom" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI"]
+        )
+        {
+            float physxCollision:contactOffset = 0.000035
+            float physxCollision:restOffset = 0
+            double radius = 0.00625
+            token visibility = "invisible"
+            double3 xformOp:translate = (0, 0, -0.043750000000000004)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+
+        def Cylinder "Barrel" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI"]
+        )
+        {
+            double height = 0.047450000000000006
+            float physxCollision:contactOffset = 0.000035
+            float physxCollision:restOffset = 0
+            double radius = 0.00625
+            token visibility = "invisible"
+            double3 xformOp:translate = (0, 0, -0.020024999999999998)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+
+        def Cylinder "Cap" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI"]
+        )
+        {
+            double height = 0.0013
+            float physxCollision:contactOffset = 0.000035
+            float physxCollision:restOffset = 0
+            double radius = 0.00715
+            token visibility = "invisible"
+            double3 xformOp:translate = (0, 0, 0.00435)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+    }
+
+    def Xform "Tube07" (
+        prepend apiSchemas = ["PhysxRigidBodyAPI"]
+        prepend references = @./CT-G165R/Tube_5ml.usda@
+    )
+    {
+        int physxRigidBody:solverPositionIterationCount = 20
+        quatf xformOp:orient = (6.123234e-17, 0.258819, 0, 0.9659258)
+        double3 xformOp:translate = (-0.03883500000231155, -0.09343, 0.2106733012715238)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+
+        over "Visual"
+        {
+            bool physics:collisionEnabled = 0
+        }
+
+        over "Material"
+        {
+            over "PBR"
+            {
+                float inputs:opacity = 1
+            }
+        }
+
+        def Sphere "Bottom" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI"]
+        )
+        {
+            float physxCollision:contactOffset = 0.000035
+            float physxCollision:restOffset = 0
+            double radius = 0.00625
+            token visibility = "invisible"
+            double3 xformOp:translate = (0, 0, -0.043750000000000004)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+
+        def Cylinder "Barrel" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI"]
+        )
+        {
+            double height = 0.047450000000000006
+            float physxCollision:contactOffset = 0.000035
+            float physxCollision:restOffset = 0
+            double radius = 0.00625
+            token visibility = "invisible"
+            double3 xformOp:translate = (0, 0, -0.020024999999999998)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+
+        def Cylinder "Cap" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI"]
+        )
+        {
+            double height = 0.0013
+            float physxCollision:contactOffset = 0.000035
+            float physxCollision:restOffset = 0
+            double radius = 0.00715
+            token visibility = "invisible"
+            double3 xformOp:translate = (0, 0, 0.00435)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+    }
+
+    def Xform "Tube08" (
+        prepend apiSchemas = ["PhysxRigidBodyAPI"]
+        prepend references = @./CT-G165R/Tube_5ml.usda@
+    )
+    {
+        int physxRigidBody:solverPositionIterationCount = 20
+        quatf xformOp:orient = (0.25, 0.25, -0.0669873, 0.9330127)
+        double3 xformOp:translate = (-0.03363204936534979, -0.07401249999976602, 0.21067330127047898)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+
+        over "Visual"
+        {
+            bool physics:collisionEnabled = 0
+        }
+
+        over "Material"
+        {
+            over "PBR"
+            {
+                float inputs:opacity = 1
+            }
+        }
+
+        def Sphere "Bottom" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI"]
+        )
+        {
+            float physxCollision:contactOffset = 0.000035
+            float physxCollision:restOffset = 0
+            double radius = 0.00625
+            token visibility = "invisible"
+            double3 xformOp:translate = (0, 0, -0.043750000000000004)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+
+        def Cylinder "Barrel" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI"]
+        )
+        {
+            double height = 0.047450000000000006
+            float physxCollision:contactOffset = 0.000035
+            float physxCollision:restOffset = 0
+            double radius = 0.00625
+            token visibility = "invisible"
+            double3 xformOp:translate = (0, 0, -0.020024999999999998)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+
+        def Cylinder "Cap" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI"]
+        )
+        {
+            double height = 0.0013
+            float physxCollision:contactOffset = 0.000035
+            float physxCollision:restOffset = 0
+            double radius = 0.00715
+            token visibility = "invisible"
+            double3 xformOp:translate = (0, 0, 0.00435)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+    }
+
+    def Xform "Tube09" (
+        prepend apiSchemas = ["PhysxRigidBodyAPI"]
+        prepend references = @./CT-G165R/Tube_5ml.usda@
+    )
+    {
+        int physxRigidBody:solverPositionIterationCount = 20
+        quatf xformOp:orient = (0.4829629, 0.2241439, -0.1294095, 0.8365163)
+        double3 xformOp:translate = (-0.019417499996204426, -0.059797950635005856, 0.2106733012691379)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+
+        over "Visual"
+        {
+            bool physics:collisionEnabled = 0
+        }
+
+        over "Material"
+        {
+            over "PBR"
+            {
+                float inputs:opacity = 1
+            }
+        }
+
+        def Sphere "Bottom" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI"]
+        )
+        {
+            float physxCollision:contactOffset = 0.000035
+            float physxCollision:restOffset = 0
+            double radius = 0.00625
+            token visibility = "invisible"
+            double3 xformOp:translate = (0, 0, -0.043750000000000004)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+
+        def Cylinder "Barrel" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI"]
+        )
+        {
+            double height = 0.047450000000000006
+            float physxCollision:contactOffset = 0.000035
+            float physxCollision:restOffset = 0
+            double radius = 0.00625
+            token visibility = "invisible"
+            double3 xformOp:translate = (0, 0, -0.020024999999999998)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+
+        def Cylinder "Cap" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI"]
+        )
+        {
+            double height = 0.0013
+            float physxCollision:contactOffset = 0.000035
+            float physxCollision:restOffset = 0
+            double radius = 0.00715
+            token visibility = "invisible"
+            double3 xformOp:translate = (0, 0, 0.00435)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+    }
+
+    def Xform "Tube10" (
+        prepend apiSchemas = ["PhysxRigidBodyAPI"]
+        prepend references = @./CT-G165R/Tube_5ml.usda@
+    )
+    {
+        int physxRigidBody:solverPositionIterationCount = 20
+        quatf xformOp:orient = (0.6830127, 0.18301268, -0.18301268, 0.68301266)
+        double3 xformOp:translate = (-6.384695050432044e-13, -0.05459499999782932, 0.2106733012714425)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+
+        over "Visual"
+        {
+            bool physics:collisionEnabled = 0
+        }
+
+        over "Material"
+        {
+            over "PBR"
+            {
+                float inputs:opacity = 1
+            }
+        }
+
+        def Sphere "Bottom" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI"]
+        )
+        {
+            float physxCollision:contactOffset = 0.000035
+            float physxCollision:restOffset = 0
+            double radius = 0.00625
+            token visibility = "invisible"
+            double3 xformOp:translate = (0, 0, -0.043750000000000004)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+
+        def Cylinder "Barrel" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI"]
+        )
+        {
+            double height = 0.047450000000000006
+            float physxCollision:contactOffset = 0.000035
+            float physxCollision:restOffset = 0
+            double radius = 0.00625
+            token visibility = "invisible"
+            double3 xformOp:translate = (0, 0, -0.020024999999999998)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+
+        def Cylinder "Cap" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI"]
+        )
+        {
+            double height = 0.0013
+            float physxCollision:contactOffset = 0.000035
+            float physxCollision:restOffset = 0
+            double radius = 0.00715
+            token visibility = "invisible"
+            double3 xformOp:translate = (0, 0, 0.00435)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+    }
+
+    def Xform "Tube11" (
+        prepend apiSchemas = ["PhysxRigidBodyAPI"]
+        prepend references = @./CT-G165R/Tube_5ml.usda@
+    )
+    {
+        int physxRigidBody:solverPositionIterationCount = 20
+        quatf xformOp:orient = (0.8365163, 0.12940949, -0.22414389, 0.48296288)
+        double3 xformOp:translate = (0.019417499995851045, -0.05979795063383954, 0.21067330126961906)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+
+        over "Visual"
+        {
+            bool physics:collisionEnabled = 0
+        }
+
+        over "Material"
+        {
+            over "PBR"
+            {
+                float inputs:opacity = 1
+            }
+        }
+
+        def Sphere "Bottom" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI"]
+        )
+        {
+            float physxCollision:contactOffset = 0.000035
+            float physxCollision:restOffset = 0
+            double radius = 0.00625
+            token visibility = "invisible"
+            double3 xformOp:translate = (0, 0, -0.043750000000000004)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+
+        def Cylinder "Barrel" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI"]
+        )
+        {
+            double height = 0.047450000000000006
+            float physxCollision:contactOffset = 0.000035
+            float physxCollision:restOffset = 0
+            double radius = 0.00625
+            token visibility = "invisible"
+            double3 xformOp:translate = (0, 0, -0.020024999999999998)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+
+        def Cylinder "Cap" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI"]
+        )
+        {
+            double height = 0.0013
+            float physxCollision:contactOffset = 0.000035
+            float physxCollision:restOffset = 0
+            double radius = 0.00715
+            token visibility = "invisible"
+            double3 xformOp:translate = (0, 0, 0.00435)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+    }
+
+    def Xform "Tube12" (
+        prepend apiSchemas = ["PhysxRigidBodyAPI"]
+        prepend references = @./CT-G165R/Tube_5ml.usda@
+    )
+    {
+        int physxRigidBody:solverPositionIterationCount = 20
+        quatf xformOp:orient = (0.9330127, 0.06698729, -0.24999996, 0.24999996)
+        double3 xformOp:translate = (0.03363204936753695, -0.07401249999719807, 0.21067330127231387)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+
+        over "Visual"
+        {
+            bool physics:collisionEnabled = 0
+        }
+
+        over "Material"
+        {
+            over "PBR"
+            {
+                float inputs:opacity = 1
+            }
+        }
+
+        def Sphere "Bottom" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI"]
+        )
+        {
+            float physxCollision:contactOffset = 0.000035
+            float physxCollision:restOffset = 0
+            double radius = 0.00625
+            token visibility = "invisible"
+            double3 xformOp:translate = (0, 0, -0.043750000000000004)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+
+        def Cylinder "Barrel" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI"]
+        )
+        {
+            double height = 0.047450000000000006
+            float physxCollision:contactOffset = 0.000035
+            float physxCollision:restOffset = 0
+            double radius = 0.00625
+            token visibility = "invisible"
+            double3 xformOp:translate = (0, 0, -0.020024999999999998)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+
+        def Cylinder "Cap" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI"]
+        )
+        {
+            double height = 0.0013
+            float physxCollision:contactOffset = 0.000035
+            float physxCollision:restOffset = 0
+            double radius = 0.00715
+            token visibility = "invisible"
+            double3 xformOp:translate = (0, 0, 0.00435)
+            uniform token[] xformOpOrder = ["xformOp:translate"]
+        }
+    }
+}
+

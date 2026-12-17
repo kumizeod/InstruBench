@@ -1,0 +1,31 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "World"
+{
+    def Xform "Instrument" (
+        prepend references = @./CT-G165R.usda@
+    )
+    {
+        over "Rotor"
+        {
+            over "Slots"
+            {
+                over "S01"
+                {
+                    def Xform "Tube" (
+                        prepend references = @./Tube_5ml.usda@
+                    )
+                    {
+                        double3 xformOp:translate = (0, 0, 0.00005)
+                        uniform token[] xformOpOrder = ["xformOp:translate"]
+                    }
+                }
+            }
+        }
+    }
+}

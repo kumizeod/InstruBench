@@ -1,0 +1,21 @@
+#usda 1.0
+(
+    defaultPrim = "Asset"
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    subLayers = [
+        @physics.usdc@
+    ]
+    upAxis = "Z"
+)
+
+over "Asset" (
+    customData = {
+        dictionary usdcraft = {
+            string physicsBackend = "newton"
+        }
+    }
+)
+{
+}
+

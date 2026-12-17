@@ -1,0 +1,19 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    subLayers = [
+        @./CT-G165R-5.1.usda@
+    ]
+    upAxis = "Z"
+)
+
+over "World"
+{
+    over "Tube01" (
+        active = false
+    )
+    {
+    }
+}
+
