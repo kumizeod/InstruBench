@@ -1,0 +1,25 @@
+{
+  "robot": null,
+  "resolution": [
+    640,
+    480
+  ],
+  "cameras": [
+    "view000",
+    "view004",
+    "view005",
+    "view006",
+    "view008",
+    "view009",
+    "view010",
+    "view011",
+    "view012",
+    "view013",
+    "view014",
+    "view015",
+    "view016",
+    "view017",
+    "view018"
+  ],
+  "fps": 30
+}

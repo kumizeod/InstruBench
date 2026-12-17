@@ -1,0 +1,96 @@
+#usda 1.0
+(
+    defaultPrim = "Asset"
+    kilogramsPerUnit = 1
+    metersPerUnit = 1
+    subLayers = [
+        @physics.usdc@
+    ]
+    upAxis = "Z"
+)
+
+over "Asset" (
+    customData = {
+        dictionary usdcraft = {
+            string physicsBackend = "newton"
+        }
+    }
+)
+{
+    over "Links"
+    {
+        over "chassis" (
+            prepend apiSchemas = ["NewtonArticulationRootAPI"]
+        )
+        {
+            bool newton:selfCollisionEnabled = 0
+        }
+    }
+
+    over "Joints"
+    {
+        over "left_door_slide" (
+            delete apiSchemas = ["PhysicsDriveAPI:linear"]
+            prepend apiSchemas = ["MjcJointAPI"]
+            customData = {
+                dictionary usdcraft = {
+                    dictionary newtonFrictionMapping = {
+                        double dynamicFrictionEffort = 2.25
+                        double frictionLoss = 3
+                        string source = "absolute_effort"
+                        double staticFrictionEffort = 3
+                        double viscousFrictionCoefficient = 0
+                    }
+                    double newtonPassiveDamping = 2
+                }
+            }
+        )
+        {
+            uniform double mjc:damping = 2
+            uniform double mjc:frictionloss = 3
+        }
+
+        over "right_door_slide" (
+            delete apiSchemas = ["PhysicsDriveAPI:linear"]
+            prepend apiSchemas = ["MjcJointAPI"]
+            customData = {
+                dictionary usdcraft = {
+                    dictionary newtonFrictionMapping = {
+                        double dynamicFrictionEffort = 2.25
+                        double frictionLoss = 3
+                        string source = "absolute_effort"
+                        double staticFrictionEffort = 3
+                        double viscousFrictionCoefficient = 0
+                    }
+                    double newtonPassiveDamping = 2
+                }
+            }
+        )
+        {
+            uniform double mjc:damping = 2
+            uniform double mjc:frictionloss = 3
+        }
+
+        over "top_door_slide" (
+            delete apiSchemas = ["PhysicsDriveAPI:linear"]
+            prepend apiSchemas = ["MjcJointAPI"]
+            customData = {
+                dictionary usdcraft = {
+                    dictionary newtonFrictionMapping = {
+                        double dynamicFrictionEffort = 2.25
+                        double frictionLoss = 3
+                        string source = "absolute_effort"
+                        double staticFrictionEffort = 3
+                        double viscousFrictionCoefficient = 0
+                    }
+                    double newtonPassiveDamping = 2
+                }
+            }
+        )
+        {
+            uniform double mjc:damping = 2
+            uniform double mjc:frictionloss = 3
+        }
+    }
+}
+

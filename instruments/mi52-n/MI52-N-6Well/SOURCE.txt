@@ -1,0 +1,4 @@
+https://github.com/Opentrons/opentrons/blob/edge/shared-data/labware/definitions/2/corning_6_wellplate_16.8ml_flat/1.json
+Git blob 3956aaa0a567a309ee85d4922f8379d261d87e1a
+https://github.com/Opentrons/opentrons/blob/edge/LICENSE
+Opentrons Labworks. Apache-2.0. Definition imported as data. Custom USD constructed from dimensions and wells. Wall, skirt, material, mass and fillets approximated.

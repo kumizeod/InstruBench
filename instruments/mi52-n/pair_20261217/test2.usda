@@ -1,0 +1,793 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "World"
+{
+    def PhysicsScene "physicsScene" (
+        prepend apiSchemas = ["PhysxSceneAPI"]
+    )
+    {
+        vector3f physics:gravityDirection = (0, 0, -1)
+        float physics:gravityMagnitude = 9.81
+        uniform token physxScene:broadphaseType = "MBP"
+        bool physxScene:enableGPUDynamics = 0
+        uint physxScene:timeStepsPerSecond = 240
+    }
+
+    def Xform "Device" (
+        prepend references = @./model2/photo_fit/lab.usda@
+    )
+    {
+        over "Feet"
+        {
+            over "Visual" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+                float physxCollision:contactOffset = 0.0005
+            }
+        }
+
+        over "Base"
+        {
+            over "Visual" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+                float physxCollision:contactOffset = 0.0005
+            }
+        }
+
+        over "LowerTrim"
+        {
+            over "Visual" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+                float physxCollision:contactOffset = 0.0005
+            }
+        }
+
+        over "Body"
+        {
+            over "Visual" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+                float physxCollision:contactOffset = 0.0005
+            }
+        }
+
+        over "Bridge"
+        {
+            over "Visual" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+                float physxCollision:contactOffset = 0.0005
+            }
+        }
+
+        over "Arch"
+        {
+            over "Visual" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+                float physxCollision:contactOffset = 0.0005
+            }
+        }
+
+        over "RearPanel"
+        {
+            over "Visual" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+                float physxCollision:contactOffset = 0.0005
+            }
+        }
+
+        over "IlluminatorRim"
+        {
+            over "Visual" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+                float physxCollision:contactOffset = 0.0005
+            }
+        }
+
+        over "BlueHousing"
+        {
+            over "Visual" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+                float physxCollision:contactOffset = 0.0005
+            }
+        }
+
+        over "Ventilation"
+        {
+            over "Visual" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+                float physxCollision:contactOffset = 0.0005
+            }
+        }
+
+        over "Stage"
+        {
+            over "Visual" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+                float physxCollision:contactOffset = 0.0005
+            }
+        }
+
+        over "StageRing"
+        {
+            over "Visual" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+                float physxCollision:contactOffset = 0.0005
+            }
+        }
+
+        over "ApertureTrim"
+        {
+            over "Visual" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+                float physxCollision:contactOffset = 0.0005
+            }
+        }
+
+        over "SlideRail"
+        {
+            over "Visual" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+                float physxCollision:contactOffset = 0.0005
+            }
+        }
+
+        over "SlideTop"
+        {
+            over "Visual" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+                float physxCollision:contactOffset = 0.0005
+            }
+        }
+
+        over "Carrier"
+        {
+            over "Visual" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+                float physxCollision:contactOffset = 0.0005
+            }
+        }
+
+        over "CarrierStops"
+        {
+            over "Visual" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+                float physxCollision:contactOffset = 0.0005
+            }
+        }
+
+        over "Fasteners"
+        {
+            over "Visual" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+                float physxCollision:contactOffset = 0.0005
+            }
+        }
+
+        over "XYControl"
+        {
+            over "Visual" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+                float physxCollision:contactOffset = 0.0005
+            }
+        }
+
+        over "Condenser"
+        {
+            over "Visual" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+                float physxCollision:contactOffset = 0.0005
+            }
+        }
+
+        over "CondenserRing"
+        {
+            over "Visual" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+                float physxCollision:contactOffset = 0.0005
+            }
+        }
+
+        over "FilterSlider"
+        {
+            over "Visual" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+                float physxCollision:contactOffset = 0.0005
+            }
+        }
+
+        over "NosepieceBase"
+        {
+            over "Visual" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+                float physxCollision:contactOffset = 0.0005
+            }
+        }
+
+        over "Bearing"
+        {
+            over "Visual" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+                float physxCollision:contactOffset = 0.0005
+            }
+        }
+
+        over "Turret"
+        {
+            over "Visual" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+                float physxCollision:contactOffset = 0.0005
+            }
+        }
+
+        over "TurretRim"
+        {
+            over "Visual" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+                float physxCollision:contactOffset = 0.0005
+            }
+        }
+
+        over "TurretTrim"
+        {
+            over "Visual" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+                float physxCollision:contactOffset = 0.0005
+            }
+        }
+
+        over "BarrelSeat0"
+        {
+            over "Visual" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+                float physxCollision:contactOffset = 0.0005
+            }
+        }
+
+        over "Objective0"
+        {
+            over "Visual" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+                float physxCollision:contactOffset = 0.0005
+            }
+        }
+
+        over "Band0"
+        {
+            over "Visual" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+                float physxCollision:contactOffset = 0.0005
+            }
+        }
+
+        over "Bezel0"
+        {
+            over "Visual" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+                float physxCollision:contactOffset = 0.0005
+            }
+        }
+
+        over "Lens0"
+        {
+            over "Visual" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+                float physxCollision:contactOffset = 0.0005
+            }
+        }
+
+        over "BarrelSeat1"
+        {
+            over "Visual" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+                float physxCollision:contactOffset = 0.0005
+            }
+        }
+
+        over "Objective1"
+        {
+            over "Visual" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+                float physxCollision:contactOffset = 0.0005
+            }
+        }
+
+        over "Band1"
+        {
+            over "Visual" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+                float physxCollision:contactOffset = 0.0005
+            }
+        }
+
+        over "Bezel1"
+        {
+            over "Visual" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+                float physxCollision:contactOffset = 0.0005
+            }
+        }
+
+        over "Lens1"
+        {
+            over "Visual" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+                float physxCollision:contactOffset = 0.0005
+            }
+        }
+
+        over "BarrelSeat2"
+        {
+            over "Visual" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+                float physxCollision:contactOffset = 0.0005
+            }
+        }
+
+        over "Objective2"
+        {
+            over "Visual" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+                float physxCollision:contactOffset = 0.0005
+            }
+        }
+
+        over "Band2"
+        {
+            over "Visual" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+                float physxCollision:contactOffset = 0.0005
+            }
+        }
+
+        over "Bezel2"
+        {
+            over "Visual" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+                float physxCollision:contactOffset = 0.0005
+            }
+        }
+
+        over "Lens2"
+        {
+            over "Visual" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+                float physxCollision:contactOffset = 0.0005
+            }
+        }
+
+        over "DustCap3"
+        {
+            over "Visual" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+                float physxCollision:contactOffset = 0.0005
+            }
+        }
+
+        over "CapKnurl3"
+        {
+            over "Visual" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+                float physxCollision:contactOffset = 0.0005
+            }
+        }
+
+        over "DustCap4"
+        {
+            over "Visual" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+                float physxCollision:contactOffset = 0.0005
+            }
+        }
+
+        over "CapKnurl4"
+        {
+            over "Visual" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+                float physxCollision:contactOffset = 0.0005
+            }
+        }
+
+        over "Focus0"
+        {
+            over "Visual" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+                float physxCollision:contactOffset = 0.0005
+            }
+        }
+
+        over "Grip0"
+        {
+            over "Visual" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+                float physxCollision:contactOffset = 0.0005
+            }
+        }
+
+        over "FocusScale0"
+        {
+            over "Visual" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+                float physxCollision:contactOffset = 0.0005
+            }
+        }
+
+        over "Focus1"
+        {
+            over "Visual" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+                float physxCollision:contactOffset = 0.0005
+            }
+        }
+
+        over "Grip1"
+        {
+            over "Visual" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+                float physxCollision:contactOffset = 0.0005
+            }
+        }
+
+        over "FocusScale1"
+        {
+            over "Visual" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+                float physxCollision:contactOffset = 0.0005
+            }
+        }
+
+        over "Port"
+        {
+            over "Visual" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+                float physxCollision:contactOffset = 0.0005
+            }
+        }
+
+        over "BinocularSupport"
+        {
+            over "Visual" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+                float physxCollision:contactOffset = 0.0005
+            }
+        }
+
+        over "PrismBlock"
+        {
+            over "Visual" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+                float physxCollision:contactOffset = 0.0005
+            }
+        }
+
+        over "BinocularCollar"
+        {
+            over "Visual" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+                float physxCollision:contactOffset = 0.0005
+            }
+        }
+
+        over "Ocular0"
+        {
+            over "Visual" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+                float physxCollision:contactOffset = 0.0005
+            }
+        }
+
+        over "Eyecup0"
+        {
+            over "Visual" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+                float physxCollision:contactOffset = 0.0005
+            }
+        }
+
+        over "EyeGlass0"
+        {
+            over "Visual" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+                float physxCollision:contactOffset = 0.0005
+            }
+        }
+
+        over "OcularTrim0"
+        {
+            over "Visual" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+                float physxCollision:contactOffset = 0.0005
+            }
+        }
+
+        over "Ocular1"
+        {
+            over "Visual" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+                float physxCollision:contactOffset = 0.0005
+            }
+        }
+
+        over "Eyecup1"
+        {
+            over "Visual" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+                float physxCollision:contactOffset = 0.0005
+            }
+        }
+
+        over "EyeGlass1"
+        {
+            over "Visual" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+                float physxCollision:contactOffset = 0.0005
+            }
+        }
+
+        over "OcularTrim1"
+        {
+            over "Visual" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+                float physxCollision:contactOffset = 0.0005
+            }
+        }
+
+        over "OcularHousings"
+        {
+            over "Visual" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+                float physxCollision:contactOffset = 0.0005
+            }
+        }
+
+        over "BaseSwitch"
+        {
+            over "Visual" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+                float physxCollision:contactOffset = 0.0005
+            }
+        }
+
+        over "PowerIndicator"
+        {
+            over "Visual" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+                float physxCollision:contactOffset = 0.0005
+            }
+        }
+
+        over "IlluminatorCap"
+        {
+            over "Visual" (
+                prepend apiSchemas = ["PhysicsCollisionAPI", "PhysicsMeshCollisionAPI", "PhysxCollisionAPI"]
+            )
+            {
+                uniform token physics:approximation = "none"
+                float physxCollision:contactOffset = 0.0005
+            }
+        }
+    }
+
+    def Cube "Table" (
+        prepend apiSchemas = ["PhysicsCollisionAPI"]
+    )
+    {
+        color3f[] primvars:displayColor = [(0.26, 0.32, 0.38)]
+        double size = 1
+        float3 xformOp:scale = (1.1, 1.1, 0.04)
+        double3 xformOp:translate = (0, 0, -0.02)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+    }
+
+    def Camera "Overview"
+    {
+        float2 clippingRange = (0.01, 100)
+        float focalLength = 31
+        matrix4d xformOp:transform = ( (0.8299316344516902, 0.5578651110585302, 2.7755575615628914e-17, 0), (-0.16884358472215832, 0.2511873021943493, 0.9530985170036181, -0), (0.5317004100379439, -0.7910066100102948, 0.3026602334062142, 0), (0.6500000000000001, -1.0200000000000002, 0.6400000000000001, 1.0000000000000002) )
+        uniform token[] xformOpOrder = ["xformOp:transform"]
+    }
+}
+

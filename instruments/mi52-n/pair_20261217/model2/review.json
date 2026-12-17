@@ -1,0 +1,38 @@
+{
+  "evidence": {
+    "stage": "real2sim",
+    "display_appearance": {
+      "filled_loops": 35,
+      "open_edges": 12681,
+      "display_only": true
+    },
+    "source": "scan",
+    "tolerance_mm": 1,
+    "metrics": [
+      {
+        "part": 0,
+        "view": 0,
+        "p95_mm": 164.62583923339844,
+        "coverage": 0.8549788336387186,
+        "iou": 0.846167784018844
+      }
+    ],
+    "issues": [
+      "part0:view0:depth",
+      "tabletop_mask_estimated",
+      "independent_metrology_missing",
+      "estimated_tag_map"
+    ],
+    "benchmark": null,
+    "dimension_errors_mm": []
+  },
+  "gpt": {
+    "verdict": "revise",
+    "reason": "当前几何模型不宜直接交给设计工具。部件0视角0的深度误差P95为164.63毫米，远超1毫米容差；覆盖率为85.50%，IoU为84.62%。桌面掩膜和标记地图均为估算，缺少独立计量数据及尺寸误差记录，benchmark尚未评分。展示版补面35处仅用于外观展示，不能作为精度证据；12681条开放边不等于同等数量的缺陷。未提供图像，无法判断外壳平整度、接缝及其他外观质量。",
+    "next_check": "优先排查部件0视角0的深度误差，复核尺度、配准、桌面掩膜及标记地图，修正后按1毫米容差重新评估，并补充独立尺寸计量、多视角数据和benchmark评分。获取展示图像后，优先检查前面板与侧板接缝、底边和上盖，区分异常破洞与真实通风槽、接口、孔位及机械间隙，检查悬浮碎片、毛刺和贴图接缝。"
+  },
+  "claude": null,
+  "claude_requested": false,
+  "feedback_passed_to_gpt": false,
+  "decision": "needs_review"
+}

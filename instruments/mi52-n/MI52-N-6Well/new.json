@@ -1,0 +1,251 @@
+{
+  "model": "new",
+  "columns": "x_rel_mm y_rel_mm z_mm roll_deg pitch_deg yaw_deg stage_x_mm stage_y_mm",
+  "trials": [
+    {
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "pose": [
+        -3.3925681819368947e-06,
+        -1.8377434685135086e-08,
+        286.6000671386719,
+        -5.166182235622063e-08,
+        1.438162147869963e-06,
+        1.305967200885237e-06,
+        3.054643826772008e-08,
+        1.8377434685135086e-08
+      ],
+      "supports": [
+        "/World/XY/XCarrier/Pocket/ShelfXA",
+        "/World/XY/XCarrier/Pocket/ShelfXB",
+        "/World/XY/XCarrier/Pocket/ShelfYB"
+      ],
+      "seated": true
+    },
+    {
+      "offset": [
+        0.4,
+        0,
+        0
+      ],
+      "pose": [
+        0.39999718834563325,
+        1.909108831910089e-06,
+        286.6000671386719,
+        1.4512120772215926e-06,
+        4.129637910688438e-06,
+        -3.809491290074886e-07,
+        4.5998849174111456e-08,
+        -1.760199874745183e-09
+      ],
+      "supports": [
+        "/World/XY/XCarrier/Pocket/ShelfXA",
+        "/World/XY/XCarrier/Pocket/ShelfXB",
+        "/World/XY/XCarrier/Pocket/ShelfYB"
+      ],
+      "seated": true
+    },
+    {
+      "offset": [
+        -0.4,
+        0,
+        0
+      ],
+      "pose": [
+        -0.39999851148085597,
+        -3.7999374384867224e-06,
+        286.60003662109375,
+        -6.617785597963757e-06,
+        -1.1890829619895114e-05,
+        7.518945000698865e-07,
+        2.5438833262114713e-08,
+        -1.4759827138277615e-08
+      ],
+      "supports": [
+        "/World/XY/XCarrier/Pocket/ShelfXA",
+        "/World/XY/XCarrier/Pocket/ShelfXB",
+        "/World/XY/XCarrier/Pocket/ShelfYA",
+        "/World/XY/XCarrier/Pocket/ShelfYB"
+      ],
+      "seated": true
+    },
+    {
+      "offset": [
+        0,
+        0.4,
+        0
+      ],
+      "pose": [
+        -2.941453878690936e-06,
+        0.4000053427769714,
+        286.6000671386719,
+        3.4015026979637375e-06,
+        8.97550457387352e-06,
+        -1.0114442129380628e-06,
+        6.327399404426615e-08,
+        -2.2008015410079906e-09
+      ],
+      "supports": [
+        "/World/XY/XCarrier/Pocket/ShelfXA",
+        "/World/XY/XCarrier/Pocket/ShelfXB",
+        "/World/XY/XCarrier/Pocket/ShelfYB"
+      ],
+      "seated": true
+    },
+    {
+      "offset": [
+        0,
+        -0.4,
+        0
+      ],
+      "pose": [
+        -2.890323383297755e-06,
+        -0.4000015434944615,
+        286.6000671386719,
+        1.300102470877995e-07,
+        1.801245313863855e-06,
+        1.5116992203705034e-06,
+        3.4170778206998875e-08,
+        1.761555346035948e-08
+      ],
+      "supports": [
+        "/World/XY/XCarrier/Pocket/ShelfXA",
+        "/World/XY/XCarrier/Pocket/ShelfXB",
+        "/World/XY/XCarrier/Pocket/ShelfYB"
+      ],
+      "seated": true
+    },
+    {
+      "offset": [
+        0,
+        0,
+        0.25
+      ],
+      "pose": [
+        -6.168185642252411e-06,
+        -1.149655304288899e-08,
+        286.6000671386719,
+        3.0113950239071476e-06,
+        9.110276113001765e-06,
+        0.2499979296416908,
+        3.608860055237528e-08,
+        1.1496552154710571e-08
+      ],
+      "supports": [
+        "/World/XY/XCarrier/Pocket/ShelfXA",
+        "/World/XY/XCarrier/Pocket/ShelfXB",
+        "/World/XY/XCarrier/Pocket/ShelfYA",
+        "/World/XY/XCarrier/Pocket/ShelfYB"
+      ],
+      "seated": true
+    },
+    {
+      "offset": [
+        0,
+        0,
+        -0.25
+      ],
+      "pose": [
+        -1.7784805912413049e-06,
+        -2.9349955354973645e-08,
+        286.6000671386719,
+        -9.364659697726308e-07,
+        2.4263295724091737e-06,
+        -0.24999899685599394,
+        3.572764839532283e-08,
+        2.9349957131330484e-08
+      ],
+      "supports": [
+        "/World/XY/XCarrier/Pocket/ShelfXA",
+        "/World/XY/XCarrier/Pocket/ShelfXB",
+        "/World/XY/XCarrier/Pocket/ShelfYB"
+      ],
+      "seated": true
+    },
+    {
+      "offset": [
+        0.3,
+        0.3,
+        0.2
+      ],
+      "pose": [
+        0.29998505992409363,
+        0.2999876974237523,
+        286.6000671386719,
+        -4.110048052604641e-06,
+        4.060438213539494e-06,
+        0.20000094858696602,
+        2.1033319086427582e-08,
+        9.554499769137692e-08
+      ],
+      "supports": [
+        "/World/XY/XCarrier/Pocket/ShelfXA",
+        "/World/XY/XCarrier/Pocket/ShelfXB",
+        "/World/XY/XCarrier/Pocket/ShelfYA"
+      ],
+      "seated": true
+    },
+    {
+      "offset": [
+        -0.3,
+        -0.3,
+        -0.2
+      ],
+      "pose": [
+        -0.3000187445414042,
+        -0.3000259824175764,
+        286.60009765625,
+        -4.710421165377096e-06,
+        7.646742883993268e-06,
+        -0.19999321127625702,
+        -3.1106353048926394e-07,
+        4.2476170136751534e-08
+      ],
+      "supports": [
+        "/World/XY/XCarrier/Pocket/ShelfXA",
+        "/World/XY/XCarrier/Pocket/ShelfXB",
+        "/World/XY/XCarrier/Pocket/ShelfYA"
+      ],
+      "seated": true
+    },
+    {
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "pose": [
+        -3.637730468852851e-06,
+        1.907884403351545e-06,
+        286.6000671386719,
+        6.586514665077949e-07,
+        3.2397746885773397e-06,
+        -1.2509742220253469e-06,
+        4.2743476313944484e-08,
+        -5.357728150023888e-10
+      ],
+      "supports": [
+        "/World/XY/XCarrier/Pocket/ShelfXA",
+        "/World/XY/XCarrier/Pocket/ShelfXB",
+        "/World/XY/XCarrier/Pocket/ShelfYB"
+      ],
+      "seated": true
+    }
+  ],
+  "peak_relative_mm": [
+    9.5367431640625e-05,
+    7.43865966796875e-05
+  ],
+  "z_limits_mm": [
+    286.5998840332031,
+    286.60009765625
+  ],
+  "retained": true,
+  "travel_mm": [
+    49.99958801269531,
+    39.999643325805664
+  ]
+}

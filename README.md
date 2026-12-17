@@ -2,6 +2,14 @@
 
 Real2Sim 仪器重建工作台。支持 RGB-D 采集、相机配准、几何重建、实拍贴图和 OpenUSD 导出，也可以导入已有的 CAD 模型。
 
+## 仪器目录
+
+| 仪器 | 入口 |
+| --- | --- |
+| [MI52-N 倒置显微镜](instruments/mi52-n/) | [六孔板版](instruments/mi52-n/MI52-N-6Well/MI52-N-6Well.usdc) · [空槽版](instruments/mi52-n/MI52-N-6Well/MI52-N-Pocket.usdc) · [演示](instruments/mi52-n/MI52-N-6Well/seating.mp4) |
+| [BCE224-1CCN 分析天平](instruments/bce224-1ccn/) | [asset.usda](instruments/bce224-1ccn/asset.usda)，保留整个模型目录 |
+| [CT-G165R 离心机](instruments/ct-g165r/) | [lab.usda](instruments/ct-g165r/lab.usda) · [GLB](instruments/ct-g165r/model.glb) |
+
 ## CT-G165R
 
 ![CT-G165R 实际 GLB 渲染](instruments/ct-g165r/preview.png)

@@ -1,0 +1,357 @@
+{
+  "visual_only": true,
+  "parts": {
+    "Feet": {
+      "closed": true,
+      "faces": 1264,
+      "components": 4
+    },
+    "Base": {
+      "closed": true,
+      "faces": 300,
+      "components": 1
+    },
+    "LowerTrim": {
+      "closed": true,
+      "faces": 156,
+      "components": 1
+    },
+    "Body": {
+      "closed": true,
+      "faces": 850,
+      "components": 1
+    },
+    "Bridge": {
+      "closed": true,
+      "faces": 256,
+      "components": 1
+    },
+    "Arch": {
+      "closed": true,
+      "faces": 888,
+      "components": 1
+    },
+    "RearPanel": {
+      "closed": true,
+      "faces": 400,
+      "components": 1
+    },
+    "IlluminatorRim": {
+      "closed": true,
+      "faces": 316,
+      "components": 1
+    },
+    "BlueHousing": {
+      "closed": true,
+      "faces": 7752,
+      "components": 1
+    },
+    "Ventilation": {
+      "closed": true,
+      "faces": 780,
+      "components": 5
+    },
+    "Stage": {
+      "closed": true,
+      "faces": 480,
+      "components": 1
+    },
+    "StageRing": {
+      "closed": true,
+      "faces": 960,
+      "components": 1
+    },
+    "ApertureTrim": {
+      "closed": true,
+      "faces": 960,
+      "components": 1
+    },
+    "SlideRail": {
+      "closed": true,
+      "faces": 156,
+      "components": 1
+    },
+    "SlideTop": {
+      "closed": true,
+      "faces": 156,
+      "components": 1
+    },
+    "Carrier": {
+      "closed": true,
+      "faces": 480,
+      "components": 1
+    },
+    "CarrierStops": {
+      "closed": true,
+      "faces": 312,
+      "components": 2
+    },
+    "Fasteners": {
+      "closed": true,
+      "faces": 1264,
+      "components": 4
+    },
+    "XYControl": {
+      "closed": true,
+      "faces": 956,
+      "components": 1
+    },
+    "Condenser": {
+      "closed": true,
+      "faces": 956,
+      "components": 1
+    },
+    "CondenserRing": {
+      "closed": true,
+      "faces": 960,
+      "components": 1
+    },
+    "FilterSlider": {
+      "closed": true,
+      "faces": 156,
+      "components": 1
+    },
+    "NosepieceBase": {
+      "closed": true,
+      "faces": 240,
+      "components": 1
+    },
+    "Bearing": {
+      "closed": true,
+      "faces": 316,
+      "components": 1
+    },
+    "Turret": {
+      "closed": true,
+      "faces": 1728,
+      "components": 1
+    },
+    "TurretRim": {
+      "closed": true,
+      "faces": 5936,
+      "components": 1
+    },
+    "TurretTrim": {
+      "closed": true,
+      "faces": 960,
+      "components": 1
+    },
+    "BarrelSeat0": {
+      "closed": true,
+      "faces": 316,
+      "components": 1
+    },
+    "Objective0": {
+      "closed": true,
+      "faces": 1440,
+      "components": 1
+    },
+    "Band0": {
+      "closed": true,
+      "faces": 960,
+      "components": 1
+    },
+    "Bezel0": {
+      "closed": true,
+      "faces": 864,
+      "components": 1
+    },
+    "Lens0": {
+      "closed": true,
+      "faces": 316,
+      "components": 1
+    },
+    "BarrelSeat1": {
+      "closed": true,
+      "faces": 316,
+      "components": 1
+    },
+    "Objective1": {
+      "closed": true,
+      "faces": 1440,
+      "components": 1
+    },
+    "Band1": {
+      "closed": true,
+      "faces": 960,
+      "components": 1
+    },
+    "Bezel1": {
+      "closed": true,
+      "faces": 864,
+      "components": 1
+    },
+    "Lens1": {
+      "closed": true,
+      "faces": 316,
+      "components": 1
+    },
+    "BarrelSeat2": {
+      "closed": true,
+      "faces": 316,
+      "components": 1
+    },
+    "Objective2": {
+      "closed": true,
+      "faces": 1440,
+      "components": 1
+    },
+    "Band2": {
+      "closed": true,
+      "faces": 960,
+      "components": 1
+    },
+    "Bezel2": {
+      "closed": true,
+      "faces": 864,
+      "components": 1
+    },
+    "Lens2": {
+      "closed": true,
+      "faces": 316,
+      "components": 1
+    },
+    "DustCap3": {
+      "closed": true,
+      "faces": 1728,
+      "components": 1
+    },
+    "CapKnurl3": {
+      "closed": true,
+      "faces": 28440,
+      "components": 90
+    },
+    "DustCap4": {
+      "closed": true,
+      "faces": 1728,
+      "components": 1
+    },
+    "CapKnurl4": {
+      "closed": true,
+      "faces": 28440,
+      "components": 90
+    },
+    "Focus0": {
+      "closed": true,
+      "faces": 636,
+      "components": 1
+    },
+    "Grip0": {
+      "closed": true,
+      "faces": 13272,
+      "components": 42
+    },
+    "FocusScale0": {
+      "closed": true,
+      "faces": 316,
+      "components": 1
+    },
+    "Focus1": {
+      "closed": true,
+      "faces": 636,
+      "components": 1
+    },
+    "Grip1": {
+      "closed": true,
+      "faces": 13272,
+      "components": 42
+    },
+    "FocusScale1": {
+      "closed": true,
+      "faces": 316,
+      "components": 1
+    },
+    "Port": {
+      "closed": true,
+      "faces": 316,
+      "components": 1
+    },
+    "BinocularSupport": {
+      "closed": true,
+      "faces": 156,
+      "components": 1
+    },
+    "PrismBlock": {
+      "closed": true,
+      "faces": 156,
+      "components": 1
+    },
+    "BinocularCollar": {
+      "closed": true,
+      "faces": 316,
+      "components": 1
+    },
+    "Ocular0": {
+      "closed": true,
+      "faces": 636,
+      "components": 1
+    },
+    "Eyecup0": {
+      "closed": true,
+      "faces": 960,
+      "components": 1
+    },
+    "EyeGlass0": {
+      "closed": true,
+      "faces": 316,
+      "components": 1
+    },
+    "OcularTrim0": {
+      "closed": true,
+      "faces": 316,
+      "components": 1
+    },
+    "Ocular1": {
+      "closed": true,
+      "faces": 636,
+      "components": 1
+    },
+    "Eyecup1": {
+      "closed": true,
+      "faces": 960,
+      "components": 1
+    },
+    "EyeGlass1": {
+      "closed": true,
+      "faces": 316,
+      "components": 1
+    },
+    "OcularTrim1": {
+      "closed": true,
+      "faces": 316,
+      "components": 1
+    },
+    "OcularHousings": {
+      "closed": true,
+      "faces": 632,
+      "components": 2
+    },
+    "BaseSwitch": {
+      "closed": true,
+      "faces": 156,
+      "components": 1
+    },
+    "PowerIndicator": {
+      "closed": true,
+      "faces": 156,
+      "components": 1
+    },
+    "IlluminatorCap": {
+      "closed": true,
+      "faces": 316,
+      "components": 1
+    }
+  },
+  "independent_validation": false,
+  "source": "MI52-N RGB-D side and top profiles plus manual stage dimensions. Approximate visual model.",
+  "objective_count": 3,
+  "covered_positions": 2,
+  "inferred": [
+    "turret tilt and barrel dimensions",
+    "underside",
+    "joint and lens details",
+    "knobs and internal parts",
+    "surface materials",
+    "occluded geometry"
+  ]
+}

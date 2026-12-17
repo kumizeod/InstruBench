@@ -1,0 +1,66 @@
+{
+  "tag_rms_px": {
+    "view000": 0.8938097309790334,
+    "view004": null,
+    "view005": null,
+    "view006": 1.0372099986574619,
+    "view008": 0.7678864202946426,
+    "view009": 0.54397386410813,
+    "view010": 0.48525902184532943,
+    "view011": 1.2377947414469892,
+    "view012": 0.8225677977020791,
+    "view013": 0.8650899659468207,
+    "view014": 0.699150446280329,
+    "view015": 0.5758116237027703,
+    "view016": 0.5820210542907379,
+    "view017": 0.330307533679173,
+    "view018": 0.7474137548219353
+  },
+  "instruments": {
+    "Instrument": {
+      "program": null,
+      "assembly": null,
+      "fused_views": [
+        "view000",
+        "view004",
+        "view005",
+        "view006",
+        "view008",
+        "view009",
+        "view010",
+        "view011",
+        "view012",
+        "view013",
+        "view014",
+        "view015",
+        "view016",
+        "view017",
+        "view018"
+      ],
+      "estimated_bounds": null,
+      "unsupported_face_fraction_removed": 0.0987518554722856,
+      "appearance": {
+        "filled_loops": 35,
+        "open_edges": 12681,
+        "display_only": true
+      },
+      "poorly_seen_face_fraction": 0.00024324118884131045,
+      "extents_m": [
+        0.29368511587381363,
+        0.552539585351643,
+        0.528430562466383
+      ],
+      "xyz": [
+        0.003347797840833666,
+        -0.08376979744419308,
+        0.27269816042482853
+      ],
+      "rpy": null,
+      "views": {}
+    }
+  },
+  "isaac": "pending",
+  "validation": "Display only. Includes prior holdout. No independent check.",
+  "colliders": 2,
+  "assets_resolved": true
+}

@@ -1,0 +1,28 @@
+{
+  "model": "old",
+  "columns": "x_rel_mm y_rel_mm z_mm roll_deg pitch_deg yaw_deg stage_x_mm stage_y_mm",
+  "trials": [
+    {
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "pose": [
+        6.425354114733636,
+        7.742013891149082,
+        302.03863525390625,
+        16.8717186236025,
+        1.891372588310255,
+        -6.210761356351597,
+        -0.0008665239438414574,
+        4.0125332390061885e-08
+      ],
+      "supports": [
+        "/World/XY/XCarrier/Carrier/Visual",
+        "/World/XY/YRail/SlideTop/Visual"
+      ],
+      "seated": false
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "source": "scan",
+  "claude": "off",
+  "tolerance_mm": 1,
+  "local_rgbd": true,
+  "dimension_errors_mm": []
+}

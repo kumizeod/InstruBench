@@ -1,0 +1,158 @@
+{
+  "tag_rms_px": {
+    "view000": 0.8938097309790334,
+    "view004": null,
+    "view005": null,
+    "view006": 1.0372099986574619,
+    "view008": 0.7678864202946426,
+    "view009": 0.54397386410813,
+    "view010": 0.48525902184532943,
+    "view011": 1.2377947414469892,
+    "view012": 0.8225677977020791,
+    "view013": 0.8650899659468207,
+    "view014": 0.699150446280329,
+    "view015": 0.5758116237027703,
+    "view016": 0.5820210542907379,
+    "view017": 0.330307533679173,
+    "view018": 0.7474137548219353
+  },
+  "instruments": {
+    "Instrument": {
+      "program": null,
+      "assembly": null,
+      "fused_views": [
+        "view000",
+        "view004",
+        "view005",
+        "view008",
+        "view009",
+        "view010",
+        "view011",
+        "view012",
+        "view013",
+        "view014",
+        "view015",
+        "view016",
+        "view017",
+        "view018"
+      ],
+      "estimated_bounds": null,
+      "unsupported_face_fraction_removed": 0.0730417146302691,
+      "depth_holdout": {
+        "view006": {
+          "mask_pixels": 63308,
+          "sensor_valid": 1.0,
+          "paired_coverage": 0.8549788336387186,
+          "paired_pixels": 54127,
+          "median_abs_mm": 2.1907687187194824,
+          "p95_abs_mm": 164.62583923339844,
+          "bias_mm": 15.589275360107422,
+          "within_1mm_fraction": 0.2534409813956066,
+          "review": "inspect calibration or rescan"
+        }
+      },
+      "poorly_seen_face_fraction": 7.468483001732688e-06,
+      "extents_m": [
+        0.2918982766568661,
+        0.5549999959766865,
+        0.5008729631081223
+      ],
+      "xyz": [
+        0.0015508425980806373,
+        -0.08500000275671482,
+        0.26106350652500987
+      ],
+      "rpy": null,
+      "views": {
+        "view006": {
+          "iou": 0.846167784018844,
+          "holdout": true
+        }
+      }
+    }
+  },
+  "isaac": "pending",
+  "colliders": 2,
+  "assets_resolved": true,
+  "mixed_issues": [
+    "tabletop_mask_estimated",
+    "independent_metrology_missing",
+    "estimated_tag_map"
+  ],
+  "reference_dimensions": {
+    "stage_width": {
+      "value": 227.0,
+      "unit": "mm",
+      "approx": false,
+      "source": "MI52-N.md",
+      "context": "MI52-N manual p8 "
+    },
+    "stage_depth": {
+      "value": 208.0,
+      "unit": "mm",
+      "approx": false,
+      "source": "MI52-N.md",
+      "context": "MI52-N manual p8 "
+    },
+    "glass_outer_diameter": {
+      "value": 118.0,
+      "unit": "mm",
+      "approx": false,
+      "source": "MI52-N.md",
+      "context": "MI52-N manual p8 "
+    },
+    "glass_inner_diameter": {
+      "value": 68.0,
+      "unit": "mm",
+      "approx": false,
+      "source": "MI52-N.md",
+      "context": "MI52-N manual p8 "
+    },
+    "travel_x": {
+      "value": 135.0,
+      "unit": "mm",
+      "approx": false,
+      "source": "MI52-N.md",
+      "context": "MI52-N manual p8 "
+    },
+    "travel_y": {
+      "value": 77.0,
+      "unit": "mm",
+      "approx": false,
+      "source": "MI52-N.md",
+      "context": "MI52-N manual p8 "
+    }
+  },
+  "registration_summary": {
+    "fused": [
+      "view000",
+      "view004",
+      "view005",
+      "view008",
+      "view009",
+      "view010",
+      "view011",
+      "view012",
+      "view013",
+      "view014",
+      "view015",
+      "view016",
+      "view017",
+      "view018"
+    ],
+    "holdout": [
+      "view006"
+    ],
+    "reference_only": {
+      "view020": "Insufficient RGB-D matches",
+      "view022": "Insufficient RGB-D matches",
+      "view023": "Insufficient RGB-D matches",
+      "view024": "Insufficient RGB-D matches",
+      "view025": "Insufficient RGB-D matches",
+      "view026": "Insufficient RGB-D matches",
+      "view027": "Insufficient RGB-D matches",
+      "view021": "Too little foreground"
+    }
+  },
+  "limitations": "Width and depth bound the search volume. Height, interior and holes are not forced to nominal sizes. Occluded surfaces may be absent."
+}

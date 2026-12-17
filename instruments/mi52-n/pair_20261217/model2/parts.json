@@ -1,0 +1,58 @@
+{
+  "programs": {},
+  "parts": {
+    "Instrument": {
+      "program": null,
+      "assembly": null,
+      "fused_views": [
+        "view000",
+        "view004",
+        "view005",
+        "view008",
+        "view009",
+        "view010",
+        "view011",
+        "view012",
+        "view013",
+        "view014",
+        "view015",
+        "view016",
+        "view017",
+        "view018"
+      ],
+      "estimated_bounds": null,
+      "unsupported_face_fraction_removed": 0.0730417146302691,
+      "depth_holdout": {
+        "view006": {
+          "mask_pixels": 63308,
+          "sensor_valid": 1.0,
+          "paired_coverage": 0.8549788336387186,
+          "paired_pixels": 54127,
+          "median_abs_mm": 2.1907687187194824,
+          "p95_abs_mm": 164.62583923339844,
+          "bias_mm": 15.589275360107422,
+          "within_1mm_fraction": 0.2534409813956066,
+          "review": "inspect calibration or rescan"
+        }
+      },
+      "poorly_seen_face_fraction": 7.468483001732688e-06,
+      "extents_m": [
+        0.2918982766568661,
+        0.5549999959766865,
+        0.5008729631081223
+      ],
+      "xyz": [
+        0.0015508425980806373,
+        -0.08500000275671482,
+        0.26106350652500987
+      ],
+      "rpy": null,
+      "views": {
+        "view006": {
+          "iou": 0.846167784018844,
+          "holdout": true
+        }
+      }
+    }
+  }
+}

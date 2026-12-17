@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "stage": "real2sim",
+  "geometry": "needs_review",
+  "scene": "lab.usda",
+  "parts": "parts.json",
+  "units": "m",
+  "up": "Z",
+  "review": "review.json",
+  "design_tool": "pending",
+  "benchmark": "pending"
+}

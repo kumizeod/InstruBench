@@ -1,0 +1,65 @@
+{
+  "model": "control",
+  "columns": "x_rel_mm y_rel_mm z_mm roll_deg pitch_deg yaw_deg stage_x_mm stage_y_mm",
+  "trials": [
+    {
+      "offset": [
+        3,
+        0,
+        0
+      ],
+      "pose": [
+        0.6940614033848114,
+        -0.006782565799351659,
+        286.6000671386719,
+        -2.9476677218082203e-07,
+        -4.95392467265484e-06,
+        -0.0007024621735313748,
+        -4.8786468198613875e-09,
+        3.4061070408597516e-08
+      ],
+      "supports": [
+        "/World/XY/XCarrier/Pocket/ShelfXA",
+        "/World/XY/XCarrier/Pocket/ShelfXB",
+        "/World/XY/XCarrier/Pocket/ShelfYA",
+        "/World/XY/XCarrier/Pocket/ShelfYB"
+      ],
+      "seated": true
+    },
+    {
+      "offset": [
+        0,
+        0,
+        0
+      ],
+      "pose": [
+        -1.2644737523714866e-06,
+        -3.8660043877314365e-06,
+        286.6000671386719,
+        -2.719549562034019e-07,
+        -1.1817902936048212e-06,
+        2.4401380424189678e-06,
+        3.3874329119498725e-08,
+        5.130712210643651e-08
+      ],
+      "supports": [
+        "/World/XY/XCarrier/Pocket/ShelfXA",
+        "/World/XY/XCarrier/Pocket/ShelfXB"
+      ],
+      "seated": true
+    }
+  ],
+  "peak_relative_mm": [
+    5.1021575927734375e-05,
+    5.245208740234375e-05
+  ],
+  "z_limits_mm": [
+    286.5999450683594,
+    286.6001281738281
+  ],
+  "retained": true,
+  "travel_mm": [
+    49.99957275390625,
+    39.99962615966797
+  ]
+}

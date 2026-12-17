@@ -1,0 +1,11 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    upAxis = "Z"
+    subLayers = [@./MI52-N-6Well.usdc@]
+)
+over "World"
+{
+    over "Plate" (active = false) {}
+}

@@ -1,0 +1,46 @@
+{
+  "programs": {},
+  "parts": {
+    "Instrument": {
+      "program": null,
+      "assembly": null,
+      "fused_views": [
+        "view000",
+        "view004",
+        "view005",
+        "view006",
+        "view008",
+        "view009",
+        "view010",
+        "view011",
+        "view012",
+        "view013",
+        "view014",
+        "view015",
+        "view016",
+        "view017",
+        "view018"
+      ],
+      "estimated_bounds": null,
+      "unsupported_face_fraction_removed": 0.0987518554722856,
+      "appearance": {
+        "filled_loops": 35,
+        "open_edges": 12681,
+        "display_only": true
+      },
+      "poorly_seen_face_fraction": 0.00024324118884131045,
+      "extents_m": [
+        0.29368511587381363,
+        0.552539585351643,
+        0.528430562466383
+      ],
+      "xyz": [
+        0.003347797840833666,
+        -0.08376979744419308,
+        0.27269816042482853
+      ],
+      "rpy": null,
+      "views": {}
+    }
+  }
+}
