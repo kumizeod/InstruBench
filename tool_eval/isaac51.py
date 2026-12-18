@@ -11,6 +11,13 @@ def add_contact_view(world, name, source, targets):
     """Call before world.reset(). Use one source shape and ordered exact collider paths."""
     from isaacsim.core.prims import RigidPrim
     targets = list(targets)
+    import omni.usd
+    from pxr import UsdPhysics as P
+    stage = omni.usd.get_context().get_stage()
+    for path in targets:
+        prim = stage.GetPrimAtPath(path)
+        if not prim or not prim.HasAPI(P.CollisionAPI) or not P.CollisionAPI(prim).GetCollisionEnabledAttr().Get():
+            raise ValueError(f"missing or disabled target collider: {path}")
     if not targets or len(set(targets)) != len(targets):
         raise ValueError("provide unique target collider paths")
     return world.scene.add(RigidPrim(
@@ -27,6 +34,8 @@ def position(view):
 
 
 def forces_n(view, dt, count):
+    if not isfinite(dt) or dt <= 0 or count < 1:
+        raise ValueError("invalid contact dt or filter count")
     matrix = view.get_contact_force_matrix(dt=dt)
     if matrix is None or len(matrix) != 1 or len(matrix[0]) != count:
         raise ValueError("missing or ambiguous contact matrix")

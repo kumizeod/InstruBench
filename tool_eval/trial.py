@@ -19,12 +19,15 @@ class Rules:
     timeout_s: float
     force_n: float
     contact_steps: int = 1
+    max_jump_m: float | None = None
 
     def __post_init__(self):
         if not all(isfinite(v) and v > 0 for v in (self.grip_s, self.goal_s, self.timeout_s, self.force_n)):
             raise ValueError("windows, deadline and force threshold must be positive and finite")
         if type(self.contact_steps) is not int or self.contact_steps < 1:
             raise ValueError("invalid contact window")
+        if self.max_jump_m is not None and not (isfinite(self.max_jump_m) and self.max_jump_m > 0):
+            raise ValueError("invalid trajectory bound")
 
 
 class Trial:
@@ -67,6 +70,8 @@ class Trial:
         if forces_n.keys() != self.streak.keys() or not all(
                 isfinite(f) and f >= 0 for f in forces_n.values()):
             raise ValueError("missing or invalid forbidden pair forces")
+        if self.rules.max_jump_m is not None and dist(self.previous,p) > self.rules.max_jump_m:
+            raise RuntimeError("gripper reference jumped")
         self.steps += 1
         self.path += dist(self.previous, p)
         self.previous = p
