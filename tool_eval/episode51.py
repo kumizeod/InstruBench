@@ -90,7 +90,17 @@ def episode(app, c, key, folder, mode="normal", gui=False):
                 i = trial.steps
                 if i % stride == 0:
                     command = plan[min(len(plan) - 1, i // stride)]
-                    arm.apply_action(ArticulationAction(joint_positions=command))
+                    try:
+                        arm.apply_action(ArticulationAction(joint_positions=command))
+                    except (Exception, KeyboardInterrupt) as error:
+                        # Only the command failed. All elapsed steps have full telemetry.
+                        if not i:
+                            raise
+                        reason = f"command failed: {type(error).__name__}: {error}"
+                        trial.finish(
+                            "abort" if isinstance(error, KeyboardInterrupt) else "crash"
+                        )
+                        break
                 sensor.reset()
                 w.step(render=False)
                 if gui and i % (hz // 60) == 0:
@@ -143,7 +153,7 @@ def episode(app, c, key, folder, mode="normal", gui=False):
                 )
                 if mode == "miss" and i >= hz * 1.5:
                     trial.finish("abort")
-                if mode == "drop" and trial.violation:
+                if mode == "drop" and trial.violation and i >= hz * 2:
                     trial.finish("abort")
         r = trial.result
         if not reason and not r.success:

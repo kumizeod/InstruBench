@@ -140,7 +140,7 @@ def main():
     )
     modes = ["normal"] * len(plan)
     if args.validation:
-        modes = ["miss", "drop", "partial", "neighbor", "spill", "timeout", "sensor"]
+        modes = ["spill", "drop", "miss", "partial", "neighbor", "timeout", "sensor"]
         plan = [("T03-out", "fork", "both", f"01-{m}") for m in modes]
     freeze(folder, c, plan, args)
     sys.argv = sys.argv[:1]

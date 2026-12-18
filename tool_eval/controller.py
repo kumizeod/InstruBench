@@ -78,9 +78,9 @@ def program(c, mode):
                     [2.8, 3.4, 3.99, 4.18, 4.38, 4.65],
                     [0, 0.029, 0.029, 0.012, 0.038, 0.01],
                 )
-            if mode == "spill" and sec > 5.04:
-                u = min(1, (sec - 5.04) / 0.16)
-                q = pose(*(up - 0.065 * t * u * u * (3 - 2 * u)), cl)
+            if mode == "spill" and sec > 4.74:
+                u = min(1, (sec - 4.74) / 0.10)
+                q = pose(*(up - 0.080 * t * u * u * (3 - 2 * u)), cl)
             plan.append(q)
         start = np.array(target)
     return pose(*states[0]), plan
