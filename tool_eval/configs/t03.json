@@ -146,5 +146,75 @@
   "witness_mass": 0.05,
   "restitution": 0.0,
   "rest_offset": 0.0,
-  "sleep_threshold": 0.0
+  "sleep_threshold": 0.0,
+  "frames": {
+    "task": [
+      0,
+      0.2588190451,
+      0,
+      0.9659258263
+    ],
+    "grasp": [
+      0,
+      1,
+      0,
+      0
+    ]
+  },
+  "perturbations": {
+    "P1": {
+      "frame": "world",
+      "directions": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          -1,
+          0,
+          0
+        ]
+      ],
+      "magnitudes": [
+        0.004
+      ]
+    },
+    "P2": {
+      "frame": "world",
+      "directions": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          -1
+        ]
+      ],
+      "magnitudes": [
+        0.05
+      ]
+    },
+    "P3": {
+      "frame": "task",
+      "directions": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          -1,
+          0,
+          0
+        ]
+      ],
+      "magnitudes": [
+        0.003
+      ]
+    }
+  }
 }

@@ -205,45 +205,8 @@ def build(s, c, design, condition, case, home):
     tool.AddOrientOp().Set(Gf.Quatf(1))
     tp = tool.GetPrim()
     P.RigidBodyAPI.Apply(tp)
-    specs = c["tools"][design]
-    mass = P.MassAPI.Apply(tp)
-    mass.CreateMassAttr(specs["mass"])
-    mass.CreateCenterOfMassAttr(tuple(specs["com"]))
-    mass.CreateDiagonalInertiaAttr(tuple(specs["inertia"]))
-    box("Tool/Handle", (sx, sy, sz), (0, 0, 0))
-    depth = c["fork_depth"]
-    width = specs["gap"] / 2 + c["tine_width"]
-    off = c["shaft_offset"]
-    box("Tool/Neck", (0.009, 0.008, 0.023), (0, 0, -sz / 2 - 0.0115))
-    box("Tool/Arm", (off + 0.006, 0.008, 0.008), (off / 2, 0, -0.041))
-    box("Tool/Shaft", (0.005, 0.009, depth - 0.047), (off, 0, -(depth + 0.043) / 2))
-    box("Tool/Bridge", (0.004, 2 * width, 0.003), (off, 0, -depth + 0.001), True)
-    for i, sign in enumerate([-1, 1]):
-        tine = G.Capsule.Define(s, "/World/Tool/Tine" + str(i))
-        tine.CreateRadiusAttr(c["tine_radius"])
-        tine.CreateAxisAttr("X")
-        tine.CreateHeightAttr(c["tine_length"])
-        tine.AddTranslateOp().Set(
-            (
-                off + c["tine_length"] * 0.5 * math.sqrt(0.75),
-                sign * (specs["gap"] / 2 + c["tine_radius"]),
-                -depth - c["tine_length"] * 0.25,
-            )
-        )
-        tine.AddRotateYOp().Set(30)
-        P.CollisionAPI.Apply(tine.GetPrim())
-    # Passive roof above cap, leaving an open radial entry for the tube flange.
-    roof = c["keeper_offset"]
-    box(
-        "Tool/Roof",
-        (0.022, 0.015, 0.0015),
-        (
-            off + 0.011 * math.sqrt(0.75) + roof * 0.5,
-            0,
-            -depth - 0.0055 + roof * math.sqrt(0.75),
-        ),
-        True,
-    )
+    from .tools51 import populate
+    populate(s,tp,c,design,box)
     mat = UsdShade.Material.Define(s, "/World/GripMaterial")
     m = P.MaterialAPI.Apply(mat.GetPrim())
     m.CreateStaticFrictionAttr(c["friction"][0])

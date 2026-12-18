@@ -4,6 +4,7 @@ from itertools import product
 import numpy as np
 from scipy.spatial.transform import Rotation
 from .trial import t03_out
+from .perturb import GripTrace
 from .isaac51 import held_by_fingers
 from .contacts51 import pair, PADS
 
@@ -47,6 +48,7 @@ class Judge:
         self.wrong = False
         self.unsupported = False
         self.touched = False
+        self.track = GripTrace(c["nominal"], c["grip"]) if c.get("level") else None
 
     def read(self, f):
         c = self.c
@@ -55,13 +57,19 @@ class Judge:
         u, v = pose(self.views["Tube01"])
         rel = (g.inv().apply(p - gp), (g.inv() * r).as_quat()[[3, 0, 1, 2]])
         pads = [f.get(pair("Tool", side), 0) for side in PADS]
-        held = held_by_fingers(rel, c["nominal"], pads, **c["grip"])
+
         stand = f.get(pair("Tool", "stand"), 0)
         if p[2] > c["pickup"][2] + c["support_clearance"]:
             self.unsupported = True
         free = bool(
             self.unsupported and not stand and not f.get(pair("Tool", "Table"), 0)
         )
+        extra = {"gripper_q": g.as_quat().tolist()}
+        if self.track:
+            held, metrics = self.track.read(rel, pads, free)
+            extra.update(metrics)
+        else:
+            held = held_by_fingers(rel, c["nominal"], pads, **c["grip"])
         vertices = v.apply(VERTICES) + u
         clearance = float(np.min((vertices - self.origin) @ self.axis))
         touch = f.get(pair("Tool", "Tube01"), 0)
@@ -105,6 +113,7 @@ class Judge:
             gp,
             signals,
             dict(
+                **extra,
                 tool=p.tolist(),
                 tool_q=r.as_quat().tolist(),
                 tube=u.tolist(),

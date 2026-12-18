@@ -60,8 +60,12 @@ def parse():
 def results(folder):
     reports = evaluate(read(folder / "plan.csv", plan=True), read(folder / "log.csv"))
     save(folder / "results.csv", reports[0].keys(), reports)
+    level = json.loads((folder / "config.json").read_text()).get("level", "legacy")
+    (folder / "results.json").write_text(
+        json.dumps(dict(level=level, results=reports), indent=2)
+    )
     lines = [
-        "# T03-out · provisional · development only",
+        f"# {reports[0]['task']} · {level} · provisional · development only",
         "",
         "| Tool | GSR ↑ | CSR ↑ | SR ↑ | Worst SR ↑ | Time ↓ | Path Length ↓ | Collision Rate ↓ | Common |",
         "|---|---|---|---|---|---|---|---|---|",
@@ -93,7 +97,9 @@ def results(folder):
     (folder / "report.md").write_text("\n".join(lines) + "\n")
 
 
-def freeze(folder, c, plan, args):
+def freeze(
+    folder, c, plan, args, assets=("robot/sr5_rg75/usd", "instruments/ct-g165r")
+):
     folder.mkdir(parents=True)
     (folder / "trajectories").mkdir()
     save(folder / "plan.csv", KEY, (dict(zip(KEY, key)) for key in plan))
@@ -103,7 +109,7 @@ def freeze(folder, c, plan, args):
         folder / "plan.csv",
         *(ROOT / "tool_eval").glob("*.py"),
     ]
-    for rel in ["robot/sr5_rg75/usd", "instruments/ct-g165r"]:
+    for rel in assets:
         files.extend(
             p for p in (ROOT / rel).rglob("*") if p.suffix in [".usda", ".usdc", ".usd"]
         )
@@ -145,6 +151,10 @@ def main():
         modes = ["spill", "drop", "miss", "partial", "neighbor", "timeout", "sensor"]
         plan = [("T03-out", "fork", "both", f"01-{m}") for m in modes]
     freeze(folder, c, plan, args)
+    execute(folder, c, plan, modes, args)
+
+
+def execute(folder, c, plan, modes, args, episode=None):
     sys.argv = sys.argv[:1]
     from isaacsim import SimulationApp
 
@@ -159,7 +169,8 @@ def main():
         if not any(str(v).startswith("5.1.") for v in version):
             raise RuntimeError("Isaac Sim 5.1 required")
         (folder / "version.json").write_text(json.dumps(version))
-        from .episode51 import episode
+        if episode is None:
+            from .episode51 import episode
 
         with (
             (folder / "log.csv").open("x", newline="") as log,

@@ -37,6 +37,10 @@ def synthetic():
 
 
 def main():
+    import sys
+    if sys.argv[1:2]==["run"]:
+        from .levels import main as run
+        return run(sys.argv[2:])
     parser = argparse.ArgumentParser(description="InstruBench paired tool scoring")
     commands = parser.add_subparsers(dest="command", required=True)
     demo = commands.add_parser("demo", help="synthetic fixture only")

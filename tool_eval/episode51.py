@@ -13,13 +13,22 @@ from .contacts51 import Contacts, FORBIDDEN, pair
 from .t03 import Judge, pose
 
 
-def episode(app, c, key, folder, mode="normal", gui=False):
+def episode(app, c, key, folder, mode="normal", gui=False, disturbance=None):
     _, design, condition, case = key
     ctx = omni.usd.get_context()
     ctx.new_stage()
     s = ctx.get_stage()
-    home, plan = program(c, mode)
-    base, tubes = build(s, c, design, condition, int(case.split("-")[0]), home)
+    checkpoints = {}
+    observed = {}
+    home, plan = program(c, mode, disturbance, checkpoints)
+    base, tubes = build(
+        s,
+        c,
+        design,
+        c.get("layout", "both") if c.get("level") else condition,
+        int(case.split("-")[0]),
+        home,
+    )
     while ctx.get_stage_loading_status()[2]:
         app.update()
     hz = c["hz"]
@@ -118,6 +127,23 @@ def episode(app, c, key, folder, mode="normal", gui=False):
                     sensor.reset()
                 f = sensor.sample()
                 gp, signals, detail = judge.read(f)
+                if i + 1 in checkpoints:
+                    from scipy.spatial.transform import Rotation
+
+                    name, target = checkpoints[i + 1]
+                    rot = (
+                        Rotation.from_quat(detail["gripper_q"])
+                        * Rotation.from_quat([0, 1, 0, 0]).inv()
+                    )
+                    observed[name] = dict(
+                        step=i + 1,
+                        reference_error_m=(gp - target).tolist(),
+                        rotation_error_rad=rot.as_rotvec().tolist(),
+                        tool_m=detail["tool"],
+                        tool_q=detail["tool_q"],
+                    )
+                if detail.get("slip") is not None and "initial_offset" not in observed:
+                    observed["initial_offset"] = dict(step=i + 1, **detail["offset"])
                 before = len(trial.events)
                 trial.step(gp, {k: f.get(k, 0.0) for k in FORBIDDEN}, **signals)
                 for e in trial.events[before:]:
@@ -167,6 +193,8 @@ def episode(app, c, key, folder, mode="normal", gui=False):
             key=key,
             mode=mode,
             forbidden=FORBIDDEN,
+            planned=disturbance,
+            measured=observed,
             dt=dt,
             steps=trial.steps,
             grip_step=gripped_at,
