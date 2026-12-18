@@ -130,3 +130,7 @@ inventory.py 从训练视角中选最多六张，生成 registered/inventory.jso
 在重建环境执行 python benchmark.py，从 AstraExample/scene/lab.usda 读取网格。基准把解析模型表面按面积采样 50,000 点，排除贴桌底面，不额外做刚体配准，并反向采样网格。输出见 AstraExample/geometry.json。该解析测试的真值到网格 P95 为 0.765 mm，反向为 0.708 mm，外包尺寸误差为 +7.07、+7.38、+1.66 mm。留出视角深度差 P95 为 2.57 mm，配对覆盖率为 91.78%。虽然训练不提供真值尺寸或真值掩膜，模拟深度只在仪器表面有值，背景深度为空，而且姿态与生成器共享，明显比现场容易。不得据此宣称 335 实机达到毫米级。
 
 若要利用缓存重新构建，执行 python build.py AstraExample --out Rebuilt335。拟合采用三近邻观测支持过滤，默认阈值为 max(2 mm, 1.15 × 体素边长)，可通过部件的 support_radius_m 改动。调参后应另留新的测试视角。原始几何和纹理的误差来源不同，最终验收应以独立基准件和关键特征测量值为准。
+
+## Isaac Sim 5.1 工具评测
+
+[Ubuntu 运行与 T03-out 物理验证](tool_eval/UBUNTU51.md) 使用仓库内 SR5、RG75、CT-G165R 和独立刚体测试叉。开发试验仅用于评估采集和判定链路。七项指标、计划与 CSV 规范见 [tool_eval](tool_eval/README.md)。

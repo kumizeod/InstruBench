@@ -60,7 +60,7 @@ T03-out,A,empty,01,1,1,0,0,ok,12.4,0.48
 
 - 表头与列序固定，UTF-8。按前四列唯一配对，所有工具共享相同条件和场景编号，各条件样本数相同。日志缺行、多行、重复或字段非法将拒绝计分。
 - 四个标志使用 0 或 1。grip 和 goal 是通过持续窗口后的结果。collision 和 violation 是全程锁存标志。status 为 ok、timeout、abort、crash。失败试次也须保留实际时间、路径和碰撞观测。采集缺失时中止核查，不能将未知碰撞填零。导入已有日志时，采集端负责按冻结任务卡判定窗口和时限。
-- T03-out 试点按 empty、left、right、both 四种邻孔占用各 20 个场景。用同一编号复现对应初态，提前随机化执行顺序。计划首行起即为采集顺序。冻结控制器、适配预算、指垫、力限、频率、阈值、支撑与碰撞规则。保留计划、工具及场景版本和标定记录。
+- T03-out 正式方案按 empty、left、right、both 四种邻孔占用各 20 个场景。用同一编号复现对应初态，提前随机化执行顺序。计划首行起即为采集顺序。冻结控制器、适配预算、指垫、力限、频率、阈值、支撑与碰撞规则。保留计划、工具及场景版本和标定记录。
 
 ## Ubuntu 与 Isaac Sim 5.1
 
@@ -119,3 +119,7 @@ collect("plan.csv", "log.csv", "events.jsonl", start_case)
 - [NVIDIA Isaac Sim 5.1 接触示例](https://docs.isaacsim.omniverse.nvidia.com/5.1.0/python_scripting/environment_setup.html) 和 [RigidPrim API](https://docs.isaacsim.omniverse.nvidia.com/5.1.0/py/source/extensions/isaacsim.core.prims/docs/index.html) 是采集接口依据。
 
 七项指标组合、共同成功交集、禁碰否决和最差工况的具体口径由 InstruBench 自行定义。以上项目提供实现思路。所有物理阈值均需针对工装独立标定。
+
+## 真实物理试点
+
+参见 [Ubuntu 5.1 运行说明](UBUNTU51.md) 和 [实测结果与已知局限](PILOT.md)。开发版的任务驱动在 run.py，试次判定仍复用 Trial，指标仍复用 evaluate。复合碰撞体使用逐物理步的 PhysX 报告，独立落块测试使用 RigidPrim 的过滤力矩阵。两条路径分别验证。可用 replay.py 复核原始逐步观测到试次和指标的计算。

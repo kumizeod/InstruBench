@@ -3,7 +3,7 @@
 import argparse, json, math
 from pathlib import Path
 from .scoring import read, evaluate
-from .replay import replay
+from .replay import replay, verify_trial
 
 
 def inspect(pilot, validation):
@@ -17,6 +17,13 @@ def inspect(pilot, validation):
     }
     if len(meta) != 7 or set(plan) != {tuple(r["key"]) for r in meta.values()}:
         raise ValueError("missing validation trial")
+
+    cfg = json.loads((validation / "config.json").read_text())
+    if set(cases) != set(plan) - {tuple(meta["sensor"]["key"])}:
+        raise ValueError("expected exactly one unscorable sensor trial")
+    for mode, event in meta.items():
+        if mode != "sensor":
+            verify_trial(validation, cfg, tuple(event["key"]), event, cases)
 
     def get(mode):
         return cases[tuple(meta[mode]["key"])]
