@@ -72,6 +72,14 @@ def results(folder):
     ]
     for r in reports:
         print(render(r), flush=True)
+        if level == 2:
+            print(
+                "  ".join(
+                    f"{k} SR {v:.2f} %"
+                    for k, v in json.loads(r["condition_sr_pct"]).items()
+                ),
+                flush=True,
+            )
         values = [
             "N/A" if r[k] is None else f"{r[k]:.4f} {unit}" for _, k, unit in METRICS
         ]
@@ -109,6 +117,9 @@ def freeze(
         folder / "plan.csv",
         *(ROOT / "tool_eval").glob("*.py"),
     ]
+    for name, spec in c.get("tools", {}).items():
+        if isinstance(spec, dict) and "asset" in spec:
+            files.append((ROOT / spec["asset"]).resolve(strict=True))
     for rel in assets:
         files.extend(
             p for p in (ROOT / rel).rglob("*") if p.suffix in [".usda", ".usdc", ".usd"]
@@ -197,6 +208,8 @@ def execute(folder, c, plan, modes, args, episode=None):
                     if mode == "sensor" and "reference contact" in str(e):
                         continue
                     raise
+                event.update(key=key, success=r.success, status=r.status)
+                event.setdefault("reason", None if r.success else r.status)
                 print("END", key, r, event["reason"], flush=True)
                 events.write(json.dumps(event) + "\n")
                 events.flush()

@@ -1,6 +1,7 @@
 """One level per campaign. Task adapters own scene, policy and observations."""
 
 import argparse, importlib, json, random, re
+from copy import deepcopy
 from pathlib import Path
 from datetime import datetime, timezone
 from typing import Protocol
@@ -41,7 +42,7 @@ def schedule(task, tools, level, cases, c):
                 key = (task, t, condition, case)
                 if key in plan:
                     raise ValueError("duplicate trial")
-                plan[key] = noise
+                plan[key] = deepcopy(noise)
     keys = list(plan)
     random.Random(c["seed"]).shuffle(keys)
     return {k: plan[k] for k in keys}
@@ -100,6 +101,7 @@ def main(argv):
     )
 
     def run_one(app, c, key, folder, mode, gui):
+        c = deepcopy(c)
         if a.level == 3:
             from .agent import rollout
 
