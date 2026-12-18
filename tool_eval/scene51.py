@@ -74,7 +74,7 @@ def robot(s, home, c):
     ).SetTargets([])
     for p in Usd.PrimRange(r.GetPrim()):
         if p.HasAPI(P.RigidBodyAPI):
-            X.PhysxRigidBodyAPI.Apply(p).CreateDisableGravityAttr(True)
+            X.PhysxRigidBodyAPI.Apply(p).CreateDisableGravityAttr(c["robot_gravity_compensation"])
         if p.IsA(P.PrismaticJoint):
             drive = P.DriveAPI.Get(p, "linear")
             drive.CreateStiffnessAttr(c["finger_k"])
@@ -83,7 +83,7 @@ def robot(s, home, c):
     art = X.PhysxArticulationAPI.Apply(r.GetPrim())
     art.CreateSolverPositionIterationCountAttr(c["iterations"][0])
     art.CreateSolverVelocityIterationCountAttr(c["iterations"][1])
-    art.CreateSleepThresholdAttr(0.0)
+    art.CreateSleepThresholdAttr(c["sleep_threshold"])
     return next(
         str(p.GetPath())
         for p in Usd.PrimRange(r.GetPrim())
@@ -100,7 +100,7 @@ def tube_colliders(stage, path, c):
         h = src.GetHeightAttr().Get() / 2
         r = src.GetRadiusAttr().Get()
         z0 = src.GetPrim().GetAttribute("xformOp:translate").Get()[2]
-        n = 48
+        n = c["tube_hull_sides"]
         m = G.Mesh.Define(stage, path + "/" + part + "Hull")
         m.CreatePointsAttr(
             [
@@ -162,7 +162,7 @@ def build(s, c, design, condition, case, home):
         q = Gf.Quatf(turn.GetQuat()) * q
         axis = Gf.Rotation(Gf.Quatd(q)).TransformDir(Gf.Vec3d.ZAxis())
         tube = s.GetPrimAtPath(path)
-        tube.GetAttribute("xformOp:translate").Set(origin + 0.00005 * axis)
+        tube.GetAttribute("xformOp:translate").Set(origin + c["tube_spawn_offset"] * axis)
         tube.GetAttribute("xformOp:orient").Set(q)
         tube_colliders(s, path, c)
         tubes[name] = (np.array(origin), np.array(axis))
@@ -183,7 +183,7 @@ def build(s, c, design, condition, case, home):
     box("Witness", (0.015,) * 3, (0.9, -0.38, 0.0075))
     witness = s.GetPrimAtPath("/World/Witness")
     P.RigidBodyAPI.Apply(witness)
-    P.MassAPI.Apply(witness).CreateMassAttr(0.05)
+    P.MassAPI.Apply(witness).CreateMassAttr(c["witness_mass"])
     x, _, z = c["pickup"]
     sx, sy, sz = c["tool_handle"]
     for i, sign in enumerate([-1, 1]):
@@ -248,13 +248,13 @@ def build(s, c, design, condition, case, home):
     m = P.MaterialAPI.Apply(mat.GetPrim())
     m.CreateStaticFrictionAttr(c["friction"][0])
     m.CreateDynamicFrictionAttr(c["friction"][1])
-    m.CreateRestitutionAttr(0.0)
+    m.CreateRestitutionAttr(c["restitution"])
     for p in s.Traverse():
         path = str(p.GetPath())
         if p.HasAPI(P.RigidBodyAPI):
             X.PhysxContactReportAPI.Apply(p).CreateThresholdAttr(0.0)
             rb = X.PhysxRigidBodyAPI.Apply(p)
-            rb.CreateSleepThresholdAttr(0.0)
+            rb.CreateSleepThresholdAttr(c["sleep_threshold"])
             rb.CreateSolverPositionIterationCountAttr(c["iterations"][0])
             rb.CreateSolverVelocityIterationCountAttr(c["iterations"][1])
         if p.HasAPI(P.CollisionAPI) and (
@@ -263,7 +263,7 @@ def build(s, c, design, condition, case, home):
             or "Stand" in path
         ):
             shape = X.PhysxCollisionAPI.Apply(p)
-            shape.CreateRestOffsetAttr(0)
+            shape.CreateRestOffsetAttr(c["rest_offset"])
             shape.CreateContactOffsetAttr(c["contact_offset"])
             if "finger_pad" in path or "/Tool/" in path:
                 UsdShade.MaterialBindingAPI.Apply(p).Bind(

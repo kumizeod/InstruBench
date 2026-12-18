@@ -1,7 +1,6 @@
 """One fresh, non-persistent stage per trial."""
 
 import json, math
-import numpy as np
 import omni.usd
 from pxr import UsdPhysics as P, PhysxSchema as X
 from isaacsim.core.api import World

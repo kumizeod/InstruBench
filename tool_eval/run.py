@@ -47,7 +47,9 @@ def parse():
         "--validation", action="store_true", help="separate fault injection exercise"
     )
     args = p.parse_args()
-    c = json.loads(args.config.read_text())
+    # Supply newly exposed parameters for older frozen pilot configurations.
+    defaults = Path(__file__).parent / "configs/t03.json"
+    c = json.loads(defaults.read_text()) | json.loads(args.config.read_text())
     if not set(args.tools or [args.tool]) <= set(c["tools"]):
         p.error("unregistered tool")
     if (args.num_trials if args.num_trials is not None else args.case_id) < 1:

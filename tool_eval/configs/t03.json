@@ -139,5 +139,12 @@
   "t03_slot": 4,
   "instrument_yaw_deg": -90,
   "bridge_to_cap": 0.014,
-  "tip_margin": 5e-05
+  "tip_margin": 5e-05,
+  "tube_hull_sides": 48,
+  "tube_spawn_offset": 5e-05,
+  "robot_gravity_compensation": true,
+  "witness_mass": 0.05,
+  "restitution": 0.0,
+  "rest_offset": 0.0,
+  "sleep_threshold": 0.0
 }
