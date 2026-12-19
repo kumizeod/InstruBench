@@ -179,49 +179,53 @@ def execute(folder, c, plan, modes, args, episode=None):
         print("ISAAC", version, flush=True)
         if not any(str(v).startswith("5.1.") for v in version):
             raise RuntimeError("Isaac Sim 5.1 required")
-        (folder / "version.json").write_text(json.dumps(version))
-        if episode is None:
-            from .episode51 import episode
-
-        with (
-            (folder / "log.csv").open("x", newline="") as log,
-            (folder / "events.jsonl").open("x") as events,
-        ):
-            writer = csv.DictWriter(log, fieldnames=LOG)
-            writer.writeheader()
-            log.flush()
-            for key, mode in zip(plan, modes):
-                print("BEGIN", key, flush=True)
-                try:
-                    r, event = episode(app, c, key, folder, mode, args.gui)
-                except Exception as e:
-                    event = dict(
-                        key=key,
-                        mode=mode,
-                        status="unscorable",
-                        error=str(e),
-                        collision=None,
-                    )
-                    print("INVALID", event, flush=True)
-                    events.write(json.dumps(event) + "\n")
-                    events.flush()
-                    if mode == "sensor" and "reference contact" in str(e):
-                        continue
-                    raise
-                event.update(key=key, success=r.success, status=r.status)
-                event.setdefault("reason", None if r.success else r.status)
-                print("END", key, r, event["reason"], flush=True)
-                events.write(json.dumps(event) + "\n")
-                events.flush()
-                writer.writerow(r.row(key))
-                log.flush()
-        if not args.validation:
-            results(folder)
+        collect_batch(app, version, folder, c, plan, modes, args, episode)
     except Exception:
         traceback.print_exc()
         raise
     finally:
         app.close()
+
+
+def collect_batch(app, version, folder, c, plan, modes, args, episode):
+    (folder / "version.json").write_text(json.dumps(version))
+    if episode is None:
+        from .episode51 import episode
+
+    with (
+        (folder / "log.csv").open("x", newline="") as log,
+        (folder / "events.jsonl").open("x") as events,
+    ):
+        writer = csv.DictWriter(log, fieldnames=LOG)
+        writer.writeheader()
+        log.flush()
+        for key, mode in zip(plan, modes):
+            print("BEGIN", key, flush=True)
+            try:
+                r, event = episode(app, c, key, folder, mode, args.gui)
+            except Exception as e:
+                event = dict(
+                    key=key,
+                    mode=mode,
+                    status="unscorable",
+                    error=str(e),
+                    collision=None,
+                )
+                print("INVALID", event, flush=True)
+                events.write(json.dumps(event) + "\n")
+                events.flush()
+                if mode == "sensor" and "reference contact" in str(e):
+                    continue
+                raise
+            event.update(key=key, success=r.success, status=r.status)
+            event.setdefault("reason", None if r.success else r.status)
+            print("END", key, r, event["reason"], flush=True)
+            events.write(json.dumps(event) + "\n")
+            events.flush()
+            writer.writerow(r.row(key))
+            log.flush()
+    if not args.validation:
+        results(folder)
 
 
 if __name__ == "__main__":

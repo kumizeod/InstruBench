@@ -136,3 +136,5 @@ inventory.py 从训练视角中选最多六张，生成 registered/inventory.jso
 [Ubuntu 运行与 T03-out 物理验证](tool_eval/UBUNTU51.md) 使用仓库内 SR5、RG75、CT-G165R 和独立刚体测试叉。开发试验仅用于评估采集和判定链路。七项指标、计划与 CSV 规范见 [tool_eval](tool_eval/README.md)。
 
 新版 [三级评测使用指南](tool_eval/LEVELS.md) 覆盖 Level 1 功能、Level 2 三种独立扰动与 Level 3 Agent 接口。参见[实测及限制](tool_eval/LEVEL_RESULTS.md)。
+
+[家庭与工业六任务](tool_eval/DOMAINS.md) 提供裸夹爪对照、工具夹持和分层评测。

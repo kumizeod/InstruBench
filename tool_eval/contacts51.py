@@ -27,7 +27,7 @@ def pair(a, b):
 
 PADS = ["leftPad", "rightPad"]
 ROBOT = PADS + ["arm"]
-NAMES = ROBOT + [
+LAB_NAMES = ROBOT + [
     "Tool",
     "Tube01",
     "left",
@@ -38,6 +38,7 @@ NAMES = ROBOT + [
     "stand",
     "Witness",
 ]
+NAMES = LAB_NAMES + ["Target", "Housing", "Floor"]
 
 
 def allowed(a, b):
@@ -53,7 +54,9 @@ def allowed(a, b):
 
 
 FORBIDDEN = [
-    pair(a, b) for a, b in combinations_with_replacement(NAMES, 2) if not allowed(a, b)
+    pair(a, b)
+    for a, b in combinations_with_replacement(LAB_NAMES, 2)
+    if not allowed(a, b)
 ]
 
 

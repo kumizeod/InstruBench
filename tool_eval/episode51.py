@@ -13,22 +13,43 @@ from .contacts51 import Contacts, FORBIDDEN, pair
 from .t03 import Judge, pose
 
 
-def episode(app, c, key, folder, mode="normal", gui=False, disturbance=None):
+def episode(
+    app, c, key, folder, mode="normal", gui=False, disturbance=None, bench=False
+):
     _, design, condition, case = key
     ctx = omni.usd.get_context()
     ctx.new_stage()
     s = ctx.get_stage()
     checkpoints = {}
     observed = {}
-    home, plan = program(c, mode, disturbance, checkpoints)
-    base, tubes = build(
-        s,
-        c,
-        design,
-        c.get("layout", "both") if c.get("level") else condition,
-        int(case.split("-")[0]),
-        home,
-    )
+    bare = bench and design == "bare"
+    forbidden = FORBIDDEN
+    judge_type = Judge
+    if bench:
+        from . import cell51, domains
+
+        if c.get("level") == 3:
+            from .controller import pose as home_pose
+
+            home = home_pose(
+                c["pickup"][0], c["pickup"][2] + c["approach_clearance"], c["open"]
+            )
+            plan = None
+        else:
+            home, plan = domains.trajectory(c, disturbance, checkpoints, bare)
+        base, tubes = cell51.build(s, c, design, home)
+        forbidden = cell51.forbidden(bare)
+        judge_type = cell51.Judge
+    else:
+        home, plan = program(c, mode, disturbance, checkpoints)
+        base, tubes = build(
+            s,
+            c,
+            design,
+            c.get("layout", "both") if c.get("level") else condition,
+            int(case.split("-")[0]),
+            home,
+        )
     while ctx.get_stage_loading_status()[2]:
         app.update()
     hz = c["hz"]
@@ -36,6 +57,8 @@ def episode(app, c, key, folder, mode="normal", gui=False, disturbance=None):
     w = World(physics_dt=1 / hz, rendering_dt=1 / 60, stage_units_in_meters=1)
     arm = w.scene.add(SingleArticulation("/World/SR5", name="arm"))
     paths = dict(gripper=base, Tool="/World/Tool", **{n: "/World/" + n for n in tubes})
+    if bare:
+        paths.pop("Tool")
     views = {k: w.scene.add(RigidPrim(p, name=k)) for k, p in paths.items()}
     sensor = Contacts(1 / hz, c["witness_n"])
     tag = "-".join(key)
@@ -57,11 +80,11 @@ def episode(app, c, key, folder, mode="normal", gui=False, disturbance=None):
             if p.HasAPI(P.RigidBodyAPI) and not p.HasAPI(X.PhysxContactReportAPI):
                 raise RuntimeError(str(p.GetPath()))
         f = sensor.sample()
-        if not f.get(pair("Tool", "stand")) or not all(
-            f.get(pair(k, "guide")) for k in tubes
+        if (not bare and not f.get(pair("Tool", "stand"))) or (
+            not bench and not all(f.get(pair(k, "guide")) for k in tubes)
         ):
             raise RuntimeError(f"initial support verification failed: {f}")
-        judge = Judge(c, tubes, views)
+        judge = judge_type(c, tubes, views)
         dt = w.get_physics_dt()
         start = w.current_time_step_index
         clock = w.current_time
@@ -71,7 +94,7 @@ def episode(app, c, key, folder, mode="normal", gui=False, disturbance=None):
             Rules(**c["timing"], max_jump_m=c["max_jump_m"]),
             dt,
             pose(views["gripper"])[0],
-            FORBIDDEN,
+            forbidden,
         )
         init = dict(
             key=key,
@@ -90,6 +113,14 @@ def episode(app, c, key, folder, mode="normal", gui=False, disturbance=None):
         (folder / "trajectories" / f"{tag}.initial.json").write_text(
             json.dumps(init, indent=2)
         )
+        if plan is None:
+            from .agent import Observation, bounded_action
+            from .levels import load
+            import numpy as np
+
+            policy = load(c["agent"])
+            policy.reset()
+            limits = list(zip(arm.dof_properties["lower"], arm.dof_properties["upper"]))
         reason = None
         gripped_at = None
         clear_at = None
@@ -97,8 +128,17 @@ def episode(app, c, key, folder, mode="normal", gui=False, disturbance=None):
             while trial.result is None:
                 i = trial.steps
                 if i % stride == 0:
-                    command = plan[min(len(plan) - 1, i // stride)]
                     try:
+                        if plan is None:
+                            obs = Observation(
+                                c["cell"]["label"],
+                                tuple(arm.get_joint_positions().tolist()),
+                            )
+                            command = np.array(
+                                bounded_action(policy, obs, limits).joint_targets
+                            )
+                        else:
+                            command = plan[min(len(plan) - 1, i // stride)]
                         arm.apply_action(ArticulationAction(joint_positions=command))
                     except (Exception, KeyboardInterrupt) as error:
                         # Only the command failed. All elapsed steps have full telemetry.
@@ -127,7 +167,7 @@ def episode(app, c, key, folder, mode="normal", gui=False, disturbance=None):
                     sensor.reset()
                 f = sensor.sample()
                 gp, signals, detail = judge.read(f)
-                if i + 1 in checkpoints:
+                if not bare and i + 1 in checkpoints:
                     from scipy.spatial.transform import Rotation
 
                     name, target = checkpoints[i + 1]
@@ -145,7 +185,7 @@ def episode(app, c, key, folder, mode="normal", gui=False, disturbance=None):
                 if detail.get("slip") is not None and "initial_offset" not in observed:
                     observed["initial_offset"] = dict(step=i + 1, **detail["offset"])
                 before = len(trial.events)
-                trial.step(gp, {k: f.get(k, 0.0) for k in FORBIDDEN}, **signals)
+                trial.step(gp, {k: f.get(k, 0.0) for k in forbidden}, **signals)
                 for e in trial.events[before:]:
                     e["colliders"] = sensor.paths[e["pair"]]
                 if trial.grip and gripped_at is None:
@@ -176,6 +216,8 @@ def episode(app, c, key, folder, mode="normal", gui=False, disturbance=None):
                     )
                     + "\n"
                 )
+                if bare and (trial.events or judge.clear):
+                    trial.finish("abort")
                 if mode == "miss" and i >= hz * 1.5:
                     trial.finish("abort")
                 if mode == "drop" and trial.violation and i >= hz * 2:
@@ -189,16 +231,25 @@ def episode(app, c, key, folder, mode="normal", gui=False, disturbance=None):
                 if not r.grip
                 else "goal not held"
             )
+        if bare:
+            reason = (
+                "target reached"
+                if judge.peak >= c["cell"]["goal"]
+                else "guard contact"
+                if trial.events
+                else "no actuation"
+            )
         return r, dict(
             key=key,
             mode=mode,
-            forbidden=FORBIDDEN,
+            forbidden=forbidden,
             planned=disturbance,
             measured=observed,
             dt=dt,
             steps=trial.steps,
             grip_step=gripped_at,
             clear_step=clear_at,
+            peak=float(judge.peak) if bench else None,
             touched=bool(judge.touched),
             reason=reason,
             events=trial.events,

@@ -74,7 +74,9 @@ def robot(s, home, c):
     ).SetTargets([])
     for p in Usd.PrimRange(r.GetPrim()):
         if p.HasAPI(P.RigidBodyAPI):
-            X.PhysxRigidBodyAPI.Apply(p).CreateDisableGravityAttr(c["robot_gravity_compensation"])
+            X.PhysxRigidBodyAPI.Apply(p).CreateDisableGravityAttr(
+                c["robot_gravity_compensation"]
+            )
         if p.IsA(P.PrismaticJoint):
             drive = P.DriveAPI.Get(p, "linear")
             drive.CreateStiffnessAttr(c["finger_k"])
@@ -162,11 +164,18 @@ def build(s, c, design, condition, case, home):
         q = Gf.Quatf(turn.GetQuat()) * q
         axis = Gf.Rotation(Gf.Quatd(q)).TransformDir(Gf.Vec3d.ZAxis())
         tube = s.GetPrimAtPath(path)
-        tube.GetAttribute("xformOp:translate").Set(origin + c["tube_spawn_offset"] * axis)
+        tube.GetAttribute("xformOp:translate").Set(
+            origin + c["tube_spawn_offset"] * axis
+        )
         tube.GetAttribute("xformOp:orient").Set(q)
         tube_colliders(s, path, c)
         tubes[name] = (np.array(origin), np.array(axis))
 
+    bench_base(s, c, design, case)
+    return base, tubes
+
+
+def bench_base(s, c, design, case):
     def box(name, size, pos, tilt=False):
         b = G.Cube.Define(s, "/World/" + name)
         b.CreateSizeAttr(1)
@@ -184,29 +193,31 @@ def build(s, c, design, condition, case, home):
     witness = s.GetPrimAtPath("/World/Witness")
     P.RigidBodyAPI.Apply(witness)
     P.MassAPI.Apply(witness).CreateMassAttr(c["witness_mass"])
-    x, _, z = c["pickup"]
-    sx, sy, sz = c["tool_handle"]
-    for i, sign in enumerate([-1, 1]):
-        h = z - sz / 2
-        box(
-            "Stand" + str(i),
-            (*c["stand_post_size"], h),
-            (x, sign * c["stand_y"], h / 2),
+    if design != "bare":
+        x, _, z = c["pickup"]
+        sx, sy, sz = c["tool_handle"]
+        for i, sign in enumerate([-1, 1]):
+            h = z - sz / 2
+            box(
+                "Stand" + str(i),
+                (*c["stand_post_size"], h),
+                (x, sign * c["stand_y"], h / 2),
+            )
+        tool = G.Xform.Define(s, "/World/Tool")
+        dx = (
+            0
+            if case == 1
+            else np.random.default_rng(c["seed"] + case).uniform(
+                -c["jitter_m"], c["jitter_m"]
+            )
         )
-    tool = G.Xform.Define(s, "/World/Tool")
-    dx = (
-        0
-        if case == 1
-        else np.random.default_rng(c["seed"] + case).uniform(
-            -c["jitter_m"], c["jitter_m"]
-        )
-    )
-    tool.AddTranslateOp().Set((x + dx, 0, z + c["tip_margin"]))
-    tool.AddOrientOp().Set(Gf.Quatf(1))
-    tp = tool.GetPrim()
-    P.RigidBodyAPI.Apply(tp)
-    from .tools51 import populate
-    populate(s,tp,c,design,box)
+        tool.AddTranslateOp().Set((x + dx, 0, z + c["tip_margin"]))
+        tool.AddOrientOp().Set(Gf.Quatf(1))
+        tp = tool.GetPrim()
+        P.RigidBodyAPI.Apply(tp)
+        from .tools51 import populate
+
+        populate(s, tp, c, design, box)
     mat = UsdShade.Material.Define(s, "/World/GripMaterial")
     m = P.MaterialAPI.Apply(mat.GetPrim())
     m.CreateStaticFrictionAttr(c["friction"][0])
@@ -232,4 +243,3 @@ def build(s, c, design, condition, case, home):
                 UsdShade.MaterialBindingAPI.Apply(p).Bind(
                     mat, materialPurpose="physics"
                 )
-    return base, tubes

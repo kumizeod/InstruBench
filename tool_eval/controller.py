@@ -64,8 +64,8 @@ def nominal(c, mode):
     return states
 
 
-def program(c, mode, disturbance=None, checkpoints=None):
-    states = nominal(c, mode)
+def program(c, mode, disturbance=None, checkpoints=None, *, waypoints=None, turn=0):
+    states = waypoints or nominal(c, mode)
     up = np.array(states[9][:2])
     t = np.array([np.sqrt(0.75), -0.5])
     start = np.array(states[0])
@@ -104,6 +104,8 @@ def program(c, mode, disturbance=None, checkpoints=None):
                     x, z, gap = xyz
                     q = pose(np.hypot(x + dx, dy), z + dz, gap)
                     q[[0, 5]] += np.arctan2(dy, x + dx)
+            if turn and phase >= 9:
+                q[5] -= turn * (u * u * (3 - 2 * u) if phase == 9 else 1)
             sec = (len(plan) + 1) * stride / c["hz"]
             if mode == "neighbor":
                 # Approach the occupied adjacent slot twice by changing joint 1.

@@ -125,3 +125,5 @@ collect("plan.csv", "log.csv", "events.jsonl", start_case)
 ## 真实物理试点
 
 参见 [Ubuntu 5.1 运行说明](UBUNTU51.md) 和 [实测结果与已知局限](PILOT.md)。开发版的任务驱动在 run.py，试次判定仍复用 Trial，指标仍复用 evaluate。复合碰撞体使用逐物理步的 PhysX 报告，独立落块测试使用 RigidPrim 的过滤力矩阵。两条路径分别验证。可用 replay.py 复核原始逐步观测到试次和指标的计算。
+
+[家庭与工业六任务运行指南](DOMAINS.md) 包括裸夹爪对照、两层仿真和第三层接口。

@@ -68,7 +68,13 @@ def main(argv):
     g.add_argument("--gui", action="store_true")
     g.add_argument("--headless", action="store_true")
     a = p.parse_args(argv)
-    adapter = load(a.adapter)
+    from .domains import SPECS, Bench
+
+    if a.task in SPECS and a.adapter == "tool_eval.extraction:Extraction":
+        adapter = Bench(a.task)
+        a.adapter = "tool_eval.domains:Bench"
+    else:
+        adapter = load(a.adapter)
     if a.task and a.task != adapter.task:
         p.error("select matching --adapter")
     if a.level == 3 and not a.agent:
@@ -76,6 +82,8 @@ def main(argv):
     if a.level != 3 and a.agent:
         p.error("agent only available for Level 3")
     c = json.loads(adapter.config.read_text())
+    if hasattr(adapter, "setup"):
+        adapter.setup(c)
     if a.config:
         c.update(json.loads(a.config.read_text()))
     tools = a.tools or [a.tool]
@@ -84,7 +92,11 @@ def main(argv):
     c.update(level=a.level, adapter=a.adapter, agent=a.agent, jitter_m=0.0)
     cases = range(1, a.num_trials + 1) if a.num_trials is not None else [a.case_id]
     samples = schedule(adapter.task, tools, a.level, cases, c)
-    if a.level == 3 and not hasattr(adapter, "environment"):
+    if (
+        a.level == 3
+        and not isinstance(adapter, Bench)
+        and not hasattr(adapter, "environment")
+    ):
         p.error(
             "Level 3 needs an adapter with environment() providing public sensors; scripted fallback disabled"
         )
@@ -102,7 +114,7 @@ def main(argv):
 
     def run_one(app, c, key, folder, mode, gui):
         c = deepcopy(c)
-        if a.level == 3:
+        if a.level == 3 and not isinstance(adapter, Bench):
             from .agent import rollout
 
             with adapter.environment(app, c, key, folder, gui) as env:

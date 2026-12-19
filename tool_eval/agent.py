@@ -86,17 +86,21 @@ def rollout(agent: Agent, env: Environment):
         if type(obs) is not Observation or len(obs.joints) != len(env.limits):
             raise ValueError("untrusted observation schema")
         try:
-            action = agent.act(obs)
-            if type(action) is not Action:
-                raise ValueError("action schema")
-            vector(action.joint_targets, len(env.limits))
-            if any(
-                not lo <= x <= hi
-                for x, (lo, hi) in zip(action.joint_targets, env.limits)
-            ):
-                raise ValueError("limits")
+            action = bounded_action(agent, obs, env.limits)
         except Exception:
             return env.finish("crash")
         if env.step(action):
             return env.finish("done")
     return env.finish("timeout")
+
+
+def bounded_action(agent, obs, limits):
+    if type(obs) is not Observation or len(obs.joints) != len(limits):
+        raise ValueError("untrusted input")
+    action = agent.act(obs)
+    if type(action) is not Action:
+        raise ValueError("action schema")
+    vector(action.joint_targets, len(limits))
+    if any(not lo <= x <= hi for x, (lo, hi) in zip(action.joint_targets, limits)):
+        raise ValueError("limits")
+    return action

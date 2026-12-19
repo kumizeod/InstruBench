@@ -11,6 +11,15 @@ def populate(s, tp, c, design, box):
     mass.CreateMassAttr(specs["mass"])
     mass.CreateCenterOfMassAttr(tuple(specs["com"]))
     mass.CreateDiagonalInertiaAttr(tuple(specs["inertia"]))
+    if "cell" in c and "asset" not in specs:
+        box("Tool/Handle", c["tool_handle"], (0, 0, 0))
+        d = c["tip"]
+        box(
+            "Tool/Stem",
+            specs.get("shaft", [0.006, 0.0035, d - 0.018]),
+            (0, 0, -(d + 0.018) / 2),
+        )
+        return
     if "asset" in specs:
         path = (Path(__file__).resolve().parents[1] / specs["asset"]).resolve(
             strict=True
