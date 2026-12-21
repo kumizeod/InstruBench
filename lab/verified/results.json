@@ -58,7 +58,7 @@
     "seed": 0,
     "policy": "expert",
     "success": true,
-    "steps": 117,
+    "steps": 144,
     "failed": [],
     "stable_steps": 6
   },
@@ -121,7 +121,7 @@
     "seed": 5,
     "policy": "expert",
     "success": true,
-    "steps": 122,
+    "steps": 140,
     "failed": [],
     "stable_steps": 6
   },
@@ -204,8 +204,9 @@
     "seed": 0,
     "policy": "negative",
     "success": false,
-    "steps": 160,
+    "steps": 180,
     "failed": [
+      "released",
       "supported",
       "entered",
       "pan_only",
@@ -293,8 +294,9 @@
     "seed": 5,
     "policy": "negative",
     "success": false,
-    "steps": 160,
+    "steps": 180,
     "failed": [
+      "released",
       "supported",
       "entered",
       "pan_only",

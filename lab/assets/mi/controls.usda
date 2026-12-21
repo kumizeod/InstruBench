@@ -1,0 +1,48 @@
+#usda 1.0
+(
+    defaultPrim = "World"
+    metersPerUnit = 1
+    upAxis = "Z"
+    subLayers = [@../../../instruments/mi52-n/MI52-N-6Well/MI52-N-6Well.usdc@]
+)
+
+over "World" {
+    over "XY" {
+        over "YRail" {
+            over "SlideRail" {
+                double3 xformOp:translate = (0.0125, 0.017, 0)
+                float3 xformOp:scale = (1.08741, 1, 1)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+            over "SlideTop" {
+                double3 xformOp:translate = (0.0125, 0.017, 0)
+                float3 xformOp:scale = (1.086806, 1, 1)
+                uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:scale"]
+            }
+            over "Spindle" {
+                double3 xformOp:translate = (0.154, 0.042, 0)
+                over "Stem" {
+                    double height = 0.141
+                    double3 xformOp:translate = (0, 0, 0.2225)
+                }
+                over "Spacer" {
+                    double3 xformOp:translate = (0, 0, 0.121)
+                }
+            }
+        }
+        over "LowerX" {
+            double3 xformOp:translate = (0.154, 0.042, 0.105)
+        }
+        over "UpperY" {
+            double3 xformOp:translate = (0.154, 0.042, 0.138)
+        }
+        over "Joints" {
+            over "LowerXTurn" {
+                point3f physics:localPos0 = (0.154, 0.042, 0.105)
+            }
+            over "UpperYTurn" {
+                point3f physics:localPos0 = (0.154, 0.042, 0.138)
+            }
+        }
+    }
+}

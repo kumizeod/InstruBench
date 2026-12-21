@@ -72,6 +72,27 @@ class TestScores(unittest.TestCase):
         for seed in (0, 5):
             path = Path(__file__).parent / "verified" / f"expert-pan-{seed}.json"
             obs = [item["observation"] for item in json.loads(path.read_text())]
+            self.assertLess(max(map(abs, obs[0]["doors_mm"].values())), 0.1)
+            for o in obs:
+                self.assertLess(abs(o["doors_mm"]["left_door_slide"]), 0.1)
+                self.assertLess(abs(o["doors_mm"]["top_door_slide"]), 0.1)
+            # Closed right pane occupies X=92.5..95.5 and starts at Y=-53 mm.
+            passage = [o for o in obs if 82.5 <= o["xyz_mm"][0] <= 105.5]
+            self.assertTrue(passage)
+            for o in passage:
+                clearance = o["doors_mm"]["right_door_slide"] - 53 - o["xyz_mm"][1] - 10
+                self.assertGreater(clearance, 20)
+            blocked = path.with_name(f"negative-pan-{seed}.json")
+            stops = [r["observation"] for r in json.loads(blocked.read_text())]
+            self.assertTrue(
+                any(
+                    "/right_door/Collisions/pane/" in p
+                    for o in stops
+                    for p in o["contacts"]
+                )
+            )
+            self.assertAlmostEqual(min(o["xyz_mm"][0] for o in stops), 105.5, delta=0.2)
+            self.assertFalse(any(o["entered"] for o in stops))
             self.assertFalse(obs[0]["held"])
             self.assertEqual(obs[0]["contacts"], ["/World/Table"])
             self.assertGreater(obs[0]["xyz_mm"][0], 160)

@@ -191,7 +191,15 @@ for j, k in enumerate("door lid insert remove stage plate pan".split()):
                 else "拾起木块"
             )
             vals = ["木块中心高度", f"{pz:.1f} mm", "操作阶段", phase]
-            note = "虚拟夹持 · 侧门预开"
+            travel = a["doors_mm"]["right_door_slide"]
+            if not a["picked_outside"]:
+                vals = [
+                    "右侧门行程",
+                    f"{travel:.1f} mm",
+                    "操作阶段",
+                    "玻璃门关闭" if i <= 0 else "拉开右侧门",
+                ]
+            note = "虚拟夹持 · 右侧放入" if a["picked_outside"] else "左侧门和顶盖关闭"
         else:
             val = a["axial_mm"] if j == 2 else a["delta_mm"][2]
             vals = [

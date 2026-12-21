@@ -84,6 +84,7 @@ class Env:
         self.cmd = np.zeros(2 if task == "stage" else 1)
         self.lead = 0.0
         self.held = task in ["insert", "plate"]
+        self.opening = False
         self.picked_outside = self.entered = False
         self.obj = self.arm = self.door = self.sub = None
         self.contacts = set()
@@ -189,11 +190,10 @@ class Env:
             self.arm.get_articulation_controller().set_gains(
                 kps=np.full(3, 8000.0), kds=np.full(3, 110.0)
             )
-            slides = np.array(
-                [0.134 if "top" in name else 0.138 for name in self.arm.dof_names]
-            )
-            self.arm.set_joint_positions(slides)
-            self.arm.apply_action(ArticulationAction(joint_positions=slides))
+            self.slides = np.zeros(len(self.arm.dof_names))
+            self.right = self.arm.dof_names.index("right_door_slide")
+            self.arm.set_joint_positions(self.slides)
+            self.arm.apply_action(ArticulationAction(joint_positions=self.slides))
         if task in ("stage", "lid"):
             self.ids = np.array(
                 [
@@ -261,6 +261,12 @@ class Env:
         for _ in range(n):
             if self.door:
                 self.door.step(1 / self.hz)
+            if self.t == "pan" and self.opening:
+                self.slides[self.right] = min(
+                    0.138, self.slides[self.right] + 0.14 / self.hz
+                )
+                self.arm.apply_action(ArticulationAction(joint_positions=self.slides))
+                self.opening = self.slides[self.right] < 0.138
             if self.held:
                 if goal is not None:
                     self.target += limit(goal - self.target, 72 / self.hz)
@@ -297,6 +303,8 @@ class Env:
             q = dict(
                 zip(self.arm.dof_names, self.arm.get_joint_positions().astype(float))
             )
+            if t == "pan":
+                o["doors_mm"] = {k: v * 1000 for k, v in q.items()}
             if t == "stage":
                 o.update(
                     knobs_deg=np.rad2deg([q["LowerXTurn"], q["UpperYTurn"]]).tolist(),
@@ -352,7 +360,7 @@ class Env:
             remove=["move_mm"],
             insert=["move_mm", "release"],
             plate=["move_mm", "release"],
-            pan=["grasp", "move_mm", "release"],
+            pan=["open_right", "grasp", "move_mm", "release"],
         )
         if (
             not isinstance(action, dict)
@@ -369,6 +377,10 @@ class Env:
                     self.click = val
                     if val == 4:
                         self.door.release()
+            elif k == "open_right":
+                if val is not True or self.held:
+                    raise ValueError(action)
+                self.opening = True
             elif k == "grasp":
                 p, r = self.pose()
                 if (

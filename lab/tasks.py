@@ -11,11 +11,11 @@ TASKS = {
     "remove": ("ct", "从孔中取出离心管并保持悬空", 60),
     "stage": ("mi", "转动上下旋钮使载物台到达目标", 60),
     "plate": ("mi", "将六孔板放入载物台沉槽", 60),
-    "pan": ("bce", "从天平外桌面拾取木块并放到秤盘上", 160),
+    "pan": ("bce", "打开右侧门，从外部桌面拾取木块并放到秤盘上", 180),
 }
 ASSETS = {
     "ct": "../../instruments/ct-g165r/Final.usda",
-    "mi": "../../instruments/mi52-n/MI52-N-6Well/MI52-N-6Well.usdc",
+    "mi": "mi/controls.usda",
     "bce": "bce/test1.usda",
 }
 HOLD = 6
@@ -116,18 +116,9 @@ def expert(o):
     if t == "remove":
         return {"move_mm": o["goal_mm"]}
     if t == "pan":
-        if not o["picked_outside"]:
-            return {"grasp": True}
-        if not o["held"]:
-            return {}
-        x, y, z = o["xyz_mm"]
-        if x > 155 and z < 154.5:
-            return {"move_mm": [o["start_mm"][0], 49, 155]}
-        if abs(x) > 0.4 or abs(y - 49) > 0.4:
-            return {"move_mm": [0, 49, 155]}
-        if z > 110.4:
-            return {"move_mm": [0, 49, 110]}
-        return {"release": True}
+        if o["doors_mm"]["right_door_slide"] < 137.5:
+            return {"open_right": True}
+        return carry_block(o)
     if not o["held"]:
         return {}
     target = np.array(o["goal_mm"], dtype=float)
@@ -148,6 +139,21 @@ def expert(o):
     return {"move_mm": target.tolist()}
 
 
+def carry_block(o):
+    if not o["picked_outside"]:
+        return {"grasp": True}
+    if not o["held"]:
+        return {}
+    x, y, z = o["xyz_mm"]
+    if x > 155 and z < 154.5:
+        return {"move_mm": [o["start_mm"][0], 49, 155]}
+    if abs(x) > 0.4 or abs(y - 49) > 0.4:
+        return {"move_mm": [0, 49, 155]}
+    if z > 110.4:
+        return {"move_mm": [0, 49, 110]}
+    return {"release": True}
+
+
 def negative(o):
     t = o["task"]
     if t == "door":
@@ -164,8 +170,9 @@ def negative(o):
         return {
             "move_mm": (np.array(o["origin_mm"]) + 30 * np.array(o["axis"])).tolist()
         }
-    if t == "pan" and not o["picked_outside"]:
-        return {"grasp": True}
-    if t in ("plate", "pan") and o["held"]:
+    if t == "pan":
+        # Same transfer commands, without opening the glass door.
+        return carry_block(o)
+    if t == "plate" and o["held"]:
         return {"release": True}
     return {}
