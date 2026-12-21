@@ -1,0 +1,7725 @@
+[
+  {
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 0,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45806336402893,
+        53.352177143096924,
+        10.000001639127731
+      ],
+      "delta_mm": [
+        192.45806336402893,
+        4.352177143096924,
+        -94.99999836087227
+      ],
+      "tilt_deg": 1.939400914049012e-05,
+      "yaw_deg": -1.8157382412180256e-06,
+      "speed_mm_s": 0.030119106668280438,
+      "spin_deg_s": 0.01489586103707552,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": false,
+      "entered": false
+    }
+  },
+  {
+    "action": {
+      "grasp": true
+    },
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 1,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": true,
+      "xyz_mm": [
+        192.45806336402893,
+        53.352177143096924,
+        10.000001639127731
+      ],
+      "delta_mm": [
+        192.45806336402893,
+        4.352177143096924,
+        -94.99999836087227
+      ],
+      "tilt_deg": 1.1229639039294082e-05,
+      "yaw_deg": -1.305560618213283e-06,
+      "speed_mm_s": 1.8392745104733876e-05,
+      "spin_deg_s": 6.334115460049361e-05,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "released",
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {
+      "release": true
+    },
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 2,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.352177143096924,
+        9.999998845160007
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352177143096924,
+        -95.00000115483999
+      ],
+      "tilt_deg": 1.303228910417746e-05,
+      "yaw_deg": -6.871491352809298e-06,
+      "speed_mm_s": 0.02761651194305159,
+      "spin_deg_s": 0.008733481168746948,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 3,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.352177143096924,
+        9.999999776482582
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352177143096924,
+        -95.00000022351742
+      ],
+      "tilt_deg": 1.6444841801656834e-05,
+      "yaw_deg": -7.059172680737457e-06,
+      "speed_mm_s": 0.027093670723843388,
+      "spin_deg_s": 0.008262589573860168,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 4,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45806336402893,
+        53.35220322012901,
+        9.999998845160007
+      ],
+      "delta_mm": [
+        192.45806336402893,
+        4.352203220129013,
+        -95.00000115483999
+      ],
+      "tilt_deg": 5.3990636472412036e-05,
+      "yaw_deg": -1.6635462334693275e-06,
+      "speed_mm_s": 0.012520417840278242,
+      "spin_deg_s": 0.025168776512145996,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 5,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.35218459367752,
+        10.000000707805157
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352184593677521,
+        -94.99999929219484
+      ],
+      "tilt_deg": 1.52966123677706e-05,
+      "yaw_deg": -2.212929026764655e-06,
+      "speed_mm_s": 0.027884587325388566,
+      "spin_deg_s": 0.008889146149158478,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 6,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.35218459367752,
+        9.999999776482582
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352184593677521,
+        -95.00000022351742
+      ],
+      "tilt_deg": 1.4054888045735014e-05,
+      "yaw_deg": -2.7861512583793616e-06,
+      "speed_mm_s": 0.0267018040176481,
+      "spin_deg_s": 0.008099174126982689,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 7,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.352177143096924,
+        9.999998845160007
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352177143096924,
+        -95.00000115483999
+      ],
+      "tilt_deg": 1.198328416961092e-05,
+      "yaw_deg": -2.961951447771862e-06,
+      "speed_mm_s": 0.027880227207788266,
+      "spin_deg_s": 0.00886150635778904,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 8,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.35218459367752,
+        9.999999776482582
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352184593677521,
+        -95.00000022351742
+      ],
+      "tilt_deg": 1.6063655294419955e-05,
+      "yaw_deg": -3.1253590128000173e-06,
+      "speed_mm_s": 0.026701842216425575,
+      "spin_deg_s": 0.008099517785012722,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 9,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.35218086838722,
+        9.999998845160007
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352180868387222,
+        -95.00000115483999
+      ],
+      "tilt_deg": 1.4837004097464935e-05,
+      "yaw_deg": 1.6382850158294265e-06,
+      "speed_mm_s": 0.02777464032988064,
+      "spin_deg_s": 0.008813632652163506,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 10,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.35218086838722,
+        9.999998845160007
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352180868387222,
+        -95.00000115483999
+      ],
+      "tilt_deg": 1.3660378340025536e-05,
+      "yaw_deg": 1.0898338767623315e-06,
+      "speed_mm_s": 0.02792435589071829,
+      "spin_deg_s": 0.008907848969101906,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 11,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.35218459367752,
+        10.000002570450306
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352184593677521,
+        -94.9999974295497
+      ],
+      "tilt_deg": 2.2749503328951236e-05,
+      "yaw_deg": 9.29657372623271e-07,
+      "speed_mm_s": 0.029948832889203914,
+      "spin_deg_s": 0.012392724864184856,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 12,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45807826519012,
+        53.35218831896782,
+        10.000001639127731
+      ],
+      "delta_mm": [
+        192.45807826519012,
+        4.352188318967819,
+        -94.99999836087227
+      ],
+      "tilt_deg": 1.6040950469935144e-05,
+      "yaw_deg": 3.63236576596019e-07,
+      "speed_mm_s": 0.029835935492883436,
+      "spin_deg_s": 0.012246353551745415,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 13,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.352177143096924,
+        9.999999776482582
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352177143096924,
+        -95.00000022351742
+      ],
+      "tilt_deg": 2.0311919222296604e-05,
+      "yaw_deg": -4.969890677758272e-06,
+      "speed_mm_s": 0.028268092137295753,
+      "spin_deg_s": 0.009029403328895569,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 14,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.35218086838722,
+        9.999999776482582
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352180868387222,
+        -95.00000022351742
+      ],
+      "tilt_deg": 1.6154155476968805e-05,
+      "yaw_deg": -5.505807248506957e-06,
+      "speed_mm_s": 0.028082366043236107,
+      "spin_deg_s": 0.008959757164120674,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 15,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.35218459367752,
+        10.000000707805157
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352184593677521,
+        -94.99999929219484
+      ],
+      "tilt_deg": 1.45392412910642e-05,
+      "yaw_deg": -7.245024896793432e-07,
+      "speed_mm_s": 0.02788403071463108,
+      "spin_deg_s": 0.008883843198418617,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 16,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.35218086838722,
+        9.999998845160007
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352180868387222,
+        -95.00000115483999
+      ],
+      "tilt_deg": 1.7455443435103742e-05,
+      "yaw_deg": -6.845621970494583e-07,
+      "speed_mm_s": 0.027531676096259616,
+      "spin_deg_s": 0.008697301149368286,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 17,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.35218086838722,
+        9.999998845160007
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352180868387222,
+        -95.00000115483999
+      ],
+      "tilt_deg": 1.666499673782919e-05,
+      "yaw_deg": -1.2411827757320414e-06,
+      "speed_mm_s": 0.027531637897482142,
+      "spin_deg_s": 0.00868962612003088,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 18,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.35219204425812,
+        10.000001639127731
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352192044258118,
+        -94.99999836087227
+      ],
+      "tilt_deg": 1.8802414151681903e-05,
+      "yaw_deg": -1.3794383768889947e-06,
+      "speed_mm_s": 0.030367740691872314,
+      "spin_deg_s": 0.015230977907776833,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 19,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45807826519012,
+        53.35218831896782,
+        10.000001639127731
+      ],
+      "delta_mm": [
+        192.45807826519012,
+        4.352188318967819,
+        -94.99999836087227
+      ],
+      "tilt_deg": 2.489156530189876e-05,
+      "yaw_deg": -1.9495869389987397e-06,
+      "speed_mm_s": 0.02980787758133374,
+      "spin_deg_s": 0.012301458045840263,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 20,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.35218086838722,
+        9.999998845160007
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352180868387222,
+        -95.00000115483999
+      ],
+      "tilt_deg": 1.4028932551663055e-05,
+      "yaw_deg": 3.02371240913498e-06,
+      "speed_mm_s": 0.027924534151679836,
+      "spin_deg_s": 0.00890604592859745,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 21,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.352177143096924,
+        9.999998845160007
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352177143096924,
+        -95.00000115483999
+      ],
+      "tilt_deg": 1.319902026398418e-05,
+      "yaw_deg": -2.891834301732889e-06,
+      "speed_mm_s": 0.028064898287993856,
+      "spin_deg_s": 0.008960402570664883,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 22,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45807826519012,
+        53.35218086838722,
+        10.000001639127731
+      ],
+      "delta_mm": [
+        192.45807826519012,
+        4.352180868387222,
+        -94.99999836087227
+      ],
+      "tilt_deg": 2.231274987221548e-05,
+      "yaw_deg": -3.042786901083605e-06,
+      "speed_mm_s": 0.0297097722068429,
+      "spin_deg_s": 0.012079465202987194,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 23,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45807826519012,
+        53.35218831896782,
+        10.000001639127731
+      ],
+      "delta_mm": [
+        192.45807826519012,
+        4.352188318967819,
+        -94.99999836087227
+      ],
+      "tilt_deg": 2.2491710265994076e-05,
+      "yaw_deg": 1.7310301350154374e-06,
+      "speed_mm_s": 0.029846876714145765,
+      "spin_deg_s": 0.012319773435592651,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 24,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.35218086838722,
+        9.999999776482582
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352180868387222,
+        -95.00000022351742
+      ],
+      "tilt_deg": 1.9599638118362943e-05,
+      "yaw_deg": -3.5982648382475497e-06,
+      "speed_mm_s": 0.028071150154573843,
+      "spin_deg_s": 0.008931750431656837,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 25,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.35218459367752,
+        10.000002570450306
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352184593677521,
+        -94.9999974295497
+      ],
+      "tilt_deg": 1.9766288961818032e-05,
+      "yaw_deg": 1.1926166604334438e-06,
+      "speed_mm_s": 0.029943688787170686,
+      "spin_deg_s": 0.012394902296364307,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 26,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.35218086838722,
+        9.999999776482582
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352180868387222,
+        -95.00000022351742
+      ],
+      "tilt_deg": 1.8271553931657168e-05,
+      "yaw_deg": -4.112938868530305e-06,
+      "speed_mm_s": 0.028071175620425493,
+      "spin_deg_s": 0.008928203955292702,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 27,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.352177143096924,
+        10.000000707805157
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352177143096924,
+        -94.99999929219484
+      ],
+      "tilt_deg": 1.7096803942624265e-05,
+      "yaw_deg": 6.428942825775956e-07,
+      "speed_mm_s": 0.02709729415073525,
+      "spin_deg_s": 0.008296129293739796,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 28,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.35219204425812,
+        10.000001639127731
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352192044258118,
+        -94.99999836087227
+      ],
+      "tilt_deg": 2.1034737209993527e-05,
+      "yaw_deg": -4.840484291926905e-06,
+      "speed_mm_s": 0.030363707992364652,
+      "spin_deg_s": 0.0152276074513793,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 29,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.35218459367752,
+        10.000002570450306
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352184593677521,
+        -94.9999974295497
+      ],
+      "tilt_deg": 2.0930518217647736e-05,
+      "yaw_deg": -8.344173078379425e-08,
+      "speed_mm_s": 0.029942935725557618,
+      "spin_deg_s": 0.012394570745527744,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 30,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.352177143096924,
+        9.999998845160007
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352177143096924,
+        -95.00000115483999
+      ],
+      "tilt_deg": 1.5320420339170408e-05,
+      "yaw_deg": -5.78655456998851e-06,
+      "speed_mm_s": 0.027649197363643907,
+      "spin_deg_s": 0.008741957135498524,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 31,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.352177143096924,
+        9.999999776482582
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352177143096924,
+        -95.00000022351742
+      ],
+      "tilt_deg": 1.9052738927482492e-05,
+      "yaw_deg": -6.241045272387482e-07,
+      "speed_mm_s": 0.028268123060115613,
+      "spin_deg_s": 0.00903414562344551,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 32,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.352177143096924,
+        9.999998845160007
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352177143096924,
+        -95.00000115483999
+      ],
+      "tilt_deg": 1.8010374798155028e-05,
+      "yaw_deg": -1.191186221510637e-06,
+      "speed_mm_s": 0.027648678951663896,
+      "spin_deg_s": 0.008741801604628563,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 33,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45807826519012,
+        53.35218086838722,
+        10.000001639127731
+      ],
+      "delta_mm": [
+        192.45807826519012,
+        4.352180868387222,
+        -94.99999836087227
+      ],
+      "tilt_deg": 2.1933842111273517e-05,
+      "yaw_deg": -1.9619318511215956e-06,
+      "speed_mm_s": 0.02970883360831067,
+      "spin_deg_s": 0.012081824243068695,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 34,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.35218459367752,
+        10.000002570450306
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352184593677521,
+        -94.9999974295497
+      ],
+      "tilt_deg": 2.21158688183767e-05,
+      "yaw_deg": -2.538739425594005e-06,
+      "speed_mm_s": 0.029942642868263647,
+      "spin_deg_s": 0.012392157688736916,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 35,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.352177143096924,
+        9.999999776482582
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352177143096924,
+        -95.00000022351742
+      ],
+      "tilt_deg": 2.016786123962658e-05,
+      "yaw_deg": -2.5203688741617456e-06,
+      "speed_mm_s": 0.028268037567613646,
+      "spin_deg_s": 0.009027866646647453,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 36,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.35218086838722,
+        9.999999776482582
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352180868387222,
+        -95.00000022351742
+      ],
+      "tilt_deg": 1.9052738927482492e-05,
+      "yaw_deg": -3.0788218369806923e-06,
+      "speed_mm_s": 0.028071151973563246,
+      "spin_deg_s": 0.008931414224207401,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 37,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45806336402893,
+        53.35220694541931,
+        9.999998845160007
+      ],
+      "delta_mm": [
+        192.45806336402893,
+        4.3522069454193115,
+        -95.00000115483999
+      ],
+      "tilt_deg": 5.599219157422196e-05,
+      "yaw_deg": -3.0522713186144474e-06,
+      "speed_mm_s": 0.012675517609750386,
+      "spin_deg_s": 0.024951744824647903,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 38,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.35218086838722,
+        9.999999776482582
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352180868387222,
+        -95.00000022351742
+      ],
+      "tilt_deg": 1.7724801500257912e-05,
+      "yaw_deg": -3.6111915567025314e-06,
+      "speed_mm_s": 0.02807119926728774,
+      "spin_deg_s": 0.0089260870590806,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 39,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45806336402893,
+        53.35220694541931,
+        9.999998845160007
+      ],
+      "delta_mm": [
+        192.45806336402893,
+        4.3522069454193115,
+        -95.00000115483999
+      ],
+      "tilt_deg": 5.583575208365658e-05,
+      "yaw_deg": 1.7826717789365478e-06,
+      "speed_mm_s": 0.012675877769652288,
+      "spin_deg_s": 0.02494744211435318,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 40,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.352177143096924,
+        10.000000707805157
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352177143096924,
+        -94.99999929219484
+      ],
+      "tilt_deg": 1.567320072462458e-05,
+      "yaw_deg": 5.911356559868096e-07,
+      "speed_mm_s": 0.027097179554402828,
+      "spin_deg_s": 0.008297136053442955,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 41,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.35218831896782,
+        10.000001639127731
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352188318967819,
+        -94.99999836087227
+      ],
+      "tilt_deg": 1.8030599818338033e-05,
+      "yaw_deg": -4.492339718670817e-06,
+      "speed_mm_s": 0.030119306757114828,
+      "spin_deg_s": 0.014892945066094398,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 42,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45806336402893,
+        53.35220694541931,
+        9.999998845160007
+      ],
+      "delta_mm": [
+        192.45806336402893,
+        4.3522069454193115,
+        -95.00000115483999
+      ],
+      "tilt_deg": 5.58422791457028e-05,
+      "yaw_deg": 1.2663896398416243e-06,
+      "speed_mm_s": 0.012610175872396212,
+      "spin_deg_s": 0.025036873295903206,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 43,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.352177143096924,
+        9.999999776482582
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352177143096924,
+        -95.00000022351742
+      ],
+      "tilt_deg": 1.4886052178675807e-05,
+      "yaw_deg": 7.791107027292146e-08,
+      "speed_mm_s": 0.02710343869694043,
+      "spin_deg_s": 0.00829947367310524,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 44,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.35218086838722,
+        9.999998845160007
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352180868387222,
+        -95.00000115483999
+      ],
+      "tilt_deg": 1.5128907556614795e-05,
+      "yaw_deg": 1.2009845102321213e-07,
+      "speed_mm_s": 0.027750485969590954,
+      "spin_deg_s": 0.008832396939396858,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 45,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.35218459367752,
+        10.000000707805157
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352184593677521,
+        -94.99999929219484
+      ],
+      "tilt_deg": 1.3845881787227385e-05,
+      "yaw_deg": -4.3898049437272305e-07,
+      "speed_mm_s": 0.02788462552416604,
+      "spin_deg_s": 0.008889366872608662,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 46,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.352177143096924,
+        9.999998845160007
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352177143096924,
+        -95.00000115483999
+      ],
+      "tilt_deg": 1.688228096739878e-05,
+      "yaw_deg": -4.0243100452890593e-07,
+      "speed_mm_s": 0.027630081604002044,
+      "spin_deg_s": 0.00876859575510025,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 47,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.352177143096924,
+        9.999998845160007
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352177143096924,
+        -95.00000115483999
+      ],
+      "tilt_deg": 1.5835142153691226e-05,
+      "yaw_deg": -9.834850589075272e-07,
+      "speed_mm_s": 0.02764858800219372,
+      "spin_deg_s": 0.008742566220462322,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 48,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45807826519012,
+        53.35218086838722,
+        10.000001639127731
+      ],
+      "delta_mm": [
+        192.45807826519012,
+        4.352180868387222,
+        -94.99999836087227
+      ],
+      "tilt_deg": 2.0579310097245934e-05,
+      "yaw_deg": -1.754618406896811e-06,
+      "speed_mm_s": 0.029708999136346392,
+      "spin_deg_s": 0.01208241656422615,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 49,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.35218459367752,
+        9.999999776482582
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352184593677521,
+        -95.00000022351742
+      ],
+      "tilt_deg": 1.4564287375591707e-05,
+      "yaw_deg": -2.3398253914054784e-06,
+      "speed_mm_s": 0.02670157300599385,
+      "spin_deg_s": 0.008094821125268936,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 50,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45807826519012,
+        53.35218831896782,
+        10.000002570450306
+      ],
+      "delta_mm": [
+        192.45807826519012,
+        4.352188318967819,
+        -94.9999974295497
+      ],
+      "tilt_deg": 2.4418523320004626e-05,
+      "yaw_deg": 2.223389048384214e-06,
+      "speed_mm_s": 0.030084482204983942,
+      "spin_deg_s": 0.012630796059966087,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 51,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.352177143096924,
+        10.000000707805157
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352177143096924,
+        -94.99999929219484
+      ],
+      "tilt_deg": 1.668685248064749e-05,
+      "yaw_deg": 1.6209979370543063e-06,
+      "speed_mm_s": 0.027097357815364376,
+      "spin_deg_s": 0.008297130465507507,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 52,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.352177143096924,
+        9.999998845160007
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352177143096924,
+        -95.00000115483999
+      ],
+      "tilt_deg": 1.5835142153691226e-05,
+      "yaw_deg": 1.0544184744102152e-06,
+      "speed_mm_s": 0.027626618248177692,
+      "spin_deg_s": 0.008748818188905716,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 53,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45806336402893,
+        53.35220322012901,
+        9.999998845160007
+      ],
+      "delta_mm": [
+        192.45806336402893,
+        4.352203220129013,
+        -95.00000115483999
+      ],
+      "tilt_deg": 5.593357803978813e-05,
+      "yaw_deg": -4.483617708167931e-06,
+      "speed_mm_s": 0.012519661140686367,
+      "spin_deg_s": 0.025168241932988167,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 54,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.35218086838722,
+        9.999998845160007
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352180868387222,
+        -95.00000115483999
+      ],
+      "tilt_deg": 1.845020455249102e-05,
+      "yaw_deg": 2.9081395605716953e-07,
+      "speed_mm_s": 0.027739311917684972,
+      "spin_deg_s": 0.008800801821053028,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 55,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.352177143096924,
+        9.999998845160007
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352177143096924,
+        -95.00000115483999
+      ],
+      "tilt_deg": 1.7434551215247057e-05,
+      "yaw_deg": -2.811125437665708e-07,
+      "speed_mm_s": 0.027648715331451967,
+      "spin_deg_s": 0.008747675456106663,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 56,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.35219204425812,
+        10.000001639127731
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352192044258118,
+        -94.99999836087227
+      ],
+      "tilt_deg": 1.9931546459655188e-05,
+      "yaw_deg": -4.3314925200754947e-07,
+      "speed_mm_s": 0.030364020858542062,
+      "spin_deg_s": 0.015236475504934788,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 57,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.352177143096924,
+        9.999998845160007
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352177143096924,
+        -95.00000115483999
+      ],
+      "tilt_deg": 1.6176701413239816e-05,
+      "yaw_deg": -8.248584730625446e-07,
+      "speed_mm_s": 0.02763035081443377,
+      "spin_deg_s": 0.008771381340920925,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 58,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.352177143096924,
+        9.999998845160007
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352177143096924,
+        -95.00000115483999
+      ],
+      "tilt_deg": 1.5080649355333767e-05,
+      "yaw_deg": -1.4054561894164646e-06,
+      "speed_mm_s": 0.027649140974972397,
+      "spin_deg_s": 0.008747411891818047,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 59,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.35219204425812,
+        10.000001639127731
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352192044258118,
+        -94.99999836087227
+      ],
+      "tilt_deg": 1.7559531676877806e-05,
+      "yaw_deg": -1.5748403287189198e-06,
+      "speed_mm_s": 0.03036402449652087,
+      "spin_deg_s": 0.015238030813634396,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 60,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.35218086838722,
+        9.999998845160007
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352180868387222,
+        -95.00000115483999
+      ],
+      "tilt_deg": 1.3845881787227385e-05,
+      "yaw_deg": 3.3997068098412145e-06,
+      "speed_mm_s": 0.027924488676944748,
+      "spin_deg_s": 0.008906763046979904,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 61,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.35219204425812,
+        10.000001639127731
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352192044258118,
+        -94.99999836087227
+      ],
+      "tilt_deg": 2.1275929630452318e-05,
+      "yaw_deg": -2.089232520436945e-06,
+      "speed_mm_s": 0.030363989935722202,
+      "spin_deg_s": 0.015230857767164707,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 62,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45807826519012,
+        53.35218086838722,
+        10.000001639127731
+      ],
+      "delta_mm": [
+        192.45807826519012,
+        4.352180868387222,
+        -94.99999836087227
+      ],
+      "tilt_deg": 2.1463536648682345e-05,
+      "yaw_deg": -2.688327970378102e-06,
+      "speed_mm_s": 0.02970974674099125,
+      "spin_deg_s": 0.012089996598660946,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 63,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.35218459367752,
+        9.999999776482582
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352184593677521,
+        -95.00000022351742
+      ],
+      "tilt_deg": 1.619921597029155e-05,
+      "yaw_deg": -3.2731033194859436e-06,
+      "speed_mm_s": 0.02670190042408649,
+      "spin_deg_s": 0.008095547556877136,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 64,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45807826519012,
+        53.35218831896782,
+        10.000002570450306
+      ],
+      "delta_mm": [
+        192.45807826519012,
+        4.352188318967819,
+        -94.9999974295497
+      ],
+      "tilt_deg": 2.5211633640790377e-05,
+      "yaw_deg": 1.290157239276547e-06,
+      "speed_mm_s": 0.030084478567005135,
+      "spin_deg_s": 0.012635527178645134,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 65,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.35218086838722,
+        9.999998845160007
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352180868387222,
+        -95.00000115483999
+      ],
+      "tilt_deg": 1.3713635377634418e-05,
+      "yaw_deg": 9.151520677069894e-07,
+      "speed_mm_s": 0.027924226742470637,
+      "spin_deg_s": 0.008903032168745995,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 66,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.35218459367752,
+        10.000002570450306
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352184593677521,
+        -94.9999974295497
+      ],
+      "tilt_deg": 2.263708010412843e-05,
+      "yaw_deg": 7.548973714787429e-07,
+      "speed_mm_s": 0.029949034797027707,
+      "spin_deg_s": 0.012399246916174889,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 67,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45807826519012,
+        53.35218831896782,
+        10.000001639127731
+      ],
+      "delta_mm": [
+        192.45807826519012,
+        4.352188318967819,
+        -94.99999836087227
+      ],
+      "tilt_deg": 1.599544413577957e-05,
+      "yaw_deg": 1.8847560291008008e-07,
+      "speed_mm_s": 0.029835715395165607,
+      "spin_deg_s": 0.012240210548043251,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 68,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.352177143096924,
+        9.999999776482582
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352177143096924,
+        -95.00000022351742
+      ],
+      "tilt_deg": 2.0419295754930057e-05,
+      "yaw_deg": -5.148692670170571e-06,
+      "speed_mm_s": 0.028268144887988456,
+      "spin_deg_s": 0.009025497362017632,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 69,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.35218459367752,
+        10.000002570450306
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352184593677521,
+        -94.9999974295497
+      ],
+      "tilt_deg": 1.9968084613989917e-05,
+      "yaw_deg": -3.4466985442742535e-07,
+      "speed_mm_s": 0.029943124900455587,
+      "spin_deg_s": 0.012389766983687878,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 70,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.352177143096924,
+        9.999999776482582
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352177143096924,
+        -95.00000022351742
+      ],
+      "tilt_deg": 2.290915092499722e-05,
+      "yaw_deg": -3.184292425677658e-07,
+      "speed_mm_s": 0.028256752557354048,
+      "spin_deg_s": 0.008989941328763962,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 71,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.35218459367752,
+        9.999999776482582
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352184593677521,
+        -95.00000022351742
+      ],
+      "tilt_deg": 2.05970127328611e-05,
+      "yaw_deg": -1.4730707065040396e-06,
+      "speed_mm_s": 0.029803344659740105,
+      "spin_deg_s": 0.012130888178944588,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 72,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.35218086838722,
+        9.999998845160007
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352180868387222,
+        -95.00000115483999
+      ],
+      "tilt_deg": 1.5835142153691226e-05,
+      "yaw_deg": -1.0472168563629929e-06,
+      "speed_mm_s": 0.027739122742787004,
+      "spin_deg_s": 0.008793994784355164,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 73,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.35218086838722,
+        9.999999776482582
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352180868387222,
+        -95.00000022351742
+      ],
+      "tilt_deg": 1.8724717893074728e-05,
+      "yaw_deg": -8.155671957573112e-07,
+      "speed_mm_s": 0.028075937734683976,
+      "spin_deg_s": 0.008956789039075375,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 74,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45806336402893,
+        53.35220322012901,
+        9.999998845160007
+      ],
+      "delta_mm": [
+        192.45806336402893,
+        4.352203220129013,
+        -95.00000115483999
+      ],
+      "tilt_deg": 5.4037869432180484e-05,
+      "yaw_deg": -1.3962003276361348e-06,
+      "speed_mm_s": 0.012521210010163486,
+      "spin_deg_s": 0.025187872350215912,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 75,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.35218086838722,
+        9.999999776482582
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352180868387222,
+        -95.00000022351742
+      ],
+      "tilt_deg": 1.6086328072527303e-05,
+      "yaw_deg": -1.9751497997751646e-06,
+      "speed_mm_s": 0.026893581889453344,
+      "spin_deg_s": 0.008170375600457191,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 76,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.35218459367752,
+        10.000000707805157
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352184593677521,
+        -94.99999929219484
+      ],
+      "tilt_deg": 1.619921597029155e-05,
+      "yaw_deg": -2.5191016134662327e-06,
+      "speed_mm_s": 0.02955696254502982,
+      "spin_deg_s": 0.011821561492979527,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 77,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.35218831896782,
+        10.000001639127731
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352188318967819,
+        -94.99999836087227
+      ],
+      "tilt_deg": 1.7203062292734435e-05,
+      "yaw_deg": -2.677233548508967e-06,
+      "speed_mm_s": 0.03011932312801946,
+      "spin_deg_s": 0.014893044717609882,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 78,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45807826519012,
+        53.35218831896782,
+        10.000002570450306
+      ],
+      "delta_mm": [
+        192.45807826519012,
+        4.352188318967819,
+        -94.9999974295497
+      ],
+      "tilt_deg": 2.359877309145089e-05,
+      "yaw_deg": 2.0878918308769304e-06,
+      "speed_mm_s": 0.030078492272878066,
+      "spin_deg_s": 0.012626420706510544,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 79,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45807826519012,
+        53.35218831896782,
+        10.000001639127731
+      ],
+      "delta_mm": [
+        192.45807826519012,
+        4.352188318967819,
+        -94.99999836087227
+      ],
+      "tilt_deg": 2.39056620950448e-05,
+      "yaw_deg": 1.508014031433693e-06,
+      "speed_mm_s": 0.029846873076166958,
+      "spin_deg_s": 0.01232583075761795,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 80,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.352177143096924,
+        10.000000707805157
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352177143096924,
+        -94.99999929219484
+      ],
+      "tilt_deg": 1.5835142153691226e-05,
+      "yaw_deg": 9.044766669319058e-07,
+      "speed_mm_s": 0.027097117708763108,
+      "spin_deg_s": 0.008288826793432236,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 81,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.35218831896782,
+        10.000001639127731
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352188318967819,
+        -94.99999836087227
+      ],
+      "tilt_deg": 1.8211614282110064e-05,
+      "yaw_deg": -4.179004703386798e-06,
+      "speed_mm_s": 0.030119088478386402,
+      "spin_deg_s": 0.014895947650074959,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 82,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45806336402893,
+        53.35220694541931,
+        9.999998845160007
+      ],
+      "delta_mm": [
+        192.45806336402893,
+        4.3522069454193115,
+        -95.00000115483999
+      ],
+      "tilt_deg": 5.599219157422196e-05,
+      "yaw_deg": 1.5797031124336582e-06,
+      "speed_mm_s": 0.012610263183887582,
+      "spin_deg_s": 0.025042973458766937,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 83,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.352177143096924,
+        9.999999776482582
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352177143096924,
+        -95.00000022351742
+      ],
+      "tilt_deg": 1.5056462251787269e-05,
+      "yaw_deg": 3.9122978454206265e-07,
+      "speed_mm_s": 0.02710358785407152,
+      "spin_deg_s": 0.00829874724149704,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 84,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.35218086838722,
+        9.999998845160007
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352180868387222,
+        -95.00000115483999
+      ],
+      "tilt_deg": 1.52966123677706e-05,
+      "yaw_deg": 4.3344729270045324e-07,
+      "speed_mm_s": 0.02775039138214197,
+      "spin_deg_s": 0.008833062835037708,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 85,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.35218459367752,
+        10.000000707805157
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352184593677521,
+        -94.99999929219484
+      ],
+      "tilt_deg": 1.392462677356116e-05,
+      "yaw_deg": -1.216550575322657e-07,
+      "speed_mm_s": 0.027884503651876003,
+      "spin_deg_s": 0.008890588767826557,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 86,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.35218086838722,
+        9.999998845160007
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352180868387222,
+        -95.00000115483999
+      ],
+      "tilt_deg": 1.6925403083538737e-05,
+      "yaw_deg": -8.17593923824999e-08,
+      "speed_mm_s": 0.0275316160696093,
+      "spin_deg_s": 0.00869225338101387,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 87,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.352177143096924,
+        9.999999776482582
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352177143096924,
+        -95.00000022351742
+      ],
+      "tilt_deg": 1.5835142153691226e-05,
+      "yaw_deg": -6.410723470563548e-07,
+      "speed_mm_s": 0.02709273212531116,
+      "spin_deg_s": 0.008266251534223557,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 88,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.352177143096924,
+        9.999998845160007
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352177143096924,
+        -95.00000115483999
+      ],
+      "tilt_deg": 1.5032236230862699e-05,
+      "yaw_deg": -1.208909696281558e-06,
+      "speed_mm_s": 0.02762654003163334,
+      "spin_deg_s": 0.008749573491513729,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 89,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45806336402893,
+        53.35220322012901,
+        9.999998845160007
+      ],
+      "delta_mm": [
+        192.45806336402893,
+        4.352203220129013,
+        -95.00000115483999
+      ],
+      "tilt_deg": 5.521216273647812e-05,
+      "yaw_deg": -1.388787826370708e-06,
+      "speed_mm_s": 0.01252174024557462,
+      "spin_deg_s": 0.025188283994793892,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 90,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.35218831896782,
+        10.000001639127731
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352188318967819,
+        -94.99999836087227
+      ],
+      "tilt_deg": 2.1531352099333316e-05,
+      "yaw_deg": -2.15567047932884e-06,
+      "speed_mm_s": 0.03011944136233069,
+      "spin_deg_s": 0.014897909015417099,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 91,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.35218086838722,
+        9.999999776482582
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352180868387222,
+        -95.00000022351742
+      ],
+      "tilt_deg": 1.805080217741265e-05,
+      "yaw_deg": -2.7440552250248933e-06,
+      "speed_mm_s": 0.028082293283659965,
+      "spin_deg_s": 0.008963312953710556,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 92,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45807826519012,
+        53.35218831896782,
+        10.000001639127731
+      ],
+      "delta_mm": [
+        192.45807826519012,
+        4.352188318967819,
+        -94.99999836087227
+      ],
+      "tilt_deg": 2.5066654672035824e-05,
+      "yaw_deg": 1.8206319525970084e-06,
+      "speed_mm_s": 0.029808088584104553,
+      "spin_deg_s": 0.012308414094150066,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 93,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.352177143096924,
+        9.999999776482582
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352177143096924,
+        -95.00000022351742
+      ],
+      "tilt_deg": 1.961822478742201e-05,
+      "yaw_deg": 1.2183955788221699e-06,
+      "speed_mm_s": 0.027104426408186555,
+      "spin_deg_s": 0.008293230086565018,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 94,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.352177143096924,
+        9.999999776482582
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352177143096924,
+        -95.00000022351742
+      ],
+      "tilt_deg": 1.8744172150678372e-05,
+      "yaw_deg": -4.71101601467349e-06,
+      "speed_mm_s": 0.028268181267776527,
+      "spin_deg_s": 0.009030340239405632,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 95,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45806336402893,
+        53.35220694541931,
+        9.999998845160007
+      ],
+      "delta_mm": [
+        192.45806336402893,
+        4.3522069454193115,
+        -95.00000115483999
+      ],
+      "tilt_deg": 5.5920544466725286e-05,
+      "yaw_deg": 6.874101623240365e-07,
+      "speed_mm_s": 0.012675876860157587,
+      "spin_deg_s": 0.02494744583964348,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 96,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.352177143096924,
+        9.999999776482582
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352177143096924,
+        -95.00000022351742
+      ],
+      "tilt_deg": 2.1480510583046296e-05,
+      "yaw_deg": 8.997931115726582e-08,
+      "speed_mm_s": 0.028257003577891737,
+      "spin_deg_s": 0.008995495736598969,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 97,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.352177143096924,
+        9.999999776482582
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352177143096924,
+        -95.00000022351742
+      ],
+      "tilt_deg": 1.6444841801656834e-05,
+      "yaw_deg": -5.81679456584318e-06,
+      "speed_mm_s": 0.027093634344055317,
+      "spin_deg_s": 0.008267412893474102,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 98,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45806336402893,
+        53.35220694541931,
+        9.999998845160007
+      ],
+      "delta_mm": [
+        192.45806336402893,
+        4.3522069454193115,
+        -95.00000115483999
+      ],
+      "tilt_deg": 5.448788493954095e-05,
+      "yaw_deg": -4.190927770134795e-07,
+      "speed_mm_s": 0.012675724065047689,
+      "spin_deg_s": 0.024943919852375984,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 99,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.35219204425812,
+        10.000001639127731
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352192044258118,
+        -94.99999836087227
+      ],
+      "tilt_deg": 1.7621689505503623e-05,
+      "yaw_deg": -5.891113567071247e-06,
+      "speed_mm_s": 0.030355395210790448,
+      "spin_deg_s": 0.015218806453049183,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 100,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45806336402893,
+        53.35220694541931,
+        9.999998845160007
+      ],
+      "delta_mm": [
+        192.45806336402893,
+        4.3522069454193115,
+        -95.00000115483999
+      ],
+      "tilt_deg": 5.5119668920385126e-05,
+      "yaw_deg": -5.569855167405164e-07,
+      "speed_mm_s": 0.012676006008405238,
+      "spin_deg_s": 0.024947306141257286,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 101,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.35218459367752,
+        10.000000707805157
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352184593677521,
+        -94.99999929219484
+      ],
+      "tilt_deg": 1.6533255566816085e-05,
+      "yaw_deg": -1.1076348698196517e-06,
+      "speed_mm_s": 0.027884296287084,
+      "spin_deg_s": 0.008884422481060028,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 102,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.35218459367752,
+        9.999999776482582
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352184593677521,
+        -95.00000022351742
+      ],
+      "tilt_deg": 1.5201007603895785e-05,
+      "yaw_deg": -1.6867175089463034e-06,
+      "speed_mm_s": 0.026701985916588455,
+      "spin_deg_s": 0.00810169242322445,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 103,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.352177143096924,
+        9.999998845160007
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352177143096924,
+        -95.00000115483999
+      ],
+      "tilt_deg": 1.8529051939721453e-05,
+      "yaw_deg": -1.652190309014685e-06,
+      "speed_mm_s": 0.027618934836937115,
+      "spin_deg_s": 0.0087408646941185,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 104,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.35218831896782,
+        9.999998845160007
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352188318967819,
+        -95.00000115483999
+      ],
+      "tilt_deg": 1.4489019236708837e-05,
+      "yaw_deg": -2.22772156520505e-06,
+      "speed_mm_s": 0.02754256274783984,
+      "spin_deg_s": 0.008725936524569988,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 105,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.35219204425812,
+        10.000001639127731
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352192044258118,
+        -94.99999836087227
+      ],
+      "tilt_deg": 2.0561592220437957e-05,
+      "yaw_deg": -1.7448802761682924e-06,
+      "speed_mm_s": 0.030363693440449424,
+      "spin_deg_s": 0.015224969014525414,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 106,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45807826519012,
+        53.35218086838722,
+        10.000001639127731
+      ],
+      "delta_mm": [
+        192.45807826519012,
+        4.352180868387222,
+        -94.99999836087227
+      ],
+      "tilt_deg": 2.0543859063003255e-05,
+      "yaw_deg": -2.326503363786432e-06,
+      "speed_mm_s": 0.02970981950056739,
+      "spin_deg_s": 0.012080281972885132,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 107,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.35218459367752,
+        9.999999776482582
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352184593677521,
+        -95.00000022351742
+      ],
+      "tilt_deg": 1.5926940848252804e-05,
+      "yaw_deg": -2.9113260138925413e-06,
+      "speed_mm_s": 0.026702107788878493,
+      "spin_deg_s": 0.008105376735329628,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 108,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45807826519012,
+        53.35218831896782,
+        10.000002570450306
+      ],
+      "delta_mm": [
+        192.45807826519012,
+        4.352188318967819,
+        -94.9999974295497
+      ],
+      "tilt_deg": 2.4313818602933875e-05,
+      "yaw_deg": 1.6519146351113802e-06,
+      "speed_mm_s": 0.03008473322552163,
+      "spin_deg_s": 0.0126380929723382,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 109,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.352177143096924,
+        9.999999776482582
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352177143096924,
+        -95.00000022351742
+      ],
+      "tilt_deg": 1.7724801500257912e-05,
+      "yaw_deg": -4.287034298414239e-06,
+      "speed_mm_s": 0.027104615583084524,
+      "spin_deg_s": 0.008295087143778801,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 110,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45806336402893,
+        53.35220694541931,
+        9.999998845160007
+      ],
+      "delta_mm": [
+        192.45806336402893,
+        4.3522069454193115,
+        -95.00000115483999
+      ],
+      "tilt_deg": 5.516593521337336e-05,
+      "yaw_deg": 1.1106175191055764e-06,
+      "speed_mm_s": 0.0126751137941028,
+      "spin_deg_s": 0.024950794875621796,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 111,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45807826519012,
+        53.35218831896782,
+        10.000001639127731
+      ],
+      "delta_mm": [
+        192.45807826519012,
+        4.352188318967819,
+        -94.99999836087227
+      ],
+      "tilt_deg": 2.5211633640790377e-05,
+      "yaw_deg": 3.4382193440811015e-07,
+      "speed_mm_s": 0.02980774843308609,
+      "spin_deg_s": 0.012301490642130375,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 112,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.352177143096924,
+        9.999999776482582
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352177143096924,
+        -95.00000022351742
+      ],
+      "tilt_deg": 1.9636793863786756e-05,
+      "yaw_deg": -2.5843875418999135e-07,
+      "speed_mm_s": 0.027104411856271327,
+      "spin_deg_s": 0.008297053165733814,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 113,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.35218086838722,
+        9.999999776482582
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352180868387222,
+        -95.00000022351742
+      ],
+      "tilt_deg": 1.8529051939721453e-05,
+      "yaw_deg": -6.16734037595921e-06,
+      "speed_mm_s": 0.02807139026117511,
+      "spin_deg_s": 0.008927314542233944,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 114,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45806336402893,
+        53.35220694541931,
+        9.999998845160007
+      ],
+      "delta_mm": [
+        192.45806336402893,
+        4.3522069454193115,
+        -95.00000115483999
+      ],
+      "tilt_deg": 5.5959636078956085e-05,
+      "yaw_deg": -7.85970501390648e-07,
+      "speed_mm_s": 0.012674601748585701,
+      "spin_deg_s": 0.024950601160526276,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 115,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45806336402893,
+        53.35220322012901,
+        9.999998845160007
+      ],
+      "delta_mm": [
+        192.45806336402893,
+        4.352203220129013,
+        -95.00000115483999
+      ],
+      "tilt_deg": 5.425998529540441e-05,
+      "yaw_deg": -1.3544154822439522e-06,
+      "speed_mm_s": 0.012521912140073255,
+      "spin_deg_s": 0.02518506720662117,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 116,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.35218086838722,
+        9.999999776482582
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352180868387222,
+        -95.00000022351742
+      ],
+      "tilt_deg": 1.628896300592164e-05,
+      "yaw_deg": -1.9333704707547443e-06,
+      "speed_mm_s": 0.02689336361072492,
+      "spin_deg_s": 0.00816277414560318,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 117,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45806336402893,
+        53.35220322012901,
+        9.999998845160007
+      ],
+      "delta_mm": [
+        192.45806336402893,
+        4.352203220129013,
+        -95.00000115483999
+      ],
+      "tilt_deg": 5.412547843185154e-05,
+      "yaw_deg": -1.886820341406872e-06,
+      "speed_mm_s": 0.01252064794243779,
+      "spin_deg_s": 0.025168783962726593,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 118,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.35218459367752,
+        9.999999776482582
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352184593677521,
+        -95.00000022351742
+      ],
+      "tilt_deg": 1.5320420339170408e-05,
+      "yaw_deg": -2.4517122942301063e-06,
+      "speed_mm_s": 0.026907211577054113,
+      "spin_deg_s": 0.008203511126339436,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 119,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45807826519012,
+        53.35218459367752,
+        10.000001639127731
+      ],
+      "delta_mm": [
+        192.45807826519012,
+        4.352184593677521,
+        -94.99999836087227
+      ],
+      "tilt_deg": 2.3920903194517875e-05,
+      "yaw_deg": 2.099512631197427e-06,
+      "speed_mm_s": 0.0295987101708306,
+      "spin_deg_s": 0.01200288999825716,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 120,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45807826519012,
+        53.35218831896782,
+        10.000001639127731
+      ],
+      "delta_mm": [
+        192.45807826519012,
+        4.352188318967819,
+        -94.99999836087227
+      ],
+      "tilt_deg": 1.7203062292734435e-05,
+      "yaw_deg": -3.820361387080726e-06,
+      "speed_mm_s": 0.02980448516609613,
+      "spin_deg_s": 0.012224889360368252,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 121,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45806336402893,
+        53.35220694541931,
+        9.999998845160007
+      ],
+      "delta_mm": [
+        192.45806336402893,
+        4.3522069454193115,
+        -95.00000115483999
+      ],
+      "tilt_deg": 5.457477153311862e-05,
+      "yaw_deg": 1.5372758267397832e-06,
+      "speed_mm_s": 0.012675942343776114,
+      "spin_deg_s": 0.024949736893177032,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 122,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45807826519012,
+        53.35218831896782,
+        10.000001639127731
+      ],
+      "delta_mm": [
+        192.45807826519012,
+        4.352188318967819,
+        -94.99999836087227
+      ],
+      "tilt_deg": 2.4862263861133457e-05,
+      "yaw_deg": 7.704595570792666e-07,
+      "speed_mm_s": 0.029807992177666165,
+      "spin_deg_s": 0.012311256490647793,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 123,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.352177143096924,
+        9.999999776482582
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352177143096924,
+        -95.00000022351742
+      ],
+      "tilt_deg": 1.9052738927482492e-05,
+      "yaw_deg": 1.6822523810562467e-07,
+      "speed_mm_s": 0.02710470107558649,
+      "spin_deg_s": 0.008301510475575924,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 124,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.352177143096924,
+        9.999998845160007
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352177143096924,
+        -95.00000115483999
+      ],
+      "tilt_deg": 1.7949563004511183e-05,
+      "yaw_deg": -3.997191006403748e-07,
+      "speed_mm_s": 0.027648524337564595,
+      "spin_deg_s": 0.008746635168790817,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 125,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45807826519012,
+        53.35218086838722,
+        10.000001639127731
+      ],
+      "delta_mm": [
+        192.45807826519012,
+        4.352180868387222,
+        -94.99999836087227
+      ],
+      "tilt_deg": 2.196705006686931e-05,
+      "yaw_deg": -1.1703797169439314e-06,
+      "speed_mm_s": 0.029708933652727865,
+      "spin_deg_s": 0.012082493863999844,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 126,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.35218459367752,
+        10.000002570450306
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352184593677521,
+        -94.9999974295497
+      ],
+      "tilt_deg": 2.2099382890764463e-05,
+      "yaw_deg": -1.7472230149782754e-06,
+      "speed_mm_s": 0.029943133995402604,
+      "spin_deg_s": 0.012392114847898483,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 127,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.352177143096924,
+        9.999999776482582
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352177143096924,
+        -95.00000022351742
+      ],
+      "tilt_deg": 2.014978157553571e-05,
+      "yaw_deg": -1.728872415435579e-06,
+      "speed_mm_s": 0.02826840318448376,
+      "spin_deg_s": 0.009035523980855942,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 128,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.35218086838722,
+        9.999999776482582
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352180868387222,
+        -95.00000022351742
+      ],
+      "tilt_deg": 1.9052738927482492e-05,
+      "yaw_deg": -2.2873097046250855e-06,
+      "speed_mm_s": 0.028071268388885073,
+      "spin_deg_s": 0.008931195363402367,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 129,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45806336402893,
+        53.35220694541931,
+        9.999998845160007
+      ],
+      "delta_mm": [
+        192.45806336402893,
+        4.3522069454193115,
+        -95.00000115483999
+      ],
+      "tilt_deg": 5.601822234809409e-05,
+      "yaw_deg": -2.2567971901499717e-06,
+      "speed_mm_s": 0.012676647202169988,
+      "spin_deg_s": 0.024968788027763367,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 130,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.352177143096924,
+        9.999999776482582
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352177143096924,
+        -95.00000022351742
+      ],
+      "tilt_deg": 1.788854448343451e-05,
+      "yaw_deg": -2.8235706134909737e-06,
+      "speed_mm_s": 0.028268210371606983,
+      "spin_deg_s": 0.009028216823935509,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 131,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45806336402893,
+        53.35220694541931,
+        9.999998845160007
+      ],
+      "delta_mm": [
+        192.45806336402893,
+        4.3522069454193115,
+        -95.00000115483999
+      ],
+      "tilt_deg": 5.583575208365658e-05,
+      "yaw_deg": -2.7622533211548535e-06,
+      "speed_mm_s": 0.012585031981870998,
+      "spin_deg_s": 0.025070004165172577,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 132,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.35218459367752,
+        9.999999776482582
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352184593677521,
+        -95.00000022351742
+      ],
+      "tilt_deg": 1.571963993965638e-05,
+      "yaw_deg": -3.95271478065243e-06,
+      "speed_mm_s": 0.02689756547624711,
+      "spin_deg_s": 0.00818962324410677,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 133,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.35218831896782,
+        10.000001639127731
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352188318967819,
+        -94.99999836087227
+      ],
+      "tilt_deg": 1.8111274045886075e-05,
+      "yaw_deg": -4.114877730638254e-06,
+      "speed_mm_s": 0.030119468647171743,
+      "spin_deg_s": 0.014899018220603466,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 134,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45807826519012,
+        53.35218831896782,
+        10.000002570450306
+      ],
+      "delta_mm": [
+        192.45807826519012,
+        4.352188318967819,
+        -94.9999974295497
+      ],
+      "tilt_deg": 2.4641392467048535e-05,
+      "yaw_deg": 6.594929928250104e-07,
+      "speed_mm_s": 0.03008473686350044,
+      "spin_deg_s": 0.01263837143778801,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 135,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.352177143096924,
+        10.000000707805157
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352177143096924,
+        -94.99999929219484
+      ],
+      "tilt_deg": 1.7559531676877806e-05,
+      "yaw_deg": 5.708797531027259e-08,
+      "speed_mm_s": 0.02709729415073525,
+      "spin_deg_s": 0.008294346742331982,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 136,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.352177143096924,
+        9.999998845160007
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352177143096924,
+        -95.00000115483999
+      ],
+      "tilt_deg": 1.657728561965808e-05,
+      "yaw_deg": -5.094944434910579e-07,
+      "speed_mm_s": 0.027626443625194952,
+      "spin_deg_s": 0.00874785054475069,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 137,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.35219204425812,
+        10.000001639127731
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352192044258118,
+        -94.99999836087227
+      ],
+      "tilt_deg": 1.9186176448475686e-05,
+      "yaw_deg": -6.615649426943287e-07,
+      "speed_mm_s": 0.0303639371850295,
+      "spin_deg_s": 0.01523105800151825,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 138,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.352177143096924,
+        9.999998845160007
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352177143096924,
+        -95.00000115483999
+      ],
+      "tilt_deg": 1.5248884911748957e-05,
+      "yaw_deg": -1.0356628186487496e-06,
+      "speed_mm_s": 0.028012162147206254,
+      "spin_deg_s": 0.008950098417699337,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 139,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.352177143096924,
+        9.999998845160007
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352177143096924,
+        -95.00000115483999
+      ],
+      "tilt_deg": 1.4235251457258534e-05,
+      "yaw_deg": -1.616842417434389e-06,
+      "speed_mm_s": 0.027649037292576395,
+      "spin_deg_s": 0.008748519234359264,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 140,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.35218459367752,
+        10.000002570450306
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352184593677521,
+        -94.9999974295497
+      ],
+      "tilt_deg": 2.298855896526509e-05,
+      "yaw_deg": -1.7695625351407622e-06,
+      "speed_mm_s": 0.029942913897684775,
+      "spin_deg_s": 0.012392114847898483,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 141,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.35218086838722,
+        9.999998845160007
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352180868387222,
+        -95.00000115483999
+      ],
+      "tilt_deg": 1.2835032264144346e-05,
+      "yaw_deg": 3.2059153257725255e-06,
+      "speed_mm_s": 0.027925199901801534,
+      "spin_deg_s": 0.00891092885285616,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 142,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.35218086838722,
+        9.999999776482582
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352180868387222,
+        -95.00000022351742
+      ],
+      "tilt_deg": 2.0383566426149207e-05,
+      "yaw_deg": -2.317910178423073e-06,
+      "speed_mm_s": 0.028071181077393703,
+      "spin_deg_s": 0.00892659556120634,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 143,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.35218831896782,
+        10.000000707805157
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352188318967819,
+        -94.99999929219484
+      ],
+      "tilt_deg": 2.3966568339221968e-05,
+      "yaw_deg": -2.8825849428421383e-06,
+      "speed_mm_s": 0.03107092561549507,
+      "spin_deg_s": 0.014553169719874859,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 144,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.35219204425812,
+        10.000001639127731
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352192044258118,
+        -94.99999836087227
+      ],
+      "tilt_deg": 2.1750292088450306e-05,
+      "yaw_deg": -2.64999198471663e-06,
+      "speed_mm_s": 0.03036393172806129,
+      "spin_deg_s": 0.015229898504912853,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 145,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.35218086838722,
+        9.999999776482582
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352180868387222,
+        -95.00000022351742
+      ],
+      "tilt_deg": 1.971089523601067e-05,
+      "yaw_deg": -2.845087293736613e-06,
+      "speed_mm_s": 0.02710797343752347,
+      "spin_deg_s": 0.008301799185574055,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 146,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.35218086838722,
+        9.999999776482582
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352180868387222,
+        -95.00000022351742
+      ],
+      "tilt_deg": 1.8587967992817196e-05,
+      "yaw_deg": -3.413116929743165e-06,
+      "speed_mm_s": 0.02807145210681483,
+      "spin_deg_s": 0.008931094780564308,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 147,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45806336402893,
+        53.35220694541931,
+        9.999998845160007
+      ],
+      "delta_mm": [
+        192.45806336402893,
+        4.3522069454193115,
+        -95.00000115483999
+      ],
+      "tilt_deg": 5.560026754380181e-05,
+      "yaw_deg": -3.38655996381364e-06,
+      "speed_mm_s": 0.012675310244958382,
+      "spin_deg_s": 0.024951430037617683,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 148,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45806336402893,
+        53.35220322012901,
+        9.999998845160007
+      ],
+      "delta_mm": [
+        192.45806336402893,
+        4.352203220129013,
+        -95.00000115483999
+      ],
+      "tilt_deg": 5.382160895700075e-05,
+      "yaw_deg": -3.937151003414754e-06,
+      "speed_mm_s": 0.01252033507626038,
+      "spin_deg_s": 0.025173231959342957,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 149,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.352177143096924,
+        9.999999776482582
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352177143096924,
+        -95.00000022351742
+      ],
+      "tilt_deg": 1.6154155476968805e-05,
+      "yaw_deg": 8.108135956816142e-07,
+      "speed_mm_s": 0.027092761229141615,
+      "spin_deg_s": 0.008268984965980053,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 150,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.35218086838722,
+        9.999998845160007
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352180868387222,
+        -95.00000115483999
+      ],
+      "tilt_deg": 1.6400456182785058e-05,
+      "yaw_deg": 8.529876140069608e-07,
+      "speed_mm_s": 0.027750231311074458,
+      "spin_deg_s": 0.008832809515297413,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 151,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.35218459367752,
+        10.000000707805157
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352184593677521,
+        -94.99999929219484
+      ],
+      "tilt_deg": 1.5104797728455768e-05,
+      "yaw_deg": 2.986271257892371e-07,
+      "speed_mm_s": 0.02788415804388933,
+      "spin_deg_s": 0.008886542171239853,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 152,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.35218086838722,
+        9.999998845160007
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352180868387222,
+        -95.00000115483999
+      ],
+      "tilt_deg": 1.8070981951380476e-05,
+      "yaw_deg": 3.385264307226017e-07,
+      "speed_mm_s": 0.027531536034075543,
+      "spin_deg_s": 0.008694403804838657,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 153,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.35218086838722,
+        9.999998845160007
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352180868387222,
+        -95.00000115483999
+      ],
+      "tilt_deg": 1.6925403083538737e-05,
+      "yaw_deg": -2.3302982523185223e-07,
+      "speed_mm_s": 0.027561376555240713,
+      "spin_deg_s": 0.008704383857548237,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 154,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.352177143096924,
+        9.999998845160007
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352177143096924,
+        -95.00000115483999
+      ],
+      "tilt_deg": 1.6176701413239816e-05,
+      "yaw_deg": -7.989471248105927e-07,
+      "speed_mm_s": 0.02762622170848772,
+      "spin_deg_s": 0.0087412865832448,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 155,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45806336402893,
+        53.35220322012901,
+        9.999998845160007
+      ],
+      "delta_mm": [
+        192.45806336402893,
+        4.352203220129013,
+        -95.00000115483999
+      ],
+      "tilt_deg": 5.638785519121505e-05,
+      "yaw_deg": -9.787873709336185e-07,
+      "speed_mm_s": 0.012522914403234608,
+      "spin_deg_s": 0.02517685294151306,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 156,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.35218459367752,
+        9.999999776482582
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352184593677521,
+        -95.00000022351742
+      ],
+      "tilt_deg": 1.4564287375591707e-05,
+      "yaw_deg": -2.154858651749791e-06,
+      "speed_mm_s": 0.026701958631747402,
+      "spin_deg_s": 0.008095579221844673,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 157,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.352177143096924,
+        9.999998845160007
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352177143096924,
+        -95.00000115483999
+      ],
+      "tilt_deg": 1.7969856468318e-05,
+      "yaw_deg": -2.120347830729033e-06,
+      "speed_mm_s": 0.027618882086244412,
+      "spin_deg_s": 0.008738010190427303,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 158,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.35218086838722,
+        9.999999776482582
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352180868387222,
+        -95.00000022351742
+      ],
+      "tilt_deg": 1.3845881787227385e-05,
+      "yaw_deg": -2.681183107944218e-06,
+      "speed_mm_s": 0.02670218782441225,
+      "spin_deg_s": 0.008096160367131233,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 159,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.35218831896782,
+        10.000001639127731
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352188318967819,
+        -94.99999836087227
+      ],
+      "tilt_deg": 2.000455603180256e-05,
+      "yaw_deg": -2.853430664284715e-06,
+      "speed_mm_s": 0.030119206712697633,
+      "spin_deg_s": 0.014890198595821857,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "pan",
+      "seed": 5,
+      "step": 160,
+      "start_mm": [
+        192.45803389779405,
+        53.35216580669313,
+        10
+      ],
+      "goal_mm": [
+        0,
+        49,
+        105
+      ],
+      "held": false,
+      "xyz_mm": [
+        192.45809316635132,
+        53.35218086838722,
+        9.999998845160007
+      ],
+      "delta_mm": [
+        192.45809316635132,
+        4.352180868387222,
+        -95.00000115483999
+      ],
+      "tilt_deg": 1.569643750643458e-05,
+      "yaw_deg": 2.1159743302597736e-06,
+      "speed_mm_s": 0.02771658000710886,
+      "spin_deg_s": 0.008797850459814072,
+      "contacts": [
+        "/World/Table"
+      ],
+      "supported": false,
+      "picked_outside": true,
+      "entered": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  }
+]

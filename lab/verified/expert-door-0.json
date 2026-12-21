@@ -1,0 +1,238 @@
+[
+  {
+    "observation": {
+      "task": "door",
+      "seed": 0,
+      "step": 0,
+      "row": "bottom",
+      "column": 4,
+      "clicked": 0,
+      "state": "Locked",
+      "angle_deg": -0.0
+    }
+  },
+  {
+    "action": {
+      "click": 4
+    },
+    "observation": {
+      "task": "door",
+      "seed": 0,
+      "step": 1,
+      "row": "bottom",
+      "column": 4,
+      "clicked": 4,
+      "state": "Released",
+      "angle_deg": 0.10486357572245115
+    },
+    "reward": 0,
+    "failed": [
+      "gap"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "door",
+      "seed": 0,
+      "step": 2,
+      "row": "bottom",
+      "column": 4,
+      "clicked": 4,
+      "state": "Released",
+      "angle_deg": 0.3472189603779269
+    },
+    "reward": 0,
+    "failed": [
+      "gap"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "door",
+      "seed": 0,
+      "step": 3,
+      "row": "bottom",
+      "column": 4,
+      "clicked": 4,
+      "state": "Released",
+      "angle_deg": 0.6281186683963897
+    },
+    "reward": 0,
+    "failed": [
+      "gap"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "door",
+      "seed": 0,
+      "step": 4,
+      "row": "bottom",
+      "column": 4,
+      "clicked": 4,
+      "state": "Released",
+      "angle_deg": 0.8945610312677351
+    },
+    "reward": 0,
+    "failed": [
+      "gap"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "door",
+      "seed": 0,
+      "step": 5,
+      "row": "bottom",
+      "column": 4,
+      "clicked": 4,
+      "state": "Released",
+      "angle_deg": 1.120761208709845
+    },
+    "reward": 0,
+    "failed": [
+      "gap"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "door",
+      "seed": 0,
+      "step": 6,
+      "row": "bottom",
+      "column": 4,
+      "clicked": 4,
+      "state": "Released",
+      "angle_deg": 1.2993522968848004
+    },
+    "reward": 0,
+    "failed": [
+      "gap"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "door",
+      "seed": 0,
+      "step": 7,
+      "row": "bottom",
+      "column": 4,
+      "clicked": 4,
+      "state": "Released",
+      "angle_deg": 1.431692480411432
+    },
+    "reward": 0,
+    "failed": [
+      "gap"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "door",
+      "seed": 0,
+      "step": 8,
+      "row": "bottom",
+      "column": 4,
+      "clicked": 4,
+      "state": "Released",
+      "angle_deg": 1.5248431859889746
+    },
+    "reward": 0,
+    "failed": [],
+    "stable_steps": 1
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "door",
+      "seed": 0,
+      "step": 9,
+      "row": "bottom",
+      "column": 4,
+      "clicked": 4,
+      "state": "Released",
+      "angle_deg": 1.5868016971976326
+    },
+    "reward": 0,
+    "failed": [],
+    "stable_steps": 2
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "door",
+      "seed": 0,
+      "step": 10,
+      "row": "bottom",
+      "column": 4,
+      "clicked": 4,
+      "state": "Released",
+      "angle_deg": 1.6258811327989733
+    },
+    "reward": 0,
+    "failed": [],
+    "stable_steps": 3
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "door",
+      "seed": 0,
+      "step": 11,
+      "row": "bottom",
+      "column": 4,
+      "clicked": 4,
+      "state": "Released",
+      "angle_deg": 1.6480229738645904
+    },
+    "reward": 0,
+    "failed": [],
+    "stable_steps": 4
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "door",
+      "seed": 0,
+      "step": 12,
+      "row": "bottom",
+      "column": 4,
+      "clicked": 4,
+      "state": "Released",
+      "angle_deg": 1.659411893215558
+    },
+    "reward": 0,
+    "failed": [],
+    "stable_steps": 5
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "door",
+      "seed": 0,
+      "step": 13,
+      "row": "bottom",
+      "column": 4,
+      "clicked": 4,
+      "state": "Released",
+      "angle_deg": 1.6640314201466249
+    },
+    "reward": 1,
+    "failed": [],
+    "stable_steps": 6
+  }
+]

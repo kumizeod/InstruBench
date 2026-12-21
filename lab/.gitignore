@@ -1,0 +1,6 @@
+/frames/
+*.mp4
+/results/
+/regression/
+/index.html
+/*/index.html

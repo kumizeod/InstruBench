@@ -1,0 +1,460 @@
+[
+  {
+    "observation": {
+      "task": "stage",
+      "seed": 5,
+      "step": 0,
+      "goal_mm": [
+        17,
+        13
+      ],
+      "knobs_deg": [
+        -4.1258248508257675e-11,
+        9.618247984454574e-08
+      ],
+      "xy_mm": [
+        -6.860881745948634e-12,
+        1.2823981460075018e-08
+      ]
+    }
+  },
+  {
+    "action": {
+      "knobs_deg": [
+        102,
+        97.5
+      ]
+    },
+    "observation": {
+      "task": "stage",
+      "seed": 5,
+      "step": 1,
+      "goal_mm": [
+        17,
+        13
+      ],
+      "knobs_deg": [
+        5.83005908399977,
+        5.794259501238795
+      ],
+      "xy_mm": [
+        0.9719216614030302,
+        0.7728220080025494
+      ]
+    },
+    "reward": 0,
+    "failed": [
+      "both_knobs",
+      "xy"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {
+      "knobs_deg": [
+        102,
+        97.5
+      ]
+    },
+    "observation": {
+      "task": "stage",
+      "seed": 5,
+      "step": 2,
+      "goal_mm": [
+        17,
+        13
+      ],
+      "knobs_deg": [
+        16.309907756816415,
+        16.29330356694411
+      ],
+      "xy_mm": [
+        2.7186167426407337,
+        2.17275763861835
+      ]
+    },
+    "reward": 0,
+    "failed": [
+      "xy"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {
+      "knobs_deg": [
+        102,
+        97.5
+      ]
+    },
+    "observation": {
+      "task": "stage",
+      "seed": 5,
+      "step": 3,
+      "goal_mm": [
+        17,
+        13
+      ],
+      "knobs_deg": [
+        27.935374667609185,
+        27.93024007290063
+      ],
+      "xy_mm": [
+        4.656207747757435,
+        3.7243643309921026
+      ]
+    },
+    "reward": 0,
+    "failed": [
+      "xy"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {
+      "knobs_deg": [
+        102,
+        97.5
+      ]
+    },
+    "observation": {
+      "task": "stage",
+      "seed": 5,
+      "step": 4,
+      "goal_mm": [
+        17,
+        13
+      ],
+      "knobs_deg": [
+        39.84309231566357,
+        39.8424229571249
+      ],
+      "xy_mm": [
+        6.640830542892218,
+        5.312658846378326
+      ]
+    },
+    "reward": 0,
+    "failed": [
+      "xy"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {
+      "knobs_deg": [
+        102,
+        97.5
+      ]
+    },
+    "observation": {
+      "task": "stage",
+      "seed": 5,
+      "step": 5,
+      "goal_mm": [
+        17,
+        13
+      ],
+      "knobs_deg": [
+        51.82034470456326,
+        51.82119847820951
+      ],
+      "xy_mm": [
+        8.637038990855217,
+        6.909830030053854
+      ]
+    },
+    "reward": 0,
+    "failed": [
+      "xy"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {
+      "knobs_deg": [
+        102,
+        97.5
+      ]
+    },
+    "observation": {
+      "task": "stage",
+      "seed": 5,
+      "step": 6,
+      "goal_mm": [
+        17,
+        13
+      ],
+      "knobs_deg": [
+        63.81476477394178,
+        63.816069340073255
+      ],
+      "xy_mm": [
+        10.636109858751297,
+        8.509146049618721
+      ]
+    },
+    "reward": 0,
+    "failed": [
+      "xy"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {
+      "knobs_deg": [
+        102,
+        97.5
+      ]
+    },
+    "observation": {
+      "task": "stage",
+      "seed": 5,
+      "step": 7,
+      "goal_mm": [
+        17,
+        13
+      ],
+      "knobs_deg": [
+        75.81337174928153,
+        75.8148129191964
+      ],
+      "xy_mm": [
+        12.63587735593319,
+        10.108979418873787
+      ]
+    },
+    "reward": 0,
+    "failed": [
+      "xy"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {
+      "knobs_deg": [
+        102,
+        97.5
+      ]
+    },
+    "observation": {
+      "task": "stage",
+      "seed": 5,
+      "step": 8,
+      "goal_mm": [
+        17,
+        13
+      ],
+      "knobs_deg": [
+        87.81305106432096,
+        87.81454687574919
+      ],
+      "xy_mm": [
+        14.635823667049408,
+        11.708943173289299
+      ]
+    },
+    "reward": 0,
+    "failed": [
+      "xy"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {
+      "knobs_deg": [
+        102,
+        97.5
+      ]
+    },
+    "observation": {
+      "task": "stage",
+      "seed": 5,
+      "step": 9,
+      "goal_mm": [
+        17,
+        13
+      ],
+      "knobs_deg": [
+        97.93626567849361,
+        95.13171487320551
+      ],
+      "xy_mm": [
+        16.322854906320572,
+        12.68432755023241
+      ]
+    },
+    "reward": 0,
+    "failed": [
+      "xy"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {
+      "knobs_deg": [
+        102,
+        97.5
+      ]
+    },
+    "observation": {
+      "task": "stage",
+      "seed": 5,
+      "step": 10,
+      "goal_mm": [
+        17,
+        13
+      ],
+      "knobs_deg": [
+        100.99877906835476,
+        96.92719402108344
+      ],
+      "xy_mm": [
+        16.833163797855377,
+        12.923650443553925
+      ]
+    },
+    "reward": 0,
+    "failed": [],
+    "stable_steps": 1
+  },
+  {
+    "action": {
+      "knobs_deg": [
+        102,
+        97.5
+      ]
+    },
+    "observation": {
+      "task": "stage",
+      "seed": 5,
+      "step": 11,
+      "goal_mm": [
+        17,
+        13
+      ],
+      "knobs_deg": [
+        101.75334421691191,
+        97.36141646737784
+      ],
+      "xy_mm": [
+        16.958899796009064,
+        12.981528416275978
+      ]
+    },
+    "reward": 0,
+    "failed": [],
+    "stable_steps": 2
+  },
+  {
+    "action": {
+      "knobs_deg": [
+        102,
+        97.5
+      ]
+    },
+    "observation": {
+      "task": "stage",
+      "seed": 5,
+      "step": 12,
+      "goal_mm": [
+        17,
+        13
+      ],
+      "knobs_deg": [
+        101.93920049441714,
+        97.46634183340757
+      ],
+      "xy_mm": [
+        16.989868134260178,
+        12.995515018701553
+      ]
+    },
+    "reward": 0,
+    "failed": [],
+    "stable_steps": 3
+  },
+  {
+    "action": {
+      "knobs_deg": [
+        102,
+        97.5
+      ]
+    },
+    "observation": {
+      "task": "stage",
+      "seed": 5,
+      "step": 13,
+      "goal_mm": [
+        17,
+        13
+      ],
+      "knobs_deg": [
+        101.98493544109954,
+        97.49165451447163
+      ],
+      "xy_mm": [
+        16.99749007821083,
+        12.998887337744236
+      ]
+    },
+    "reward": 0,
+    "failed": [],
+    "stable_steps": 4
+  },
+  {
+    "action": {
+      "knobs_deg": [
+        102,
+        97.5
+      ]
+    },
+    "observation": {
+      "task": "stage",
+      "seed": 5,
+      "step": 14,
+      "goal_mm": [
+        17,
+        13
+      ],
+      "knobs_deg": [
+        101.99627355512176,
+        97.49785632623801
+      ],
+      "xy_mm": [
+        16.99937880039215,
+        12.99971528351307
+      ]
+    },
+    "reward": 0,
+    "failed": [],
+    "stable_steps": 5
+  },
+  {
+    "action": {
+      "knobs_deg": [
+        102,
+        97.5
+      ]
+    },
+    "observation": {
+      "task": "stage",
+      "seed": 5,
+      "step": 15,
+      "goal_mm": [
+        17,
+        13
+      ],
+      "knobs_deg": [
+        101.99919004589736,
+        97.49916772255865
+      ],
+      "xy_mm": [
+        16.99986308813095,
+        12.999889440834522
+      ]
+    },
+    "reward": 1,
+    "failed": [],
+    "stable_steps": 6
+  }
+]

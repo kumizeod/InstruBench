@@ -1,0 +1,55 @@
+<!doctype html><html lang="zh"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>InstruBench · 实验仪器交互评测</title>
+<style>
+*{box-sizing:border-box}body{background:#f4f7f8;color:#102d35;margin:0;font:15px/1.6 system-ui,sans-serif}main{max-width:1160px;margin:auto;padding:32px 5%}header{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}small{color:#547078;letter-spacing:.05em}h1{font-size:32px;margin:0}h2{font-size:19px;margin:6px 0}section{background:white;border:1px solid #d9e2e4;border-radius:14px;padding:21px;margin:18px 0}select{color:inherit;border:1px solid #aac1c6;padding:8px 12px;border-radius:8px;background:white;font:inherit}b{font-size:29px;color:#087c72}table{border-collapse:collapse;width:100%;text-align:left}td,th{padding:10px;border-bottom:1px solid #e8eef0}th{color:#587379;font-weight:500}tr[data-i]{cursor:pointer}tr[data-i]:hover,tr.active{background:#e8f6f2}td:nth-child(2){font-family:monospace}svg{width:100%;height:auto}input{width:100%;accent-color:#097e74}pre{margin:0;font:13px/1.55 monospace;white-space:pre-wrap;overflow-wrap:anywhere}.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.grid>div{padding:12px;background:#f4f7f8;border-radius:8px;min-width:0}.scroll{overflow:auto}table{min-width:560px}#status{font-weight:bold} @media(max-width:650px){.grid{grid-template-columns:1fr}section{padding:12px}main{padding:16px}}
+</style>
+<main>
+<header><div><small>ISAAC SIM 5.1　 /　 TASK LEVEL　 /　 v0.1</small><h1>InstruBench</h1></div><select id="policy" aria-label="选择策略"></select></header>
+<section><header><div><small>各任务成功率的算术平均</small><br><b id="score"></b></div><div id="total"></div></header>
+<p id="note"></p><div class="scroll"><table><thead><tr><th>仪器任务</th><th>ID</th><th>成功 / 总数</th><th>成功率</th><th>成功平均用时</th></tr></thead><tbody id="rows"></tbody></table></div>
+<small>点选任务可查看下方轨迹。用时按 20 Hz 策略步计，不含场景初始化。</small></section>
+<section><header><h2 id="title"></h2><select id="seed" aria-label="选择种子"></select></header>
+<p id="status"></p><div id="metric"></div><svg id="plot" viewBox="0 0 800 162"></svg>
+<input type="range" id="step" min="0" aria-label="回放步数"><p id="time"></p>
+<div class="grid"><div><h2>动作和未满足条件</h2><pre id="action"></pre></div><div><h2>物理观测</h2><pre id="obs"></pre></div></div></section>
+<small>无机械臂 · 特权状态输入 · 虚拟夹持 · 每项连续满足 6 个采样点通过。门键和转子盖为固定起点，种子改变其他任务的初值或目标。</small>
+</main>
+<script>
+const data=/*DATA*/,el=id=>document.getElementById(id),pct=x=>(100*x).toFixed(1)+'%',policy=el('policy'),seed=el('seed'),step=el('step')
+let set,run
+for(let p of Object.keys(data.summary))policy.add(new Option(({expert:'参考策略',negative:'反例对照',example_policy:'插拔示例 · 6 mm 松手',gentle:'插管示例 · 1 mm 松手'})[p] || p,p))
+function show(){
+ const p=policy.value,a=data.summary[p],rr=data.runs.filter(r=>r.policy===p)
+ el('score').textContent=pct(a.macro_success)
+ el('total').textContent=Object.keys(a.tasks).length+' 项任务　·　'+rr.length+' 回合'
+ el('note').textContent=p==='negative'?'反例对照。成功率越低，误判通过的回合越少。':p==='expert'?'参考策略使用已知目标和物体位姿，结果用于核对仿真和评分。':p==='gentle'?'12 孔插管测试。松手目标距落座位置 1 mm，沿孔轴测量。':p==='example_policy'?'12 孔插拔测试。插管在距落座位置 6 mm 处松手。可选择种子 9 查看第 10 孔的稳定性判定。':'自定义策略评测'
+ el('rows').replaceChildren()
+ for(let [k,v] of Object.entries(a.tasks)){
+ let row=el('rows').insertRow();row.dataset.i=k
+ for(let s of [rr.find(r=>r.task===k).title,k,v.successes+' / '+v.episodes,pct(v.rate),v.mean_success_seconds===null?'—':v.mean_success_seconds.toFixed(2)+' s'])row.insertCell().textContent=s
+ row.onclick=()=>{document.querySelectorAll('tr.active').forEach(r=>r.classList.remove('active'));row.classList.add('active');set=rr.filter(r=>r.task===k);seed.replaceChildren();set.forEach((r,i)=>seed.add(new Option('Seed '+r.seed,i)));loadRun()}
+ }
+ el('rows').firstChild.click()
+}
+function loadRun(){
+ run=set[seed.value];step.max=run.steps;step.value=run.steps
+ el('title').textContent=run.title;el('status').textContent=run.success?'通过':'未通过　'+(run.failed.join(' / ')||'稳定时间不足')
+ el('status').style.color=run.success?'#087c72':'#ac4a22'
+ const t=run.task
+ el('metric').textContent=({door:'外盖角度 °',lid:'轴向升程 mm',insert:'沿孔轴高度 mm',remove:'沿孔轴高度 mm',stage:'距目标的平面偏差 mm'})[t]||'距目标的三维偏差 mm'
+ let values=run.trace.map(({observation:o})=>o.angle_deg??o.lift_mm??o.axial_mm??(o.xy_mm?Math.hypot(...o.xy_mm.map((x,i)=>x-o.goal_mm[i])):Math.hypot(...o.delta_mm)))
+ let lo=Math.min(...values,0),hi=Math.max(...values,0.01)
+ let points=values.map((v,i)=>[68+712*i/run.steps,136-116*(v-lo)/(hi-lo)].join(',')).join(' ')
+ el('plot').innerHTML='<g fill="#57717a" font-size="13"><text x="0" y="24">'+hi.toFixed(2)+'</text><text x="0" y="139">'+lo.toFixed(2)+'</text></g><path stroke="#cddce0" d="M68 20H780M68 136H780"/><polyline stroke="#087c72" stroke-width="3" fill="none" points="'+points+'"/><path id="cursor" stroke="#c46931" stroke-width="2"/>'
+ draw()
+}
+function draw(){
+ let f=run.trace[step.value],x=68+712*step.value/run.steps
+ el('cursor').setAttribute('d','M'+x+' 10V147')
+ el('time').textContent='第 '+step.value+' / '+run.steps+' 步　'+(step.value/20).toFixed(2)+' s'
+ let fmt=o=>JSON.stringify(o,(k,v)=>typeof v==='number'?+v.toFixed(5):v,2)
+ el('action').textContent=step.value==='0'?'初始观测':fmt({action:f.action,failed:f.failed,stable_steps:f.stable_steps})
+ el('obs').textContent=fmt(f.observation)
+}
+policy.onchange=show;seed.onchange=loadRun;step.oninput=draw;show()
+</script></html>

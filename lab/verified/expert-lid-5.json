@@ -1,0 +1,1514 @@
+[
+  {
+    "observation": {
+      "task": "lid",
+      "seed": 5,
+      "step": 0,
+      "goal_turns": 3.5,
+      "turns": 1.7996416357860655e-08,
+      "lift_mm": 3.598734504839385e-08,
+      "lead_error_mm": 5.487667327461653e-12
+    }
+  },
+  {
+    "action": {
+      "turns": 3.5
+    },
+    "observation": {
+      "task": "lid",
+      "seed": 5,
+      "step": 1,
+      "goal_turns": 3.5,
+      "turns": 0.036239764737048284,
+      "lift_mm": 0.07248028850881383,
+      "lead_error_mm": 7.590347172597989e-07
+    },
+    "reward": 0,
+    "failed": [
+      "turned",
+      "lifted"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {
+      "turns": 3.5
+    },
+    "observation": {
+      "task": "lid",
+      "seed": 5,
+      "step": 2,
+      "goal_turns": 3.5,
+      "turns": 0.08599703353760879,
+      "lift_mm": 0.1719948777463287,
+      "lead_error_mm": 8.106711111288689e-07
+    },
+    "reward": 0,
+    "failed": [
+      "turned",
+      "lifted"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {
+      "turns": 3.5
+    },
+    "observation": {
+      "task": "lid",
+      "seed": 5,
+      "step": 3,
+      "goal_turns": 3.5,
+      "turns": 0.1359910585134618,
+      "lift_mm": 0.2719829499255866,
+      "lead_error_mm": 8.328986629835278e-07
+    },
+    "reward": 0,
+    "failed": [
+      "turned",
+      "lifted"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {
+      "turns": 3.5
+    },
+    "observation": {
+      "task": "lid",
+      "seed": 5,
+      "step": 4,
+      "goal_turns": 3.5,
+      "turns": 0.18599102195934317,
+      "lift_mm": 0.37198286736384034,
+      "lead_error_mm": 8.328986629835278e-07
+    },
+    "reward": 0,
+    "failed": [
+      "turned",
+      "lifted"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {
+      "turns": 3.5
+    },
+    "observation": {
+      "task": "lid",
+      "seed": 5,
+      "step": 5,
+      "goal_turns": 3.5,
+      "turns": 0.23599104232346763,
+      "lift_mm": 0.4719829303212464,
+      "lead_error_mm": 8.456743111340259e-07
+    },
+    "reward": 0,
+    "failed": [
+      "turned",
+      "lifted"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {
+      "turns": 3.5
+    },
+    "observation": {
+      "task": "lid",
+      "seed": 5,
+      "step": 6,
+      "goal_turns": 3.5,
+      "turns": 0.285991005769349,
+      "lift_mm": 0.5719828768633306,
+      "lead_error_mm": 8.653246326151276e-07
+    },
+    "reward": 0,
+    "failed": [
+      "turned",
+      "lifted"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {
+      "turns": 3.5
+    },
+    "observation": {
+      "task": "lid",
+      "seed": 5,
+      "step": 7,
+      "goal_turns": 3.5,
+      "turns": 0.3359913866156796,
+      "lift_mm": 0.6719835801050067,
+      "lead_error_mm": 8.653246326151276e-07
+    },
+    "reward": 0,
+    "failed": [
+      "turned",
+      "lifted"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {
+      "turns": 3.5
+    },
+    "observation": {
+      "task": "lid",
+      "seed": 5,
+      "step": 8,
+      "goal_turns": 3.5,
+      "turns": 0.38599133108881334,
+      "lift_mm": 0.77198346843943,
+      "lead_error_mm": 8.653246326151276e-07
+    },
+    "reward": 0,
+    "failed": [
+      "turned",
+      "lifted"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {
+      "turns": 3.5
+    },
+    "observation": {
+      "task": "lid",
+      "seed": 5,
+      "step": 9,
+      "goal_turns": 3.5,
+      "turns": 0.43599135145293777,
+      "lift_mm": 0.871983531396836,
+      "lead_error_mm": 8.653246326151276e-07
+    },
+    "reward": 0,
+    "failed": [
+      "turned",
+      "lifted"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {
+      "turns": 3.5
+    },
+    "observation": {
+      "task": "lid",
+      "seed": 5,
+      "step": 10,
+      "goal_turns": 3.5,
+      "turns": 0.4859913718170622,
+      "lift_mm": 0.9719835943542421,
+      "lead_error_mm": 8.653246326151276e-07
+    },
+    "reward": 0,
+    "failed": [
+      "turned",
+      "lifted"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {
+      "turns": 3.5
+    },
+    "observation": {
+      "task": "lid",
+      "seed": 5,
+      "step": 11,
+      "goal_turns": 3.5,
+      "turns": 0.5359913542356913,
+      "lift_mm": 1.0719835991039872,
+      "lead_error_mm": 8.906326045554636e-07
+    },
+    "reward": 0,
+    "failed": [
+      "turned",
+      "lifted"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {
+      "turns": 3.5
+    },
+    "observation": {
+      "task": "lid",
+      "seed": 5,
+      "step": 12,
+      "goal_turns": 3.5,
+      "turns": 0.5859913745998158,
+      "lift_mm": 1.1719836620613933,
+      "lead_error_mm": 9.128617617371049e-07
+    },
+    "reward": 0,
+    "failed": [
+      "turned",
+      "lifted"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {
+      "turns": 3.5
+    },
+    "observation": {
+      "task": "lid",
+      "seed": 5,
+      "step": 13,
+      "goal_turns": 3.5,
+      "turns": 0.6359913570184448,
+      "lift_mm": 1.2719836086034775,
+      "lead_error_mm": 9.128617617371049e-07
+    },
+    "reward": 0,
+    "failed": [
+      "turned",
+      "lifted"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {
+      "turns": 3.5
+    },
+    "observation": {
+      "task": "lid",
+      "seed": 5,
+      "step": 14,
+      "goal_turns": 3.5,
+      "turns": 0.6859899733992398,
+      "lift_mm": 1.3719807611778378,
+      "lead_error_mm": 9.128617617371049e-07
+    },
+    "reward": 0,
+    "failed": [
+      "turned",
+      "lifted"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {
+      "turns": 3.5
+    },
+    "observation": {
+      "task": "lid",
+      "seed": 5,
+      "step": 15,
+      "goal_turns": 3.5,
+      "turns": 0.7359899937633643,
+      "lift_mm": 1.471980824135244,
+      "lead_error_mm": 9.128617617371049e-07
+    },
+    "reward": 0,
+    "failed": [
+      "turned",
+      "lifted"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {
+      "turns": 3.5
+    },
+    "observation": {
+      "task": "lid",
+      "seed": 5,
+      "step": 16,
+      "goal_turns": 3.5,
+      "turns": 0.7859900141274888,
+      "lift_mm": 1.57198088709265,
+      "lead_error_mm": 9.128617617371049e-07
+    },
+    "reward": 0,
+    "failed": [
+      "turned",
+      "lifted"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {
+      "turns": 3.5
+    },
+    "observation": {
+      "task": "lid",
+      "seed": 5,
+      "step": 17,
+      "goal_turns": 3.5,
+      "turns": 0.8359899586006224,
+      "lift_mm": 1.6719807172194123,
+      "lead_error_mm": 9.128617617371049e-07
+    },
+    "reward": 0,
+    "failed": [
+      "turned",
+      "lifted"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {
+      "turns": 3.5
+    },
+    "observation": {
+      "task": "lid",
+      "seed": 5,
+      "step": 18,
+      "goal_turns": 3.5,
+      "turns": 0.8859900548557377,
+      "lift_mm": 1.7719808965921402,
+      "lead_error_mm": 9.128617617371049e-07
+    },
+    "reward": 0,
+    "failed": [
+      "turned",
+      "lifted"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {
+      "turns": 3.5
+    },
+    "observation": {
+      "task": "lid",
+      "seed": 5,
+      "step": 19,
+      "goal_turns": 3.5,
+      "turns": 0.9359899993288714,
+      "lift_mm": 1.8719808431342244,
+      "lead_error_mm": 9.128617617371049e-07
+    },
+    "reward": 0,
+    "failed": [
+      "turned",
+      "lifted"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {
+      "turns": 3.5
+    },
+    "observation": {
+      "task": "lid",
+      "seed": 5,
+      "step": 20,
+      "goal_turns": 3.5,
+      "turns": 0.9859900196929958,
+      "lift_mm": 1.9719807896763086,
+      "lead_error_mm": 9.128617617371049e-07
+    },
+    "reward": 0,
+    "failed": [
+      "turned",
+      "lifted"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {
+      "turns": 3.5
+    },
+    "observation": {
+      "task": "lid",
+      "seed": 5,
+      "step": 21,
+      "goal_turns": 3.5,
+      "turns": 1.0359899641661294,
+      "lift_mm": 2.0719808526337147,
+      "lead_error_mm": 9.243014558180107e-07
+    },
+    "reward": 0,
+    "failed": [
+      "turned",
+      "lifted"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {
+      "turns": 3.5
+    },
+    "observation": {
+      "task": "lid",
+      "seed": 5,
+      "step": 22,
+      "goal_turns": 3.5,
+      "turns": 1.0859899845302539,
+      "lift_mm": 2.1719809155911207,
+      "lead_error_mm": 9.46530612999652e-07
+    },
+    "reward": 0,
+    "failed": [
+      "turned",
+      "lifted"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {
+      "turns": 3.5
+    },
+    "observation": {
+      "task": "lid",
+      "seed": 5,
+      "step": 23,
+      "goal_turns": 3.5,
+      "turns": 1.1359899290033877,
+      "lift_mm": 2.271980745717883,
+      "lead_error_mm": 9.46530612999652e-07
+    },
+    "reward": 0,
+    "failed": [
+      "turned",
+      "lifted"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {
+      "turns": 3.5
+    },
+    "observation": {
+      "task": "lid",
+      "seed": 5,
+      "step": 24,
+      "goal_turns": 3.5,
+      "turns": 1.1859899493675121,
+      "lift_mm": 2.371980808675289,
+      "lead_error_mm": 9.46530612999652e-07
+    },
+    "reward": 0,
+    "failed": [
+      "turned",
+      "lifted"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {
+      "turns": 3.5
+    },
+    "observation": {
+      "task": "lid",
+      "seed": 5,
+      "step": 25,
+      "goal_turns": 3.5,
+      "turns": 1.2359899697316366,
+      "lift_mm": 2.471980871632695,
+      "lead_error_mm": 9.46530612999652e-07
+    },
+    "reward": 0,
+    "failed": [
+      "turned",
+      "lifted"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {
+      "turns": 3.5
+    },
+    "observation": {
+      "task": "lid",
+      "seed": 5,
+      "step": 26,
+      "goal_turns": 3.5,
+      "turns": 1.2859890794038717,
+      "lift_mm": 2.5719793047755957,
+      "lead_error_mm": 1.1459678521674732e-06
+    },
+    "reward": 0,
+    "failed": [
+      "turned",
+      "lifted"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {
+      "turns": 3.5
+    },
+    "observation": {
+      "task": "lid",
+      "seed": 5,
+      "step": 27,
+      "goal_turns": 3.5,
+      "turns": 1.3359890997679962,
+      "lift_mm": 2.6719793677330017,
+      "lead_error_mm": 1.1681970093491145e-06
+    },
+    "reward": 0,
+    "failed": [
+      "turned",
+      "lifted"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {
+      "turns": 3.5
+    },
+    "observation": {
+      "task": "lid",
+      "seed": 5,
+      "step": 28,
+      "goal_turns": 3.5,
+      "turns": 1.3859891201321206,
+      "lift_mm": 2.771979197859764,
+      "lead_error_mm": 1.1681970093491145e-06
+    },
+    "reward": 0,
+    "failed": [
+      "turned",
+      "lifted"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {
+      "turns": 3.5
+    },
+    "observation": {
+      "task": "lid",
+      "seed": 5,
+      "step": 29,
+      "goal_turns": 3.5,
+      "turns": 1.435989140496245,
+      "lift_mm": 2.87197926081717,
+      "lead_error_mm": 1.1681970093491145e-06
+    },
+    "reward": 0,
+    "failed": [
+      "turned",
+      "lifted"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {
+      "turns": 3.5
+    },
+    "observation": {
+      "task": "lid",
+      "seed": 5,
+      "step": 30,
+      "goal_turns": 3.5,
+      "turns": 1.4859891608603695,
+      "lift_mm": 2.971979323774576,
+      "lead_error_mm": 1.1681970093491145e-06
+    },
+    "reward": 0,
+    "failed": [
+      "turned",
+      "lifted"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {
+      "turns": 3.5
+    },
+    "observation": {
+      "task": "lid",
+      "seed": 5,
+      "step": 31,
+      "goal_turns": 3.5,
+      "turns": 1.535989181224494,
+      "lift_mm": 3.0719793867319822,
+      "lead_error_mm": 1.1681970093491145e-06
+    },
+    "reward": 0,
+    "failed": [
+      "turned",
+      "lifted"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {
+      "turns": 3.5
+    },
+    "observation": {
+      "task": "lid",
+      "seed": 5,
+      "step": 32,
+      "goal_turns": 3.5,
+      "turns": 1.5859892015886183,
+      "lift_mm": 3.1719794496893883,
+      "lead_error_mm": 1.1681970093491145e-06
+    },
+    "reward": 0,
+    "failed": [
+      "turned",
+      "lifted"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {
+      "turns": 3.5
+    },
+    "observation": {
+      "task": "lid",
+      "seed": 5,
+      "step": 33,
+      "goal_turns": 3.5,
+      "turns": 1.6359892219527428,
+      "lift_mm": 3.2719795126467943,
+      "lead_error_mm": 1.1681970093491145e-06
+    },
+    "reward": 0,
+    "failed": [
+      "turned",
+      "lifted"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {
+      "turns": 3.5
+    },
+    "observation": {
+      "task": "lid",
+      "seed": 5,
+      "step": 34,
+      "goal_turns": 3.5,
+      "turns": 1.6859890905348858,
+      "lift_mm": 3.3719793427735567,
+      "lead_error_mm": 1.1681970093491145e-06
+    },
+    "reward": 0,
+    "failed": [
+      "turned",
+      "lifted"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {
+      "turns": 3.5
+    },
+    "observation": {
+      "task": "lid",
+      "seed": 5,
+      "step": 35,
+      "goal_turns": 3.5,
+      "turns": 1.7359889591170286,
+      "lift_mm": 3.4719789400696754,
+      "lead_error_mm": 1.1681970093491145e-06
+    },
+    "reward": 0,
+    "failed": [
+      "turned",
+      "lifted"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {
+      "turns": 3.5
+    },
+    "observation": {
+      "task": "lid",
+      "seed": 5,
+      "step": 36,
+      "goal_turns": 3.5,
+      "turns": 1.785988979481153,
+      "lift_mm": 3.5719790030270815,
+      "lead_error_mm": 1.1681970093491145e-06
+    },
+    "reward": 0,
+    "failed": [
+      "turned",
+      "lifted"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {
+      "turns": 3.5
+    },
+    "observation": {
+      "task": "lid",
+      "seed": 5,
+      "step": 37,
+      "goal_turns": 3.5,
+      "turns": 1.8359889998452776,
+      "lift_mm": 3.671979298815131,
+      "lead_error_mm": 1.2991245759153003e-06
+    },
+    "reward": 0,
+    "failed": [
+      "turned",
+      "lifted"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {
+      "turns": 3.5
+    },
+    "observation": {
+      "task": "lid",
+      "seed": 5,
+      "step": 38,
+      "goal_turns": 3.5,
+      "turns": 1.885989020209402,
+      "lift_mm": 3.7719793617725372,
+      "lead_error_mm": 1.3213537330969416e-06
+    },
+    "reward": 0,
+    "failed": [
+      "turned",
+      "lifted"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {
+      "turns": 3.5
+    },
+    "observation": {
+      "task": "lid",
+      "seed": 5,
+      "step": 39,
+      "goal_turns": 3.5,
+      "turns": 1.9359890405735265,
+      "lift_mm": 3.8719794247299433,
+      "lead_error_mm": 1.343582890278583e-06
+    },
+    "reward": 0,
+    "failed": [
+      "turned",
+      "lifted"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {
+      "turns": 3.5
+    },
+    "observation": {
+      "task": "lid",
+      "seed": 5,
+      "step": 40,
+      "goal_turns": 3.5,
+      "turns": 1.985989060937651,
+      "lift_mm": 3.971979022026062,
+      "lead_error_mm": 1.343582890278583e-06
+    },
+    "reward": 0,
+    "failed": [
+      "turned",
+      "lifted"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {
+      "turns": 3.5
+    },
+    "observation": {
+      "task": "lid",
+      "seed": 5,
+      "step": 41,
+      "goal_turns": 3.5,
+      "turns": 2.0359890813017754,
+      "lift_mm": 4.071979317814112,
+      "lead_error_mm": 1.343582890278583e-06
+    },
+    "reward": 0,
+    "failed": [
+      "turned",
+      "lifted"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {
+      "turns": 3.5
+    },
+    "observation": {
+      "task": "lid",
+      "seed": 5,
+      "step": 42,
+      "goal_turns": 3.5,
+      "turns": 2.0859891016659,
+      "lift_mm": 4.171979147940874,
+      "lead_error_mm": 1.343582890278583e-06
+    },
+    "reward": 0,
+    "failed": [
+      "turned",
+      "lifted"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {
+      "turns": 3.5
+    },
+    "observation": {
+      "task": "lid",
+      "seed": 5,
+      "step": 43,
+      "goal_turns": 3.5,
+      "turns": 2.1359891220300242,
+      "lift_mm": 4.271979443728924,
+      "lead_error_mm": 1.343582890278583e-06
+    },
+    "reward": 0,
+    "failed": [
+      "turned",
+      "lifted"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {
+      "turns": 3.5
+    },
+    "observation": {
+      "task": "lid",
+      "seed": 5,
+      "step": 44,
+      "goal_turns": 3.5,
+      "turns": 2.1859891423941487,
+      "lift_mm": 4.371979273855686,
+      "lead_error_mm": 1.343582890278583e-06
+    },
+    "reward": 0,
+    "failed": [
+      "turned",
+      "lifted"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {
+      "turns": 3.5
+    },
+    "observation": {
+      "task": "lid",
+      "seed": 5,
+      "step": 45,
+      "goal_turns": 3.5,
+      "turns": 2.235989162758273,
+      "lift_mm": 4.471979569643736,
+      "lead_error_mm": 1.343582890278583e-06
+    },
+    "reward": 0,
+    "failed": [
+      "turned",
+      "lifted"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {
+      "turns": 3.5
+    },
+    "observation": {
+      "task": "lid",
+      "seed": 5,
+      "step": 46,
+      "goal_turns": 3.5,
+      "turns": 2.2859891831223975,
+      "lift_mm": 4.571979399770498,
+      "lead_error_mm": 1.343582890278583e-06
+    },
+    "reward": 0,
+    "failed": [
+      "turned",
+      "lifted"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {
+      "turns": 3.5
+    },
+    "observation": {
+      "task": "lid",
+      "seed": 5,
+      "step": 47,
+      "goal_turns": 3.5,
+      "turns": 2.335989203486522,
+      "lift_mm": 4.671979695558548,
+      "lead_error_mm": 1.343582890278583e-06
+    },
+    "reward": 0,
+    "failed": [
+      "turned",
+      "lifted"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {
+      "turns": 3.5
+    },
+    "observation": {
+      "task": "lid",
+      "seed": 5,
+      "step": 48,
+      "goal_turns": 3.5,
+      "turns": 2.3859892238506464,
+      "lift_mm": 4.77197952568531,
+      "lead_error_mm": 1.343582890278583e-06
+    },
+    "reward": 0,
+    "failed": [
+      "turned",
+      "lifted"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {
+      "turns": 3.5
+    },
+    "observation": {
+      "task": "lid",
+      "seed": 5,
+      "step": 49,
+      "goal_turns": 3.5,
+      "turns": 2.4359890924327896,
+      "lift_mm": 4.871979355812073,
+      "lead_error_mm": 1.343582890278583e-06
+    },
+    "reward": 0,
+    "failed": [
+      "turned",
+      "lifted"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {
+      "turns": 3.5
+    },
+    "observation": {
+      "task": "lid",
+      "seed": 5,
+      "step": 50,
+      "goal_turns": 3.5,
+      "turns": 2.4859889610149324,
+      "lift_mm": 4.971979185938835,
+      "lead_error_mm": 1.343582890278583e-06
+    },
+    "reward": 0,
+    "failed": [
+      "turned",
+      "lifted"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {
+      "turns": 3.5
+    },
+    "observation": {
+      "task": "lid",
+      "seed": 5,
+      "step": 51,
+      "goal_turns": 3.5,
+      "turns": 2.5359892849430197,
+      "lift_mm": 5.071979947388172,
+      "lead_error_mm": 1.377502132804409e-06
+    },
+    "reward": 0,
+    "failed": [
+      "turned",
+      "lifted"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {
+      "turns": 3.5
+    },
+    "observation": {
+      "task": "lid",
+      "seed": 5,
+      "step": 52,
+      "goal_turns": 3.5,
+      "turns": 2.5859937069846093,
+      "lift_mm": 5.171988625079393,
+      "lead_error_mm": 1.377502132804409e-06
+    },
+    "reward": 0,
+    "failed": [
+      "turned",
+      "lifted"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {
+      "turns": 3.5
+    },
+    "observation": {
+      "task": "lid",
+      "seed": 5,
+      "step": 53,
+      "goal_turns": 3.5,
+      "turns": 2.6359943344766603,
+      "lift_mm": 5.271989852190018,
+      "lead_error_mm": 1.377502132804409e-06
+    },
+    "reward": 0,
+    "failed": [
+      "turned",
+      "lifted"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {
+      "turns": 3.5
+    },
+    "observation": {
+      "task": "lid",
+      "seed": 5,
+      "step": 54,
+      "goal_turns": 3.5,
+      "turns": 2.6859946584047476,
+      "lift_mm": 5.371990613639355,
+      "lead_error_mm": 1.377502132804409e-06
+    },
+    "reward": 0,
+    "failed": [
+      "turned",
+      "lifted"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {
+      "turns": 3.5
+    },
+    "observation": {
+      "task": "lid",
+      "seed": 5,
+      "step": 55,
+      "goal_turns": 3.5,
+      "turns": 2.735994375204909,
+      "lift_mm": 5.47198997810483,
+      "lead_error_mm": 1.377502132804409e-06
+    },
+    "reward": 0,
+    "failed": [
+      "turned",
+      "lifted"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {
+      "turns": 3.5
+    },
+    "observation": {
+      "task": "lid",
+      "seed": 5,
+      "step": 56,
+      "goal_turns": 3.5,
+      "turns": 2.7859943955690336,
+      "lift_mm": 5.571989808231592,
+      "lead_error_mm": 1.377502132804409e-06
+    },
+    "reward": 0,
+    "failed": [
+      "turned",
+      "lifted"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {
+      "turns": 3.5
+    },
+    "observation": {
+      "task": "lid",
+      "seed": 5,
+      "step": 57,
+      "goal_turns": 3.5,
+      "turns": 2.835994415933158,
+      "lift_mm": 5.671990104019642,
+      "lead_error_mm": 1.377502132804409e-06
+    },
+    "reward": 0,
+    "failed": [
+      "turned",
+      "lifted"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {
+      "turns": 3.5
+    },
+    "observation": {
+      "task": "lid",
+      "seed": 5,
+      "step": 58,
+      "goal_turns": 3.5,
+      "turns": 2.8859944362972825,
+      "lift_mm": 5.771989934146404,
+      "lead_error_mm": 1.377502132804409e-06
+    },
+    "reward": 0,
+    "failed": [
+      "turned",
+      "lifted"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {
+      "turns": 3.5
+    },
+    "observation": {
+      "task": "lid",
+      "seed": 5,
+      "step": 59,
+      "goal_turns": 3.5,
+      "turns": 2.935994456661407,
+      "lift_mm": 5.871990229934454,
+      "lead_error_mm": 1.377502132804409e-06
+    },
+    "reward": 0,
+    "failed": [
+      "turned",
+      "lifted"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {
+      "turns": 3.5
+    },
+    "observation": {
+      "task": "lid",
+      "seed": 5,
+      "step": 60,
+      "goal_turns": 3.5,
+      "turns": 2.9859944770255313,
+      "lift_mm": 5.971990060061216,
+      "lead_error_mm": 1.377502132804409e-06
+    },
+    "reward": 0,
+    "failed": [
+      "turned",
+      "lifted"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {
+      "turns": 3.5
+    },
+    "observation": {
+      "task": "lid",
+      "seed": 5,
+      "step": 61,
+      "goal_turns": 3.5,
+      "turns": 3.0359944973896558,
+      "lift_mm": 6.071989890187979,
+      "lead_error_mm": 1.377502132804409e-06
+    },
+    "reward": 0,
+    "failed": [
+      "turned",
+      "lifted"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {
+      "turns": 3.5
+    },
+    "observation": {
+      "task": "lid",
+      "seed": 5,
+      "step": 62,
+      "goal_turns": 3.5,
+      "turns": 3.08599451775378,
+      "lift_mm": 6.171990185976028,
+      "lead_error_mm": 1.377502132804409e-06
+    },
+    "reward": 0,
+    "failed": [
+      "turned",
+      "lifted"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {
+      "turns": 3.5
+    },
+    "observation": {
+      "task": "lid",
+      "seed": 5,
+      "step": 63,
+      "goal_turns": 3.5,
+      "turns": 3.1359945381179046,
+      "lift_mm": 6.271990016102791,
+      "lead_error_mm": 1.377502132804409e-06
+    },
+    "reward": 0,
+    "failed": [
+      "turned",
+      "lifted"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {
+      "turns": 3.5
+    },
+    "observation": {
+      "task": "lid",
+      "seed": 5,
+      "step": 64,
+      "goal_turns": 3.5,
+      "turns": 3.185994558482029,
+      "lift_mm": 6.3719903118908405,
+      "lead_error_mm": 1.377502132804409e-06
+    },
+    "reward": 0,
+    "failed": [
+      "turned",
+      "lifted"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {
+      "turns": 3.5
+    },
+    "observation": {
+      "task": "lid",
+      "seed": 5,
+      "step": 65,
+      "goal_turns": 3.5,
+      "turns": 3.2359945788461535,
+      "lift_mm": 6.471990142017603,
+      "lead_error_mm": 1.377502132804409e-06
+    },
+    "reward": 0,
+    "failed": [
+      "turned",
+      "lifted"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {
+      "turns": 3.5
+    },
+    "observation": {
+      "task": "lid",
+      "seed": 5,
+      "step": 66,
+      "goal_turns": 3.5,
+      "turns": 3.285994599210278,
+      "lift_mm": 6.571990437805653,
+      "lead_error_mm": 1.377502132804409e-06
+    },
+    "reward": 0,
+    "failed": [
+      "turned",
+      "lifted"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {
+      "turns": 3.5
+    },
+    "observation": {
+      "task": "lid",
+      "seed": 5,
+      "step": 67,
+      "goal_turns": 3.5,
+      "turns": 3.3359946195744024,
+      "lift_mm": 6.671990267932415,
+      "lead_error_mm": 1.377502132804409e-06
+    },
+    "reward": 0,
+    "failed": [
+      "turned",
+      "lifted"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {
+      "turns": 3.5
+    },
+    "observation": {
+      "task": "lid",
+      "seed": 5,
+      "step": 68,
+      "goal_turns": 3.5,
+      "turns": 3.385994639938527,
+      "lift_mm": 6.771990563720465,
+      "lead_error_mm": 1.377502132804409e-06
+    },
+    "reward": 0,
+    "failed": [
+      "turned",
+      "lifted"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {
+      "turns": 3.5
+    },
+    "observation": {
+      "task": "lid",
+      "seed": 5,
+      "step": 69,
+      "goal_turns": 3.5,
+      "turns": 3.435994660302651,
+      "lift_mm": 6.871990393847227,
+      "lead_error_mm": 1.377502132804409e-06
+    },
+    "reward": 0,
+    "failed": [
+      "turned",
+      "lifted"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {
+      "turns": 3.5
+    },
+    "observation": {
+      "task": "lid",
+      "seed": 5,
+      "step": 70,
+      "goal_turns": 3.5,
+      "turns": 3.4859946806667756,
+      "lift_mm": 6.971990689635277,
+      "lead_error_mm": 1.377502132804409e-06
+    },
+    "reward": 0,
+    "failed": [
+      "turned"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {
+      "turns": 3.5
+    },
+    "observation": {
+      "task": "lid",
+      "seed": 5,
+      "step": 71,
+      "goal_turns": 3.5,
+      "turns": 3.499645952087908,
+      "lift_mm": 6.999291945248842,
+      "lead_error_mm": 1.377502132804409e-06
+    },
+    "reward": 0,
+    "failed": [],
+    "stable_steps": 1
+  },
+  {
+    "action": {
+      "turns": 3.5
+    },
+    "observation": {
+      "task": "lid",
+      "seed": 5,
+      "step": 72,
+      "goal_turns": 3.5,
+      "turns": 3.4999622657374703,
+      "lift_mm": 6.999925244599581,
+      "lead_error_mm": 1.377502132804409e-06
+    },
+    "reward": 0,
+    "failed": [],
+    "stable_steps": 2
+  },
+  {
+    "action": {
+      "turns": 3.5
+    },
+    "observation": {
+      "task": "lid",
+      "seed": 5,
+      "step": 73,
+      "goal_turns": 3.5,
+      "turns": 3.4999622657374703,
+      "lift_mm": 6.999925244599581,
+      "lead_error_mm": 1.377502132804409e-06
+    },
+    "reward": 0,
+    "failed": [],
+    "stable_steps": 3
+  },
+  {
+    "action": {
+      "turns": 3.5
+    },
+    "observation": {
+      "task": "lid",
+      "seed": 5,
+      "step": 74,
+      "goal_turns": 3.5,
+      "turns": 3.4999622657374703,
+      "lift_mm": 6.999925244599581,
+      "lead_error_mm": 1.377502132804409e-06
+    },
+    "reward": 0,
+    "failed": [],
+    "stable_steps": 4
+  },
+  {
+    "action": {
+      "turns": 3.5
+    },
+    "observation": {
+      "task": "lid",
+      "seed": 5,
+      "step": 75,
+      "goal_turns": 3.5,
+      "turns": 3.4999622657374703,
+      "lift_mm": 6.999925244599581,
+      "lead_error_mm": 1.377502132804409e-06
+    },
+    "reward": 0,
+    "failed": [],
+    "stable_steps": 5
+  },
+  {
+    "action": {
+      "turns": 3.5
+    },
+    "observation": {
+      "task": "lid",
+      "seed": 5,
+      "step": 76,
+      "goal_turns": 3.5,
+      "turns": 3.4999622657374703,
+      "lift_mm": 6.999925244599581,
+      "lead_error_mm": 1.377502132804409e-06
+    },
+    "reward": 1,
+    "failed": [],
+    "stable_steps": 6
+  }
+]

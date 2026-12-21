@@ -138,3 +138,5 @@ inventory.py 从训练视角中选最多六张，生成 registered/inventory.jso
 新版 [三级评测使用指南](tool_eval/LEVELS.md) 覆盖 Level 1 功能、Level 2 三种独立扰动与 Level 3 Agent 接口。参见[实测及限制](tool_eval/LEVEL_RESULTS.md)。
 
 [家庭与工业六任务](tool_eval/DOMAINS.md) 提供裸夹爪对照、工具夹持和分层评测。
+
+[实验室七项交互与视频录制](lab/README.md) 覆盖离心机、显微镜和天平。任务 7 从天平外桌面拾取木块，经侧门放到秤盘。

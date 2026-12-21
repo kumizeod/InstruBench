@@ -1,0 +1,218 @@
+[
+  {
+    "task": "insert",
+    "seed": 0,
+    "policy": "example_policy",
+    "success": true,
+    "steps": 32,
+    "failed": [],
+    "stable_steps": 6
+  },
+  {
+    "task": "remove",
+    "seed": 0,
+    "policy": "example_policy",
+    "success": true,
+    "steps": 28,
+    "failed": [],
+    "stable_steps": 6
+  },
+  {
+    "task": "insert",
+    "seed": 1,
+    "policy": "example_policy",
+    "success": true,
+    "steps": 33,
+    "failed": [],
+    "stable_steps": 6
+  },
+  {
+    "task": "remove",
+    "seed": 1,
+    "policy": "example_policy",
+    "success": true,
+    "steps": 28,
+    "failed": [],
+    "stable_steps": 6
+  },
+  {
+    "task": "insert",
+    "seed": 2,
+    "policy": "example_policy",
+    "success": true,
+    "steps": 33,
+    "failed": [],
+    "stable_steps": 6
+  },
+  {
+    "task": "remove",
+    "seed": 2,
+    "policy": "example_policy",
+    "success": true,
+    "steps": 28,
+    "failed": [],
+    "stable_steps": 6
+  },
+  {
+    "task": "insert",
+    "seed": 3,
+    "policy": "example_policy",
+    "success": true,
+    "steps": 31,
+    "failed": [],
+    "stable_steps": 6
+  },
+  {
+    "task": "remove",
+    "seed": 3,
+    "policy": "example_policy",
+    "success": true,
+    "steps": 28,
+    "failed": [],
+    "stable_steps": 6
+  },
+  {
+    "task": "insert",
+    "seed": 4,
+    "policy": "example_policy",
+    "success": true,
+    "steps": 30,
+    "failed": [],
+    "stable_steps": 6
+  },
+  {
+    "task": "remove",
+    "seed": 4,
+    "policy": "example_policy",
+    "success": true,
+    "steps": 28,
+    "failed": [],
+    "stable_steps": 6
+  },
+  {
+    "task": "insert",
+    "seed": 5,
+    "policy": "example_policy",
+    "success": true,
+    "steps": 34,
+    "failed": [],
+    "stable_steps": 6
+  },
+  {
+    "task": "remove",
+    "seed": 5,
+    "policy": "example_policy",
+    "success": true,
+    "steps": 28,
+    "failed": [],
+    "stable_steps": 6
+  },
+  {
+    "task": "insert",
+    "seed": 6,
+    "policy": "example_policy",
+    "success": true,
+    "steps": 33,
+    "failed": [],
+    "stable_steps": 6
+  },
+  {
+    "task": "remove",
+    "seed": 6,
+    "policy": "example_policy",
+    "success": true,
+    "steps": 28,
+    "failed": [],
+    "stable_steps": 6
+  },
+  {
+    "task": "insert",
+    "seed": 7,
+    "policy": "example_policy",
+    "success": true,
+    "steps": 33,
+    "failed": [],
+    "stable_steps": 6
+  },
+  {
+    "task": "remove",
+    "seed": 7,
+    "policy": "example_policy",
+    "success": true,
+    "steps": 28,
+    "failed": [],
+    "stable_steps": 6
+  },
+  {
+    "task": "insert",
+    "seed": 8,
+    "policy": "example_policy",
+    "success": true,
+    "steps": 32,
+    "failed": [],
+    "stable_steps": 6
+  },
+  {
+    "task": "remove",
+    "seed": 8,
+    "policy": "example_policy",
+    "success": true,
+    "steps": 28,
+    "failed": [],
+    "stable_steps": 6
+  },
+  {
+    "task": "insert",
+    "seed": 9,
+    "policy": "example_policy",
+    "success": false,
+    "steps": 60,
+    "failed": [],
+    "stable_steps": 1
+  },
+  {
+    "task": "remove",
+    "seed": 9,
+    "policy": "example_policy",
+    "success": true,
+    "steps": 28,
+    "failed": [],
+    "stable_steps": 6
+  },
+  {
+    "task": "insert",
+    "seed": 10,
+    "policy": "example_policy",
+    "success": true,
+    "steps": 34,
+    "failed": [],
+    "stable_steps": 6
+  },
+  {
+    "task": "remove",
+    "seed": 10,
+    "policy": "example_policy",
+    "success": true,
+    "steps": 28,
+    "failed": [],
+    "stable_steps": 6
+  },
+  {
+    "task": "insert",
+    "seed": 11,
+    "policy": "example_policy",
+    "success": true,
+    "steps": 33,
+    "failed": [],
+    "stable_steps": 6
+  },
+  {
+    "task": "remove",
+    "seed": 11,
+    "policy": "example_policy",
+    "success": true,
+    "steps": 28,
+    "failed": [],
+    "stable_steps": 6
+  }
+]

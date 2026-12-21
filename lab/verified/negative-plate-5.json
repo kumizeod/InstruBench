@@ -1,0 +1,2913 @@
+[
+  {
+    "observation": {
+      "task": "plate",
+      "seed": 5,
+      "step": 0,
+      "start_mm": [
+        7.708934946303647,
+        -36.521044361568,
+        306.6
+      ],
+      "goal_mm": [
+        0,
+        -32,
+        286.6
+      ],
+      "held": true,
+      "xyz_mm": [
+        7.70893506705761,
+        -36.52104362845421,
+        306.0725927352905
+      ],
+      "delta_mm": [
+        7.70893506705761,
+        -4.521043628454208,
+        19.472592735290505
+      ],
+      "tilt_deg": 0.0,
+      "yaw_deg": 0.0,
+      "speed_mm_s": 1.0314248502254486,
+      "spin_deg_s": 0.0,
+      "contacts": [],
+      "supported": false
+    }
+  },
+  {
+    "action": {
+      "release": true
+    },
+    "observation": {
+      "task": "plate",
+      "seed": 5,
+      "step": 1,
+      "start_mm": [
+        7.708934946303647,
+        -36.521044361568,
+        306.6
+      ],
+      "goal_mm": [
+        0,
+        -32,
+        286.6
+      ],
+      "held": false,
+      "xyz_mm": [
+        7.70893506705761,
+        -36.52104362845421,
+        292.83979535102844
+      ],
+      "delta_mm": [
+        7.70893506705761,
+        -4.521043628454208,
+        6.23979535102842
+      ],
+      "tilt_deg": 0.0,
+      "yaw_deg": 0.0,
+      "speed_mm_s": 489.46869373321533,
+      "spin_deg_s": 0.0,
+      "contacts": [],
+      "supported": false
+    },
+    "reward": 0,
+    "failed": [
+      "still",
+      "supported",
+      "seated",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "plate",
+      "seed": 5,
+      "step": 2,
+      "start_mm": [
+        7.708934946303647,
+        -36.521044361568,
+        306.6
+      ],
+      "goal_mm": [
+        0,
+        -32,
+        286.6
+      ],
+      "held": false,
+      "xyz_mm": [
+        7.628382183611393,
+        -36.39289736747742,
+        291.60019755363464
+      ],
+      "delta_mm": [
+        7.628382183611393,
+        -4.392897367477417,
+        5.000197553634621
+      ],
+      "tilt_deg": 7.301636746027227e-05,
+      "yaw_deg": 0.1185094259481535,
+      "speed_mm_s": 0.10126116831088439,
+      "spin_deg_s": 0.5094737410545349,
+      "contacts": [
+        "/World/XY/XCarrier/Pocket/CornerAM",
+        "/World/XY/XCarrier/Pocket/WallXBM",
+        "/World/XY/XCarrier/Pocket/WallXBP",
+        "/World/XY/XCarrier/Pocket/WallYAM",
+        "/World/XY/XCarrier/Pocket/WallYAP"
+      ],
+      "supported": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "seated",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "plate",
+      "seed": 5,
+      "step": 3,
+      "start_mm": [
+        7.708934946303647,
+        -36.521044361568,
+        306.6
+      ],
+      "goal_mm": [
+        0,
+        -32,
+        286.6
+      ],
+      "held": false,
+      "xyz_mm": [
+        7.628441322594881,
+        -36.3929308950901,
+        291.60019755363464
+      ],
+      "delta_mm": [
+        7.628441322594881,
+        -4.392930895090103,
+        5.000197553634621
+      ],
+      "tilt_deg": 3.7439702339387466e-05,
+      "yaw_deg": 0.1185080118682966,
+      "speed_mm_s": 0.19609261653386056,
+      "spin_deg_s": 0.288551390171051,
+      "contacts": [
+        "/World/XY/XCarrier/Pocket/CornerAM",
+        "/World/XY/XCarrier/Pocket/WallXBM",
+        "/World/XY/XCarrier/Pocket/WallXBP",
+        "/World/XY/XCarrier/Pocket/WallYAM",
+        "/World/XY/XCarrier/Pocket/WallYAP"
+      ],
+      "supported": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "seated",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "plate",
+      "seed": 5,
+      "step": 4,
+      "start_mm": [
+        7.708934946303647,
+        -36.521044361568,
+        306.6
+      ],
+      "goal_mm": [
+        0,
+        -32,
+        286.6
+      ],
+      "held": false,
+      "xyz_mm": [
+        7.628441788256168,
+        -36.3929457962513,
+        291.60013794898987
+      ],
+      "delta_mm": [
+        7.628441788256168,
+        -4.392945796251297,
+        5.000137948989845
+      ],
+      "tilt_deg": 3.643323357156881e-05,
+      "yaw_deg": 0.11851125353572566,
+      "speed_mm_s": 0.15860713028814644,
+      "spin_deg_s": 0.22602009773254395,
+      "contacts": [
+        "/World/XY/XCarrier/Pocket/CornerAM",
+        "/World/XY/XCarrier/Pocket/WallXBM",
+        "/World/XY/XCarrier/Pocket/WallXBP",
+        "/World/XY/XCarrier/Pocket/WallYAM",
+        "/World/XY/XCarrier/Pocket/WallYAP"
+      ],
+      "supported": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "seated",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "plate",
+      "seed": 5,
+      "step": 5,
+      "start_mm": [
+        7.708934946303647,
+        -36.521044361568,
+        306.6
+      ],
+      "goal_mm": [
+        0,
+        -32,
+        286.6
+      ],
+      "held": false,
+      "xyz_mm": [
+        7.628444582223892,
+        -36.392953246831894,
+        291.6001081466675
+      ],
+      "delta_mm": [
+        7.628444582223892,
+        -4.392953246831894,
+        5.000108146667458
+      ],
+      "tilt_deg": 1.5904040849567444e-05,
+      "yaw_deg": 0.11852143211267595,
+      "speed_mm_s": 0.10383827611804008,
+      "spin_deg_s": 0.06176631897687912,
+      "contacts": [
+        "/World/XY/XCarrier/Pocket/CornerAM",
+        "/World/XY/XCarrier/Pocket/WallXBM",
+        "/World/XY/XCarrier/Pocket/WallXBP",
+        "/World/XY/XCarrier/Pocket/WallYAM",
+        "/World/XY/XCarrier/Pocket/WallYAP"
+      ],
+      "supported": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "seated",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "plate",
+      "seed": 5,
+      "step": 6,
+      "start_mm": [
+        7.708934946303647,
+        -36.521044361568,
+        306.6
+      ],
+      "goal_mm": [
+        0,
+        -32,
+        286.6
+      ],
+      "held": false,
+      "xyz_mm": [
+        7.628451567143202,
+        -36.392949521541595,
+        291.60019755363464
+      ],
+      "delta_mm": [
+        7.628451567143202,
+        -4.3929495215415955,
+        5.000197553634621
+      ],
+      "tilt_deg": 4.114090613290404e-05,
+      "yaw_deg": 0.11850787846496605,
+      "speed_mm_s": 0.18601467309053987,
+      "spin_deg_s": 0.27413585782051086,
+      "contacts": [
+        "/World/XY/XCarrier/Pocket/CornerAM",
+        "/World/XY/XCarrier/Pocket/WallXBM",
+        "/World/XY/XCarrier/Pocket/WallXBP",
+        "/World/XY/XCarrier/Pocket/WallYAM",
+        "/World/XY/XCarrier/Pocket/WallYAP"
+      ],
+      "supported": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "seated",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "plate",
+      "seed": 5,
+      "step": 7,
+      "start_mm": [
+        7.708934946303647,
+        -36.521044361568,
+        306.6
+      ],
+      "goal_mm": [
+        0,
+        -32,
+        286.6
+      ],
+      "held": false,
+      "xyz_mm": [
+        7.628445513546467,
+        -36.3929457962513,
+        291.6002571582794
+      ],
+      "delta_mm": [
+        7.628445513546467,
+        -4.392945796251297,
+        5.000257158279396
+      ],
+      "tilt_deg": 7.709060718688752e-05,
+      "yaw_deg": 0.1185129744265496,
+      "speed_mm_s": 0.34188025165349245,
+      "spin_deg_s": 0.5132039189338684,
+      "contacts": [
+        "/World/XY/XCarrier/Pocket/CornerAM",
+        "/World/XY/XCarrier/Pocket/WallXBM",
+        "/World/XY/XCarrier/Pocket/WallXBP",
+        "/World/XY/XCarrier/Pocket/WallYAM",
+        "/World/XY/XCarrier/Pocket/WallYAP"
+      ],
+      "supported": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "seated",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "plate",
+      "seed": 5,
+      "step": 8,
+      "start_mm": [
+        7.708934946303647,
+        -36.521044361568,
+        306.6
+      ],
+      "goal_mm": [
+        0,
+        -32,
+        286.6
+      ],
+      "held": false,
+      "xyz_mm": [
+        7.628443650901318,
+        -36.392953246831894,
+        291.6002571582794
+      ],
+      "delta_mm": [
+        7.628443650901318,
+        -4.392953246831894,
+        5.000257158279396
+      ],
+      "tilt_deg": 7.590427053943367e-05,
+      "yaw_deg": 0.11851204061235142,
+      "speed_mm_s": 0.3556612355168909,
+      "spin_deg_s": 0.5247646570205688,
+      "contacts": [
+        "/World/XY/XCarrier/Pocket/CornerAM",
+        "/World/XY/XCarrier/Pocket/WallXBM",
+        "/World/XY/XCarrier/Pocket/WallXBP",
+        "/World/XY/XCarrier/Pocket/WallYAM",
+        "/World/XY/XCarrier/Pocket/WallYAP"
+      ],
+      "supported": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "seated",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "plate",
+      "seed": 5,
+      "step": 9,
+      "start_mm": [
+        7.708934946303647,
+        -36.521044361568,
+        306.6
+      ],
+      "goal_mm": [
+        0,
+        -32,
+        286.6
+      ],
+      "held": false,
+      "xyz_mm": [
+        7.62843806296587,
+        -36.3929457962513,
+        291.60019755363464
+      ],
+      "delta_mm": [
+        7.62843806296587,
+        -4.392945796251297,
+        5.000197553634621
+      ],
+      "tilt_deg": 2.7533372779140336e-05,
+      "yaw_deg": 0.1185118805286047,
+      "speed_mm_s": 0.09266653069062158,
+      "spin_deg_s": 0.2021387219429016,
+      "contacts": [
+        "/World/XY/XCarrier/Pocket/CornerAM",
+        "/World/XY/XCarrier/Pocket/WallXBM",
+        "/World/XY/XCarrier/Pocket/WallXBP",
+        "/World/XY/XCarrier/Pocket/WallYAM",
+        "/World/XY/XCarrier/Pocket/WallYAP"
+      ],
+      "supported": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "seated",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "plate",
+      "seed": 5,
+      "step": 10,
+      "start_mm": [
+        7.708934946303647,
+        -36.521044361568,
+        306.6
+      ],
+      "goal_mm": [
+        0,
+        -32,
+        286.6
+      ],
+      "held": false,
+      "xyz_mm": [
+        7.628440391272306,
+        -36.3929457962513,
+        291.60016775131226
+      ],
+      "delta_mm": [
+        7.628440391272306,
+        -4.392945796251297,
+        5.000167751312233
+      ],
+      "tilt_deg": 0.0001672176225203378,
+      "yaw_deg": 0.11850854558511659,
+      "speed_mm_s": 0.26754342252388597,
+      "spin_deg_s": 1.2748165130615234,
+      "contacts": [
+        "/World/XY/XCarrier/Pocket/CornerAM",
+        "/World/XY/XCarrier/Pocket/WallXBM",
+        "/World/XY/XCarrier/Pocket/WallXBP",
+        "/World/XY/XCarrier/Pocket/WallYAM",
+        "/World/XY/XCarrier/Pocket/WallYAP"
+      ],
+      "supported": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "seated",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "plate",
+      "seed": 5,
+      "step": 11,
+      "start_mm": [
+        7.708934946303647,
+        -36.521044361568,
+        306.6
+      ],
+      "goal_mm": [
+        0,
+        -32,
+        286.6
+      ],
+      "held": false,
+      "xyz_mm": [
+        7.628454826772213,
+        -36.392949521541595,
+        291.60022735595703
+      ],
+      "delta_mm": [
+        7.628454826772213,
+        -4.3929495215415955,
+        5.0002273559570085
+      ],
+      "tilt_deg": 3.503594119376358e-05,
+      "yaw_deg": 0.11850965271494285,
+      "speed_mm_s": 0.15985504433047026,
+      "spin_deg_s": 0.23634110391139984,
+      "contacts": [
+        "/World/XY/XCarrier/Pocket/CornerAM",
+        "/World/XY/XCarrier/Pocket/WallXBM",
+        "/World/XY/XCarrier/Pocket/WallXBP",
+        "/World/XY/XCarrier/Pocket/WallYAM",
+        "/World/XY/XCarrier/Pocket/WallYAP"
+      ],
+      "supported": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "seated",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "plate",
+      "seed": 5,
+      "step": 12,
+      "start_mm": [
+        7.708934946303647,
+        -36.521044361568,
+        306.6
+      ],
+      "goal_mm": [
+        0,
+        -32,
+        286.6
+      ],
+      "held": false,
+      "xyz_mm": [
+        7.628452964127064,
+        -36.39295697212219,
+        291.6000783443451
+      ],
+      "delta_mm": [
+        7.628452964127064,
+        -4.392956972122192,
+        5.00007834434507
+      ],
+      "tilt_deg": 6.273929367455621e-06,
+      "yaw_deg": 0.11851277432050454,
+      "speed_mm_s": 0.022236888980842195,
+      "spin_deg_s": 0.011753421276807785,
+      "contacts": [
+        "/World/XY/XCarrier/Pocket/CornerAM",
+        "/World/XY/XCarrier/Pocket/WallXBM",
+        "/World/XY/XCarrier/Pocket/WallXBP",
+        "/World/XY/XCarrier/Pocket/WallYAM",
+        "/World/XY/XCarrier/Pocket/WallYAP"
+      ],
+      "supported": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "seated",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "plate",
+      "seed": 5,
+      "step": 13,
+      "start_mm": [
+        7.708934946303647,
+        -36.521044361568,
+        306.6
+      ],
+      "goal_mm": [
+        0,
+        -32,
+        286.6
+      ],
+      "held": false,
+      "xyz_mm": [
+        7.628441788256168,
+        -36.3929383456707,
+        291.60022735595703
+      ],
+      "delta_mm": [
+        7.628441788256168,
+        -4.3929383456707,
+        5.0002273559570085
+      ],
+      "tilt_deg": 6.3970382762149e-05,
+      "yaw_deg": 0.11851472199362556,
+      "speed_mm_s": 0.24800849496386945,
+      "spin_deg_s": 0.3758048117160797,
+      "contacts": [
+        "/World/XY/XCarrier/Pocket/CornerAM",
+        "/World/XY/XCarrier/Pocket/WallXBM",
+        "/World/XY/XCarrier/Pocket/WallXBP",
+        "/World/XY/XCarrier/Pocket/WallYAM",
+        "/World/XY/XCarrier/Pocket/WallYAP"
+      ],
+      "supported": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "seated",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "plate",
+      "seed": 5,
+      "step": 14,
+      "start_mm": [
+        7.708934946303647,
+        -36.521044361568,
+        306.6
+      ],
+      "goal_mm": [
+        0,
+        -32,
+        286.6
+      ],
+      "held": false,
+      "xyz_mm": [
+        7.628445979207754,
+        -36.392953246831894,
+        291.6000485420227
+      ],
+      "delta_mm": [
+        7.628445979207754,
+        -4.392953246831894,
+        5.000048542022682
+      ],
+      "tilt_deg": 4.7536104815230715e-06,
+      "yaw_deg": 0.11851289438223189,
+      "speed_mm_s": 0.046012279199203476,
+      "spin_deg_s": 0.016704821959137917,
+      "contacts": [
+        "/World/XY/XCarrier/Pocket/CornerAM",
+        "/World/XY/XCarrier/Pocket/WallXBM",
+        "/World/XY/XCarrier/Pocket/WallXBP",
+        "/World/XY/XCarrier/Pocket/WallYAM",
+        "/World/XY/XCarrier/Pocket/WallYAP"
+      ],
+      "supported": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "seated",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "plate",
+      "seed": 5,
+      "step": 15,
+      "start_mm": [
+        7.708934946303647,
+        -36.521044361568,
+        306.6
+      ],
+      "goal_mm": [
+        0,
+        -32,
+        286.6
+      ],
+      "held": false,
+      "xyz_mm": [
+        7.628435268998146,
+        -36.3929383456707,
+        291.6002869606018
+      ],
+      "delta_mm": [
+        7.628435268998146,
+        -4.3929383456707,
+        5.000286960601784
+      ],
+      "tilt_deg": 9.035490975691139e-05,
+      "yaw_deg": 0.11851839055403147,
+      "speed_mm_s": 0.37542294012382627,
+      "spin_deg_s": 0.5471746921539307,
+      "contacts": [
+        "/World/XY/XCarrier/Pocket/CornerAM",
+        "/World/XY/XCarrier/Pocket/WallXBM",
+        "/World/XY/XCarrier/Pocket/WallXBP",
+        "/World/XY/XCarrier/Pocket/WallYAM",
+        "/World/XY/XCarrier/Pocket/WallYAP"
+      ],
+      "supported": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "seated",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "plate",
+      "seed": 5,
+      "step": 16,
+      "start_mm": [
+        7.708934946303647,
+        -36.521044361568,
+        306.6
+      ],
+      "goal_mm": [
+        0,
+        -32,
+        286.6
+      ],
+      "held": false,
+      "xyz_mm": [
+        7.628454826772213,
+        -36.39295697212219,
+        291.6000783443451
+      ],
+      "delta_mm": [
+        7.628454826772213,
+        -4.392956972122192,
+        5.00007834434507
+      ],
+      "tilt_deg": 1.1000103948581645e-05,
+      "yaw_deg": 0.11851205394980883,
+      "speed_mm_s": 0.04227970930514857,
+      "spin_deg_s": 0.012661137618124485,
+      "contacts": [
+        "/World/XY/XCarrier/Pocket/CornerAM",
+        "/World/XY/XCarrier/Pocket/WallXBM",
+        "/World/XY/XCarrier/Pocket/WallXBP",
+        "/World/XY/XCarrier/Pocket/WallYAM",
+        "/World/XY/XCarrier/Pocket/WallYAP"
+      ],
+      "supported": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "seated",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "plate",
+      "seed": 5,
+      "step": 17,
+      "start_mm": [
+        7.708934946303647,
+        -36.521044361568,
+        306.6
+      ],
+      "goal_mm": [
+        0,
+        -32,
+        286.6
+      ],
+      "held": false,
+      "xyz_mm": [
+        7.628445513546467,
+        -36.392953246831894,
+        291.6000783443451
+      ],
+      "delta_mm": [
+        7.628445513546467,
+        -4.392953246831894,
+        5.00007834434507
+      ],
+      "tilt_deg": 5.263014220319208e-06,
+      "yaw_deg": 0.1185149354335498,
+      "speed_mm_s": 0.057077275414485484,
+      "spin_deg_s": 0.025766799226403236,
+      "contacts": [
+        "/World/XY/XCarrier/Pocket/CornerAM",
+        "/World/XY/XCarrier/Pocket/WallXBM",
+        "/World/XY/XCarrier/Pocket/WallXBP",
+        "/World/XY/XCarrier/Pocket/WallYAM",
+        "/World/XY/XCarrier/Pocket/WallYAP"
+      ],
+      "supported": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "seated",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "plate",
+      "seed": 5,
+      "step": 18,
+      "start_mm": [
+        7.708934946303647,
+        -36.521044361568,
+        306.6
+      ],
+      "goal_mm": [
+        0,
+        -32,
+        286.6
+      ],
+      "held": false,
+      "xyz_mm": [
+        7.628439925611019,
+        -36.392942070961,
+        291.60019755363464
+      ],
+      "delta_mm": [
+        7.628439925611019,
+        -4.3929420709609985,
+        5.000197553634621
+      ],
+      "tilt_deg": 5.8069162082557874e-05,
+      "yaw_deg": 0.11851332127160662,
+      "speed_mm_s": 0.34935001167468727,
+      "spin_deg_s": 0.46902090311050415,
+      "contacts": [
+        "/World/XY/XCarrier/Pocket/CornerAM",
+        "/World/XY/XCarrier/Pocket/WallXBM",
+        "/World/XY/XCarrier/Pocket/WallXBP",
+        "/World/XY/XCarrier/Pocket/WallYAM",
+        "/World/XY/XCarrier/Pocket/WallYAP"
+      ],
+      "supported": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "seated",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "plate",
+      "seed": 5,
+      "step": 19,
+      "start_mm": [
+        7.708934946303647,
+        -36.521044361568,
+        306.6
+      ],
+      "goal_mm": [
+        0,
+        -32,
+        286.6
+      ],
+      "held": false,
+      "xyz_mm": [
+        7.628432475030422,
+        -36.392942070961,
+        291.60022735595703
+      ],
+      "delta_mm": [
+        7.628432475030422,
+        -4.3929420709609985,
+        5.0002273559570085
+      ],
+      "tilt_deg": 4.325692857797122e-05,
+      "yaw_deg": 0.11851393491702987,
+      "speed_mm_s": 0.20467469585128129,
+      "spin_deg_s": 0.27667924761772156,
+      "contacts": [
+        "/World/XY/XCarrier/Pocket/CornerAM",
+        "/World/XY/XCarrier/Pocket/WallXBM",
+        "/World/XY/XCarrier/Pocket/WallXBP",
+        "/World/XY/XCarrier/Pocket/WallYAM",
+        "/World/XY/XCarrier/Pocket/WallYAP"
+      ],
+      "supported": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "seated",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "plate",
+      "seed": 5,
+      "step": 20,
+      "start_mm": [
+        7.708934946303647,
+        -36.521044361568,
+        306.6
+      ],
+      "goal_mm": [
+        0,
+        -32,
+        286.6
+      ],
+      "held": false,
+      "xyz_mm": [
+        7.628446910530329,
+        -36.39295697212219,
+        291.6000485420227
+      ],
+      "delta_mm": [
+        7.628446910530329,
+        -4.392956972122192,
+        5.000048542022682
+      ],
+      "tilt_deg": 1.0029569411827041e-05,
+      "yaw_deg": 0.11851514887670805,
+      "speed_mm_s": 0.028652832043007948,
+      "spin_deg_s": 0.02114112861454487,
+      "contacts": [
+        "/World/XY/XCarrier/Pocket/CornerAM",
+        "/World/XY/XCarrier/Pocket/WallXBM",
+        "/World/XY/XCarrier/Pocket/WallXBP",
+        "/World/XY/XCarrier/Pocket/WallYAM",
+        "/World/XY/XCarrier/Pocket/WallYAP"
+      ],
+      "supported": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "seated",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "plate",
+      "seed": 5,
+      "step": 21,
+      "start_mm": [
+        7.708934946303647,
+        -36.521044361568,
+        306.6
+      ],
+      "goal_mm": [
+        0,
+        -32,
+        286.6
+      ],
+      "held": false,
+      "xyz_mm": [
+        7.628461346030235,
+        -36.39295697212219,
+        291.6000783443451
+      ],
+      "delta_mm": [
+        7.628461346030235,
+        -4.392956972122192,
+        5.00007834434507
+      ],
+      "tilt_deg": 3.4150945850063763e-06,
+      "yaw_deg": 0.1185075849805867,
+      "speed_mm_s": 0.019245562725700438,
+      "spin_deg_s": 0.012632924132049084,
+      "contacts": [
+        "/World/XY/XCarrier/Pocket/CornerAM",
+        "/World/XY/XCarrier/Pocket/WallXBM",
+        "/World/XY/XCarrier/Pocket/WallXBP",
+        "/World/XY/XCarrier/Pocket/WallYAM",
+        "/World/XY/XCarrier/Pocket/WallYAP"
+      ],
+      "supported": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "seated",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "plate",
+      "seed": 5,
+      "step": 22,
+      "start_mm": [
+        7.708934946303647,
+        -36.521044361568,
+        306.6
+      ],
+      "goal_mm": [
+        0,
+        -32,
+        286.6
+      ],
+      "held": false,
+      "xyz_mm": [
+        7.628445979207754,
+        -36.3929346203804,
+        291.60022735595703
+      ],
+      "delta_mm": [
+        7.628445979207754,
+        -4.392934620380402,
+        5.0002273559570085
+      ],
+      "tilt_deg": 0.0001929358433862699,
+      "yaw_deg": 0.11850863900332077,
+      "speed_mm_s": 0.25931542040780187,
+      "spin_deg_s": 1.3964203596115112,
+      "contacts": [
+        "/World/XY/XCarrier/Pocket/CornerAM",
+        "/World/XY/XCarrier/Pocket/WallXBM",
+        "/World/XY/XCarrier/Pocket/WallXBP",
+        "/World/XY/XCarrier/Pocket/WallYAM",
+        "/World/XY/XCarrier/Pocket/WallYAP"
+      ],
+      "supported": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "seated",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "plate",
+      "seed": 5,
+      "step": 23,
+      "start_mm": [
+        7.708934946303647,
+        -36.521044361568,
+        306.6
+      ],
+      "goal_mm": [
+        0,
+        -32,
+        286.6
+      ],
+      "held": false,
+      "xyz_mm": [
+        7.628447376191616,
+        -36.3929383456707,
+        291.60022735595703
+      ],
+      "delta_mm": [
+        7.628447376191616,
+        -4.3929383456707,
+        5.0002273559570085
+      ],
+      "tilt_deg": 4.4731547146814885e-05,
+      "yaw_deg": 0.11850903906320165,
+      "speed_mm_s": 0.20196530385874212,
+      "spin_deg_s": 0.2967948019504547,
+      "contacts": [
+        "/World/XY/XCarrier/Pocket/CornerAM",
+        "/World/XY/XCarrier/Pocket/WallXBM",
+        "/World/XY/XCarrier/Pocket/WallXBP",
+        "/World/XY/XCarrier/Pocket/WallYAM",
+        "/World/XY/XCarrier/Pocket/WallYAP"
+      ],
+      "supported": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "seated",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "plate",
+      "seed": 5,
+      "step": 24,
+      "start_mm": [
+        7.708934946303647,
+        -36.521044361568,
+        306.6
+      ],
+      "goal_mm": [
+        0,
+        -32,
+        286.6
+      ],
+      "held": false,
+      "xyz_mm": [
+        7.6284571550786495,
+        -36.392949521541595,
+        291.59998893737793
+      ],
+      "delta_mm": [
+        7.6284571550786495,
+        -4.3929495215415955,
+        4.999988937377907
+      ],
+      "tilt_deg": 1.5320420339170408e-05,
+      "yaw_deg": 0.11851262757716122,
+      "speed_mm_s": 0.02518156179576181,
+      "spin_deg_s": 0.029950778931379318,
+      "contacts": [
+        "/World/XY/XCarrier/Pocket/CornerAM",
+        "/World/XY/XCarrier/Pocket/WallXBM",
+        "/World/XY/XCarrier/Pocket/WallXBP",
+        "/World/XY/XCarrier/Pocket/WallYAM",
+        "/World/XY/XCarrier/Pocket/WallYAP"
+      ],
+      "supported": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "seated",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "plate",
+      "seed": 5,
+      "step": 25,
+      "start_mm": [
+        7.708934946303647,
+        -36.521044361568,
+        306.6
+      ],
+      "goal_mm": [
+        0,
+        -32,
+        286.6
+      ],
+      "held": false,
+      "xyz_mm": [
+        7.628446910530329,
+        -36.39296069741249,
+        291.6000485420227
+      ],
+      "delta_mm": [
+        7.628446910530329,
+        -4.392960697412491,
+        5.000048542022682
+      ],
+      "tilt_deg": 1.1131846416284069e-05,
+      "yaw_deg": 0.11851337462938764,
+      "speed_mm_s": 0.04443233774509281,
+      "spin_deg_s": 0.025741469115018845,
+      "contacts": [
+        "/World/XY/XCarrier/Pocket/CornerAM",
+        "/World/XY/XCarrier/Pocket/WallXBM",
+        "/World/XY/XCarrier/Pocket/WallXBP",
+        "/World/XY/XCarrier/Pocket/WallYAM",
+        "/World/XY/XCarrier/Pocket/WallYAP"
+      ],
+      "supported": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "seated",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "plate",
+      "seed": 5,
+      "step": 26,
+      "start_mm": [
+        7.708934946303647,
+        -36.521044361568,
+        306.6
+      ],
+      "goal_mm": [
+        0,
+        -32,
+        286.6
+      ],
+      "held": false,
+      "xyz_mm": [
+        7.62845017015934,
+        -36.3929457962513,
+        291.60022735595703
+      ],
+      "delta_mm": [
+        7.62845017015934,
+        -4.392945796251297,
+        5.0002273559570085
+      ],
+      "tilt_deg": 7.587545525062327e-05,
+      "yaw_deg": 0.11851298776657532,
+      "speed_mm_s": 0.34131185384467244,
+      "spin_deg_s": 0.5198097825050354,
+      "contacts": [
+        "/World/XY/XCarrier/Pocket/CornerAM",
+        "/World/XY/XCarrier/Pocket/WallXBM",
+        "/World/XY/XCarrier/Pocket/WallXBP",
+        "/World/XY/XCarrier/Pocket/WallYAM",
+        "/World/XY/XCarrier/Pocket/WallYAP"
+      ],
+      "supported": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "seated",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "plate",
+      "seed": 5,
+      "step": 27,
+      "start_mm": [
+        7.708934946303647,
+        -36.521044361568,
+        306.6
+      ],
+      "goal_mm": [
+        0,
+        -32,
+        286.6
+      ],
+      "held": false,
+      "xyz_mm": [
+        7.628446910530329,
+        -36.392942070961,
+        291.6001081466675
+      ],
+      "delta_mm": [
+        7.628446910530329,
+        -4.3929420709609985,
+        5.000108146667458
+      ],
+      "tilt_deg": 2.699869328381916e-06,
+      "yaw_deg": 0.11852263273213888,
+      "speed_mm_s": 0.05854565461049788,
+      "spin_deg_s": 0.02883492223918438,
+      "contacts": [
+        "/World/XY/XCarrier/Pocket/CornerAM",
+        "/World/XY/XCarrier/Pocket/WallXBM",
+        "/World/XY/XCarrier/Pocket/WallXBP",
+        "/World/XY/XCarrier/Pocket/WallYAM",
+        "/World/XY/XCarrier/Pocket/WallYAP"
+      ],
+      "supported": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "seated",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "plate",
+      "seed": 5,
+      "step": 28,
+      "start_mm": [
+        7.708934946303647,
+        -36.521044361568,
+        306.6
+      ],
+      "goal_mm": [
+        0,
+        -32,
+        286.6
+      ],
+      "held": false,
+      "xyz_mm": [
+        7.628447841852903,
+        -36.39296069741249,
+        291.6000783443451
+      ],
+      "delta_mm": [
+        7.628447841852903,
+        -4.392960697412491,
+        5.00007834434507
+      ],
+      "tilt_deg": 7.393896667355496e-06,
+      "yaw_deg": 0.11851681640284338,
+      "speed_mm_s": 0.032750154787208885,
+      "spin_deg_s": 0.013270493596792221,
+      "contacts": [
+        "/World/XY/XCarrier/Pocket/CornerAM",
+        "/World/XY/XCarrier/Pocket/WallXBM",
+        "/World/XY/XCarrier/Pocket/WallXBP",
+        "/World/XY/XCarrier/Pocket/WallYAM",
+        "/World/XY/XCarrier/Pocket/WallYAP"
+      ],
+      "supported": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "seated",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "plate",
+      "seed": 5,
+      "step": 29,
+      "start_mm": [
+        7.708934946303647,
+        -36.521044361568,
+        306.6
+      ],
+      "goal_mm": [
+        0,
+        -32,
+        286.6
+      ],
+      "held": false,
+      "xyz_mm": [
+        7.628443650901318,
+        -36.39295697212219,
+        291.60013794898987
+      ],
+      "delta_mm": [
+        7.628443650901318,
+        -4.392956972122192,
+        5.000137948989845
+      ],
+      "tilt_deg": 3.3591409193784424e-05,
+      "yaw_deg": 0.11851438848578627,
+      "speed_mm_s": 0.16763982421252877,
+      "spin_deg_s": 0.24431975185871124,
+      "contacts": [
+        "/World/XY/XCarrier/Pocket/CornerAM",
+        "/World/XY/XCarrier/Pocket/WallXBM",
+        "/World/XY/XCarrier/Pocket/WallXBP",
+        "/World/XY/XCarrier/Pocket/WallYAM",
+        "/World/XY/XCarrier/Pocket/WallYAP"
+      ],
+      "supported": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "seated",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "plate",
+      "seed": 5,
+      "step": 30,
+      "start_mm": [
+        7.708934946303647,
+        -36.521044361568,
+        306.6
+      ],
+      "goal_mm": [
+        0,
+        -32,
+        286.6
+      ],
+      "held": false,
+      "xyz_mm": [
+        7.628430612385273,
+        -36.3929346203804,
+        291.60022735595703
+      ],
+      "delta_mm": [
+        7.628430612385273,
+        -4.392934620380402,
+        5.0002273559570085
+      ],
+      "tilt_deg": 1.943155808007896e-05,
+      "yaw_deg": 0.1185181370834454,
+      "speed_mm_s": 0.0615959579590708,
+      "spin_deg_s": 0.12063123285770416,
+      "contacts": [
+        "/World/XY/XCarrier/Pocket/CornerAM",
+        "/World/XY/XCarrier/Pocket/WallXBM",
+        "/World/XY/XCarrier/Pocket/WallXBP",
+        "/World/XY/XCarrier/Pocket/WallYAM",
+        "/World/XY/XCarrier/Pocket/WallYAP"
+      ],
+      "supported": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "seated",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "plate",
+      "seed": 5,
+      "step": 31,
+      "start_mm": [
+        7.708934946303647,
+        -36.521044361568,
+        306.6
+      ],
+      "goal_mm": [
+        0,
+        -32,
+        286.6
+      ],
+      "held": false,
+      "xyz_mm": [
+        7.628438528627157,
+        -36.3929383456707,
+        291.60019755363464
+      ],
+      "delta_mm": [
+        7.628438528627157,
+        -4.3929383456707,
+        5.000197553634621
+      ],
+      "tilt_deg": 6.23605528940002e-05,
+      "yaw_deg": 0.11851277432346621,
+      "speed_mm_s": 0.3034238761756569,
+      "spin_deg_s": 0.43011459708213806,
+      "contacts": [
+        "/World/XY/XCarrier/Pocket/CornerAM",
+        "/World/XY/XCarrier/Pocket/WallXBM",
+        "/World/XY/XCarrier/Pocket/WallXBP",
+        "/World/XY/XCarrier/Pocket/WallYAM",
+        "/World/XY/XCarrier/Pocket/WallYAP"
+      ],
+      "supported": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "seated",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "plate",
+      "seed": 5,
+      "step": 32,
+      "start_mm": [
+        7.708934946303647,
+        -36.521044361568,
+        306.6
+      ],
+      "goal_mm": [
+        0,
+        -32,
+        286.6
+      ],
+      "held": false,
+      "xyz_mm": [
+        7.628453429788351,
+        -36.392953246831894,
+        291.6000485420227
+      ],
+      "delta_mm": [
+        7.628453429788351,
+        -4.392953246831894,
+        5.000048542022682
+      ],
+      "tilt_deg": 1.6221699278780337e-05,
+      "yaw_deg": 0.11851269428030244,
+      "speed_mm_s": 0.028803075110772625,
+      "spin_deg_s": 0.028870655223727226,
+      "contacts": [
+        "/World/XY/XCarrier/Pocket/CornerAM",
+        "/World/XY/XCarrier/Pocket/WallXBM",
+        "/World/XY/XCarrier/Pocket/WallXBP",
+        "/World/XY/XCarrier/Pocket/WallYAM",
+        "/World/XY/XCarrier/Pocket/WallYAP"
+      ],
+      "supported": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "seated",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "plate",
+      "seed": 5,
+      "step": 33,
+      "start_mm": [
+        7.708934946303647,
+        -36.521044361568,
+        306.6
+      ],
+      "goal_mm": [
+        0,
+        -32,
+        286.6
+      ],
+      "held": false,
+      "xyz_mm": [
+        7.6284571550786495,
+        -36.39295697212219,
+        291.6001081466675
+      ],
+      "delta_mm": [
+        7.6284571550786495,
+        -4.392956972122192,
+        5.000108146667458
+      ],
+      "tilt_deg": 1.0833173112455685e-05,
+      "yaw_deg": 0.1185122273716087,
+      "speed_mm_s": 0.007041619028314017,
+      "spin_deg_s": 0.006822939030826092,
+      "contacts": [
+        "/World/XY/XCarrier/Pocket/CornerAM",
+        "/World/XY/XCarrier/Pocket/WallXBM",
+        "/World/XY/XCarrier/Pocket/WallXBP",
+        "/World/XY/XCarrier/Pocket/WallYAM",
+        "/World/XY/XCarrier/Pocket/WallYAP"
+      ],
+      "supported": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "seated",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "plate",
+      "seed": 5,
+      "step": 34,
+      "start_mm": [
+        7.708934946303647,
+        -36.521044361568,
+        306.6
+      ],
+      "goal_mm": [
+        0,
+        -32,
+        286.6
+      ],
+      "held": false,
+      "xyz_mm": [
+        7.628441788256168,
+        -36.3929383456707,
+        291.6002571582794
+      ],
+      "delta_mm": [
+        7.628441788256168,
+        -4.3929383456707,
+        5.000257158279396
+      ],
+      "tilt_deg": 7.389458997655049e-05,
+      "yaw_deg": 0.11851102675778473,
+      "speed_mm_s": 0.3362678980920464,
+      "spin_deg_s": 0.4966626763343811,
+      "contacts": [
+        "/World/XY/XCarrier/Pocket/CornerAM",
+        "/World/XY/XCarrier/Pocket/WallXBM",
+        "/World/XY/XCarrier/Pocket/WallXBP",
+        "/World/XY/XCarrier/Pocket/WallYAM",
+        "/World/XY/XCarrier/Pocket/WallYAP"
+      ],
+      "supported": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "seated",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "plate",
+      "seed": 5,
+      "step": 35,
+      "start_mm": [
+        7.708934946303647,
+        -36.521044361568,
+        306.6
+      ],
+      "goal_mm": [
+        0,
+        -32,
+        286.6
+      ],
+      "held": false,
+      "xyz_mm": [
+        7.628460414707661,
+        -36.392949521541595,
+        291.60016775131226
+      ],
+      "delta_mm": [
+        7.628460414707661,
+        -4.3929495215415955,
+        5.000167751312233
+      ],
+      "tilt_deg": 4.060589108854025e-05,
+      "yaw_deg": 0.11851242747872894,
+      "speed_mm_s": 0.17414821195416152,
+      "spin_deg_s": 0.2558307945728302,
+      "contacts": [
+        "/World/XY/XCarrier/Pocket/CornerAM",
+        "/World/XY/XCarrier/Pocket/WallXBM",
+        "/World/XY/XCarrier/Pocket/WallXBP",
+        "/World/XY/XCarrier/Pocket/WallYAM",
+        "/World/XY/XCarrier/Pocket/WallYAP"
+      ],
+      "supported": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "seated",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "plate",
+      "seed": 5,
+      "step": 36,
+      "start_mm": [
+        7.708934946303647,
+        -36.521044361568,
+        306.6
+      ],
+      "goal_mm": [
+        0,
+        -32,
+        286.6
+      ],
+      "held": false,
+      "xyz_mm": [
+        7.6284552924335,
+        -36.392953246831894,
+        291.60019755363464
+      ],
+      "delta_mm": [
+        7.6284552924335,
+        -4.392953246831894,
+        5.000197553634621
+      ],
+      "tilt_deg": 3.705810387944339e-05,
+      "yaw_deg": 0.11850701135107865,
+      "speed_mm_s": 0.1563412806717679,
+      "spin_deg_s": 0.22495144605636597,
+      "contacts": [
+        "/World/XY/XCarrier/Pocket/CornerAM",
+        "/World/XY/XCarrier/Pocket/WallXBM",
+        "/World/XY/XCarrier/Pocket/WallXBP",
+        "/World/XY/XCarrier/Pocket/WallYAM",
+        "/World/XY/XCarrier/Pocket/WallYAP"
+      ],
+      "supported": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "seated",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "plate",
+      "seed": 5,
+      "step": 37,
+      "start_mm": [
+        7.708934946303647,
+        -36.521044361568,
+        306.6
+      ],
+      "goal_mm": [
+        0,
+        -32,
+        286.6
+      ],
+      "held": false,
+      "xyz_mm": [
+        7.628452964127064,
+        -36.3929383456707,
+        291.6001081466675
+      ],
+      "delta_mm": [
+        7.628452964127064,
+        -4.3929383456707,
+        5.000108146667458
+      ],
+      "tilt_deg": 1.4489019236708837e-05,
+      "yaw_deg": 0.11851968454583921,
+      "speed_mm_s": 0.009950153071258683,
+      "spin_deg_s": 0.007500682026147842,
+      "contacts": [
+        "/World/XY/XCarrier/Pocket/CornerAM",
+        "/World/XY/XCarrier/Pocket/WallXBM",
+        "/World/XY/XCarrier/Pocket/WallXBP",
+        "/World/XY/XCarrier/Pocket/WallYAM",
+        "/World/XY/XCarrier/Pocket/WallYAP"
+      ],
+      "supported": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "seated",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "plate",
+      "seed": 5,
+      "step": 38,
+      "start_mm": [
+        7.708934946303647,
+        -36.521044361568,
+        306.6
+      ],
+      "goal_mm": [
+        0,
+        -32,
+        286.6
+      ],
+      "held": false,
+      "xyz_mm": [
+        7.628443650901318,
+        -36.3929346203804,
+        291.60019755363464
+      ],
+      "delta_mm": [
+        7.628443650901318,
+        -4.392934620380402,
+        5.000197553634621
+      ],
+      "tilt_deg": 2.2345394732206442e-05,
+      "yaw_deg": 0.11851208063018283,
+      "speed_mm_s": 0.06096219294704497,
+      "spin_deg_s": 0.03743162006139755,
+      "contacts": [
+        "/World/XY/XCarrier/Pocket/CornerAM",
+        "/World/XY/XCarrier/Pocket/WallXBM",
+        "/World/XY/XCarrier/Pocket/WallXBP",
+        "/World/XY/XCarrier/Pocket/WallYAM",
+        "/World/XY/XCarrier/Pocket/WallYAP"
+      ],
+      "supported": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "seated",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "plate",
+      "seed": 5,
+      "step": 39,
+      "start_mm": [
+        7.708934946303647,
+        -36.521044361568,
+        306.6
+      ],
+      "goal_mm": [
+        0,
+        -32,
+        286.6
+      ],
+      "held": false,
+      "xyz_mm": [
+        7.628449238836765,
+        -36.392953246831894,
+        291.60016775131226
+      ],
+      "delta_mm": [
+        7.628449238836765,
+        -4.392953246831894,
+        5.000167751312233
+      ],
+      "tilt_deg": 3.485864849458861e-05,
+      "yaw_deg": 0.11851304112408156,
+      "speed_mm_s": 0.17938786186277866,
+      "spin_deg_s": 0.26076966524124146,
+      "contacts": [
+        "/World/XY/XCarrier/Pocket/CornerAM",
+        "/World/XY/XCarrier/Pocket/WallXBM",
+        "/World/XY/XCarrier/Pocket/WallXBP",
+        "/World/XY/XCarrier/Pocket/WallYAM",
+        "/World/XY/XCarrier/Pocket/WallYAP"
+      ],
+      "supported": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "seated",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "plate",
+      "seed": 5,
+      "step": 40,
+      "start_mm": [
+        7.708934946303647,
+        -36.521044361568,
+        306.6
+      ],
+      "goal_mm": [
+        0,
+        -32,
+        286.6
+      ],
+      "held": false,
+      "xyz_mm": [
+        7.628447376191616,
+        -36.3929346203804,
+        291.6002571582794
+      ],
+      "delta_mm": [
+        7.628447376191616,
+        -4.392934620380402,
+        5.000257158279396
+      ],
+      "tilt_deg": 2.7200429787399718e-05,
+      "yaw_deg": 0.11851392157880673,
+      "speed_mm_s": 0.0718689916539006,
+      "spin_deg_s": 0.07745377719402313,
+      "contacts": [
+        "/World/XY/XCarrier/Pocket/CornerAM",
+        "/World/XY/XCarrier/Pocket/WallXBM",
+        "/World/XY/XCarrier/Pocket/WallXBP",
+        "/World/XY/XCarrier/Pocket/WallYAM",
+        "/World/XY/XCarrier/Pocket/WallYAP"
+      ],
+      "supported": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "seated",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "plate",
+      "seed": 5,
+      "step": 41,
+      "start_mm": [
+        7.708934946303647,
+        -36.521044361568,
+        306.6
+      ],
+      "goal_mm": [
+        0,
+        -32,
+        286.6
+      ],
+      "held": false,
+      "xyz_mm": [
+        7.628434803336859,
+        -36.3929346203804,
+        291.6002571582794
+      ],
+      "delta_mm": [
+        7.628434803336859,
+        -4.392934620380402,
+        5.000257158279396
+      ],
+      "tilt_deg": 8.261335447537587e-05,
+      "yaw_deg": 0.11851480205629472,
+      "speed_mm_s": 0.17633475363254547,
+      "spin_deg_s": 0.5963622331619263,
+      "contacts": [
+        "/World/XY/XCarrier/Pocket/CornerAM",
+        "/World/XY/XCarrier/Pocket/WallXBM",
+        "/World/XY/XCarrier/Pocket/WallXBP",
+        "/World/XY/XCarrier/Pocket/WallYAM",
+        "/World/XY/XCarrier/Pocket/WallYAP"
+      ],
+      "supported": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "seated",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "plate",
+      "seed": 5,
+      "step": 42,
+      "start_mm": [
+        7.708934946303647,
+        -36.521044361568,
+        306.6
+      ],
+      "goal_mm": [
+        0,
+        -32,
+        286.6
+      ],
+      "held": false,
+      "xyz_mm": [
+        7.628440391272306,
+        -36.392942070961,
+        291.60022735595703
+      ],
+      "delta_mm": [
+        7.628440391272306,
+        -4.3929420709609985,
+        5.0002273559570085
+      ],
+      "tilt_deg": 6.86159984749876e-05,
+      "yaw_deg": 0.11850935923178586,
+      "speed_mm_s": 0.33649071701802313,
+      "spin_deg_s": 0.47293394804000854,
+      "contacts": [
+        "/World/XY/XCarrier/Pocket/CornerAM",
+        "/World/XY/XCarrier/Pocket/WallXBM",
+        "/World/XY/XCarrier/Pocket/WallXBP",
+        "/World/XY/XCarrier/Pocket/WallYAM",
+        "/World/XY/XCarrier/Pocket/WallYAP"
+      ],
+      "supported": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "seated",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "plate",
+      "seed": 5,
+      "step": 43,
+      "start_mm": [
+        7.708934946303647,
+        -36.521044361568,
+        306.6
+      ],
+      "goal_mm": [
+        0,
+        -32,
+        286.6
+      ],
+      "held": false,
+      "xyz_mm": [
+        7.628439925611019,
+        -36.392942070961,
+        291.60019755363464
+      ],
+      "delta_mm": [
+        7.628439925611019,
+        -4.3929420709609985,
+        5.000197553634621
+      ],
+      "tilt_deg": 5.24636785003835e-05,
+      "yaw_deg": 0.11850918580619538,
+      "speed_mm_s": 0.2286199014633894,
+      "spin_deg_s": 0.33638933300971985,
+      "contacts": [
+        "/World/XY/XCarrier/Pocket/CornerAM",
+        "/World/XY/XCarrier/Pocket/WallXBM",
+        "/World/XY/XCarrier/Pocket/WallXBP",
+        "/World/XY/XCarrier/Pocket/WallYAM",
+        "/World/XY/XCarrier/Pocket/WallYAP"
+      ],
+      "supported": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "seated",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "plate",
+      "seed": 5,
+      "step": 44,
+      "start_mm": [
+        7.708934946303647,
+        -36.521044361568,
+        306.6
+      ],
+      "goal_mm": [
+        0,
+        -32,
+        286.6
+      ],
+      "held": false,
+      "xyz_mm": [
+        7.628438528627157,
+        -36.3929308950901,
+        291.60022735595703
+      ],
+      "delta_mm": [
+        7.628438528627157,
+        -4.392930895090103,
+        5.0002273559570085
+      ],
+      "tilt_deg": 5.786167050373036e-05,
+      "yaw_deg": 0.11851133357875525,
+      "speed_mm_s": 0.31509294058196247,
+      "spin_deg_s": 0.447887659072876,
+      "contacts": [
+        "/World/XY/XCarrier/Pocket/CornerAM",
+        "/World/XY/XCarrier/Pocket/WallXBM",
+        "/World/XY/XCarrier/Pocket/WallXBP",
+        "/World/XY/XCarrier/Pocket/WallYAM",
+        "/World/XY/XCarrier/Pocket/WallYAP"
+      ],
+      "supported": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "seated",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "plate",
+      "seed": 5,
+      "step": 45,
+      "start_mm": [
+        7.708934946303647,
+        -36.521044361568,
+        306.6
+      ],
+      "goal_mm": [
+        0,
+        -32,
+        286.6
+      ],
+      "held": false,
+      "xyz_mm": [
+        7.62845017015934,
+        -36.392942070961,
+        291.6001081466675
+      ],
+      "delta_mm": [
+        7.62845017015934,
+        -4.3929420709609985,
+        5.000108146667458
+      ],
+      "tilt_deg": 1.413246851386007e-05,
+      "yaw_deg": 0.11851956448570045,
+      "speed_mm_s": 0.02787851008179132,
+      "spin_deg_s": 0.0162094347178936,
+      "contacts": [
+        "/World/XY/XCarrier/Pocket/CornerAM",
+        "/World/XY/XCarrier/Pocket/WallXBM",
+        "/World/XY/XCarrier/Pocket/WallXBP",
+        "/World/XY/XCarrier/Pocket/WallYAM",
+        "/World/XY/XCarrier/Pocket/WallYAP"
+      ],
+      "supported": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "seated",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "plate",
+      "seed": 5,
+      "step": 46,
+      "start_mm": [
+        7.708934946303647,
+        -36.521044361568,
+        306.6
+      ],
+      "goal_mm": [
+        0,
+        -32,
+        286.6
+      ],
+      "held": false,
+      "xyz_mm": [
+        7.628439925611019,
+        -36.392953246831894,
+        291.60019755363464
+      ],
+      "delta_mm": [
+        7.628439925611019,
+        -4.392953246831894,
+        5.000197553634621
+      ],
+      "tilt_deg": 9.36819643579713e-05,
+      "yaw_deg": 0.11850699804387257,
+      "speed_mm_s": 0.1300467411056161,
+      "spin_deg_s": 0.6606622934341431,
+      "contacts": [
+        "/World/XY/XCarrier/Pocket/CornerAM",
+        "/World/XY/XCarrier/Pocket/WallXBM",
+        "/World/XY/XCarrier/Pocket/WallXBP",
+        "/World/XY/XCarrier/Pocket/WallYAM",
+        "/World/XY/XCarrier/Pocket/WallYAP"
+      ],
+      "supported": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "seated",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "plate",
+      "seed": 5,
+      "step": 47,
+      "start_mm": [
+        7.708934946303647,
+        -36.521044361568,
+        306.6
+      ],
+      "goal_mm": [
+        0,
+        -32,
+        286.6
+      ],
+      "held": false,
+      "xyz_mm": [
+        7.628459017723799,
+        -36.392953246831894,
+        291.60019755363464
+      ],
+      "delta_mm": [
+        7.628459017723799,
+        -4.392953246831894,
+        5.000197553634621
+      ],
+      "tilt_deg": 3.548043321622937e-05,
+      "yaw_deg": 0.1185151622181014,
+      "speed_mm_s": 0.18136479775421321,
+      "spin_deg_s": 0.267383873462677,
+      "contacts": [
+        "/World/XY/XCarrier/Pocket/CornerAM",
+        "/World/XY/XCarrier/Pocket/WallXBM",
+        "/World/XY/XCarrier/Pocket/WallXBP",
+        "/World/XY/XCarrier/Pocket/WallYAM",
+        "/World/XY/XCarrier/Pocket/WallYAP"
+      ],
+      "supported": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "seated",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "plate",
+      "seed": 5,
+      "step": 48,
+      "start_mm": [
+        7.708934946303647,
+        -36.521044361568,
+        306.6
+      ],
+      "goal_mm": [
+        0,
+        -32,
+        286.6
+      ],
+      "held": false,
+      "xyz_mm": [
+        7.628469727933407,
+        -36.3929457962513,
+        291.60016775131226
+      ],
+      "delta_mm": [
+        7.628469727933407,
+        -4.392945796251297,
+        5.000167751312233
+      ],
+      "tilt_deg": 3.49838895513019e-05,
+      "yaw_deg": 0.1185119872500583,
+      "speed_mm_s": 0.1836797600844875,
+      "spin_deg_s": 0.2523994445800781,
+      "contacts": [
+        "/World/XY/XCarrier/Pocket/CornerAM",
+        "/World/XY/XCarrier/Pocket/WallXBM",
+        "/World/XY/XCarrier/Pocket/WallXBP",
+        "/World/XY/XCarrier/Pocket/WallYAM",
+        "/World/XY/XCarrier/Pocket/WallYAP"
+      ],
+      "supported": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "seated",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "plate",
+      "seed": 5,
+      "step": 49,
+      "start_mm": [
+        7.708934946303647,
+        -36.521044361568,
+        306.6
+      ],
+      "goal_mm": [
+        0,
+        -32,
+        286.6
+      ],
+      "held": false,
+      "xyz_mm": [
+        7.628446444869041,
+        -36.3929308950901,
+        291.60022735595703
+      ],
+      "delta_mm": [
+        7.628446444869041,
+        -4.392930895090103,
+        5.0002273559570085
+      ],
+      "tilt_deg": 0.0001352739614172349,
+      "yaw_deg": 0.11852365999920149,
+      "speed_mm_s": 0.20609413331840187,
+      "spin_deg_s": 1.057384729385376,
+      "contacts": [
+        "/World/XY/XCarrier/Pocket/CornerAM",
+        "/World/XY/XCarrier/Pocket/WallXBM",
+        "/World/XY/XCarrier/Pocket/WallXBP",
+        "/World/XY/XCarrier/Pocket/WallYAM",
+        "/World/XY/XCarrier/Pocket/WallYAP"
+      ],
+      "supported": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "seated",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "plate",
+      "seed": 5,
+      "step": 50,
+      "start_mm": [
+        7.708934946303647,
+        -36.521044361568,
+        306.6
+      ],
+      "goal_mm": [
+        0,
+        -32,
+        286.6
+      ],
+      "held": false,
+      "xyz_mm": [
+        7.6284552924335,
+        -36.3929457962513,
+        291.60022735595703
+      ],
+      "delta_mm": [
+        7.6284552924335,
+        -4.392945796251297,
+        5.0002273559570085
+      ],
+      "tilt_deg": 4.024526324343078e-05,
+      "yaw_deg": 0.11851701650477012,
+      "speed_mm_s": 0.16941061767283827,
+      "spin_deg_s": 0.239984393119812,
+      "contacts": [
+        "/World/XY/XCarrier/Pocket/CornerAM",
+        "/World/XY/XCarrier/Pocket/WallXBM",
+        "/World/XY/XCarrier/Pocket/WallXBP",
+        "/World/XY/XCarrier/Pocket/WallYAM",
+        "/World/XY/XCarrier/Pocket/WallYAP"
+      ],
+      "supported": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "seated",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "plate",
+      "seed": 5,
+      "step": 51,
+      "start_mm": [
+        7.708934946303647,
+        -36.521044361568,
+        306.6
+      ],
+      "goal_mm": [
+        0,
+        -32,
+        286.6
+      ],
+      "held": false,
+      "xyz_mm": [
+        7.628448307514191,
+        -36.392953246831894,
+        291.60022735595703
+      ],
+      "delta_mm": [
+        7.628448307514191,
+        -4.392953246831894,
+        5.0002273559570085
+      ],
+      "tilt_deg": 4.660697081253694e-05,
+      "yaw_deg": 0.11851725662776043,
+      "speed_mm_s": 0.23906298156362027,
+      "spin_deg_s": 0.33641085028648376,
+      "contacts": [
+        "/World/XY/XCarrier/Pocket/CornerAM",
+        "/World/XY/XCarrier/Pocket/WallXBM",
+        "/World/XY/XCarrier/Pocket/WallXBP",
+        "/World/XY/XCarrier/Pocket/WallYAM",
+        "/World/XY/XCarrier/Pocket/WallYAP"
+      ],
+      "supported": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "seated",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "plate",
+      "seed": 5,
+      "step": 52,
+      "start_mm": [
+        7.708934946303647,
+        -36.521044361568,
+        306.6
+      ],
+      "goal_mm": [
+        0,
+        -32,
+        286.6
+      ],
+      "held": false,
+      "xyz_mm": [
+        7.628454361110926,
+        -36.39295697212219,
+        291.6001081466675
+      ],
+      "delta_mm": [
+        7.628454361110926,
+        -4.392956972122192,
+        5.000108146667458
+      ],
+      "tilt_deg": 7.194024615706825e-06,
+      "yaw_deg": 0.11852040491761177,
+      "speed_mm_s": 0.06350455078063533,
+      "spin_deg_s": 0.02927478216588497,
+      "contacts": [
+        "/World/XY/XCarrier/Pocket/CornerAM",
+        "/World/XY/XCarrier/Pocket/WallXBM",
+        "/World/XY/XCarrier/Pocket/WallXBP",
+        "/World/XY/XCarrier/Pocket/WallYAM",
+        "/World/XY/XCarrier/Pocket/WallYAP"
+      ],
+      "supported": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "seated",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "plate",
+      "seed": 5,
+      "step": 53,
+      "start_mm": [
+        7.708934946303647,
+        -36.521044361568,
+        306.6
+      ],
+      "goal_mm": [
+        0,
+        -32,
+        286.6
+      ],
+      "held": false,
+      "xyz_mm": [
+        7.628458086401224,
+        -36.3929383456707,
+        291.60016775131226
+      ],
+      "delta_mm": [
+        7.628458086401224,
+        -4.3929383456707,
+        5.000167751312233
+      ],
+      "tilt_deg": 1.4002928947190923e-05,
+      "yaw_deg": 0.11851729665002862,
+      "speed_mm_s": 0.07514547905884683,
+      "spin_deg_s": 0.07883177697658539,
+      "contacts": [
+        "/World/XY/XCarrier/Pocket/CornerAM",
+        "/World/XY/XCarrier/Pocket/WallXBM",
+        "/World/XY/XCarrier/Pocket/WallXBP",
+        "/World/XY/XCarrier/Pocket/WallYAM",
+        "/World/XY/XCarrier/Pocket/WallYAP"
+      ],
+      "supported": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "seated",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "plate",
+      "seed": 5,
+      "step": 54,
+      "start_mm": [
+        7.708934946303647,
+        -36.521044361568,
+        306.6
+      ],
+      "goal_mm": [
+        0,
+        -32,
+        286.6
+      ],
+      "held": false,
+      "xyz_mm": [
+        7.628453895449638,
+        -36.39296069741249,
+        291.6000783443451
+      ],
+      "delta_mm": [
+        7.628453895449638,
+        -4.392960697412491,
+        5.00007834434507
+      ],
+      "tilt_deg": 5.122641877509565e-06,
+      "yaw_deg": 0.11851887079431399,
+      "speed_mm_s": 0.07257831748574972,
+      "spin_deg_s": 0.03250059857964516,
+      "contacts": [
+        "/World/XY/XCarrier/Pocket/CornerAM",
+        "/World/XY/XCarrier/Pocket/WallXBM",
+        "/World/XY/XCarrier/Pocket/WallXBP",
+        "/World/XY/XCarrier/Pocket/WallYAM",
+        "/World/XY/XCarrier/Pocket/WallYAP"
+      ],
+      "supported": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "seated",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "plate",
+      "seed": 5,
+      "step": 55,
+      "start_mm": [
+        7.708934946303647,
+        -36.521044361568,
+        306.6
+      ],
+      "goal_mm": [
+        0,
+        -32,
+        286.6
+      ],
+      "held": false,
+      "xyz_mm": [
+        7.628449238836765,
+        -36.392949521541595,
+        291.6002571582794
+      ],
+      "delta_mm": [
+        7.628449238836765,
+        -4.3929495215415955,
+        5.000257158279396
+      ],
+      "tilt_deg": 6.641898045764252e-05,
+      "yaw_deg": 0.11851354805494346,
+      "speed_mm_s": 0.30415484798140824,
+      "spin_deg_s": 0.45583710074424744,
+      "contacts": [
+        "/World/XY/XCarrier/Pocket/CornerAM",
+        "/World/XY/XCarrier/Pocket/WallXBM",
+        "/World/XY/XCarrier/Pocket/WallXBP",
+        "/World/XY/XCarrier/Pocket/WallYAM",
+        "/World/XY/XCarrier/Pocket/WallYAP"
+      ],
+      "supported": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "seated",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "plate",
+      "seed": 5,
+      "step": 56,
+      "start_mm": [
+        7.708934946303647,
+        -36.521044361568,
+        306.6
+      ],
+      "goal_mm": [
+        0,
+        -32,
+        286.6
+      ],
+      "held": false,
+      "xyz_mm": [
+        7.628450635820627,
+        -36.392942070961,
+        291.60022735595703
+      ],
+      "delta_mm": [
+        7.628450635820627,
+        -4.3929420709609985,
+        5.0002273559570085
+      ],
+      "tilt_deg": 1.5556496191598024e-05,
+      "yaw_deg": 0.118514388486297,
+      "speed_mm_s": 0.0591340140090324,
+      "spin_deg_s": 0.20355519652366638,
+      "contacts": [
+        "/World/XY/XCarrier/Pocket/CornerAM",
+        "/World/XY/XCarrier/Pocket/WallXBM",
+        "/World/XY/XCarrier/Pocket/WallXBP",
+        "/World/XY/XCarrier/Pocket/WallYAM",
+        "/World/XY/XCarrier/Pocket/WallYAP"
+      ],
+      "supported": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "seated",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "plate",
+      "seed": 5,
+      "step": 57,
+      "start_mm": [
+        7.708934946303647,
+        -36.521044361568,
+        306.6
+      ],
+      "goal_mm": [
+        0,
+        -32,
+        286.6
+      ],
+      "held": false,
+      "xyz_mm": [
+        7.6284511014819145,
+        -36.3929457962513,
+        291.60016775131226
+      ],
+      "delta_mm": [
+        7.6284511014819145,
+        -4.392945796251297,
+        5.000167751312233
+      ],
+      "tilt_deg": 4.258610623567307e-05,
+      "yaw_deg": 0.11851710988902323,
+      "speed_mm_s": 0.20263486658222973,
+      "spin_deg_s": 0.29407715797424316,
+      "contacts": [
+        "/World/XY/XCarrier/Pocket/CornerAM",
+        "/World/XY/XCarrier/Pocket/WallXBM",
+        "/World/XY/XCarrier/Pocket/WallXBP",
+        "/World/XY/XCarrier/Pocket/WallYAM",
+        "/World/XY/XCarrier/Pocket/WallYAP"
+      ],
+      "supported": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "seated",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "plate",
+      "seed": 5,
+      "step": 58,
+      "start_mm": [
+        7.708934946303647,
+        -36.521044361568,
+        306.6
+      ],
+      "goal_mm": [
+        0,
+        -32,
+        286.6
+      ],
+      "held": false,
+      "xyz_mm": [
+        7.6284585520625114,
+        -36.3929383456707,
+        291.60019755363464
+      ],
+      "delta_mm": [
+        7.6284585520625114,
+        -4.3929383456707,
+        5.000197553634621
+      ],
+      "tilt_deg": 4.761271421999661e-05,
+      "yaw_deg": 0.11851777690188575,
+      "speed_mm_s": 0.20999622938688844,
+      "spin_deg_s": 0.295296847820282,
+      "contacts": [
+        "/World/XY/XCarrier/Pocket/CornerAM",
+        "/World/XY/XCarrier/Pocket/WallXBM",
+        "/World/XY/XCarrier/Pocket/WallXBP",
+        "/World/XY/XCarrier/Pocket/WallYAM",
+        "/World/XY/XCarrier/Pocket/WallYAP"
+      ],
+      "supported": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "seated",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "plate",
+      "seed": 5,
+      "step": 59,
+      "start_mm": [
+        7.708934946303647,
+        -36.521044361568,
+        306.6
+      ],
+      "goal_mm": [
+        0,
+        -32,
+        286.6
+      ],
+      "held": false,
+      "xyz_mm": [
+        7.628442253917456,
+        -36.392942070961,
+        291.60022735595703
+      ],
+      "delta_mm": [
+        7.628442253917456,
+        -4.3929420709609985,
+        5.0002273559570085
+      ],
+      "tilt_deg": 0.00014666280652046187,
+      "yaw_deg": 0.11852200582660044,
+      "speed_mm_s": 0.22425474890042096,
+      "spin_deg_s": 1.0761075019836426,
+      "contacts": [
+        "/World/XY/XCarrier/Pocket/CornerAM",
+        "/World/XY/XCarrier/Pocket/WallXBM",
+        "/World/XY/XCarrier/Pocket/WallXBP",
+        "/World/XY/XCarrier/Pocket/WallYAM",
+        "/World/XY/XCarrier/Pocket/WallYAP"
+      ],
+      "supported": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "seated",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "action": {},
+    "observation": {
+      "task": "plate",
+      "seed": 5,
+      "step": 60,
+      "start_mm": [
+        7.708934946303647,
+        -36.521044361568,
+        306.6
+      ],
+      "goal_mm": [
+        0,
+        -32,
+        286.6
+      ],
+      "held": false,
+      "xyz_mm": [
+        7.628460414707661,
+        -36.3929457962513,
+        291.60019755363464
+      ],
+      "delta_mm": [
+        7.628460414707661,
+        -4.392945796251297,
+        5.000197553634621
+      ],
+      "tilt_deg": 4.079394451771124e-05,
+      "yaw_deg": 0.11851190720618758,
+      "speed_mm_s": 0.18201801867689937,
+      "spin_deg_s": 0.26211053133010864,
+      "contacts": [
+        "/World/XY/XCarrier/Pocket/CornerAM",
+        "/World/XY/XCarrier/Pocket/WallXBM",
+        "/World/XY/XCarrier/Pocket/WallXBP",
+        "/World/XY/XCarrier/Pocket/WallYAM",
+        "/World/XY/XCarrier/Pocket/WallYAP"
+      ],
+      "supported": false
+    },
+    "reward": 0,
+    "failed": [
+      "supported",
+      "seated",
+      "center"
+    ],
+    "stable_steps": 0
+  }
+]

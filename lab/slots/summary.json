@@ -1,0 +1,19 @@
+{
+  "example_policy": {
+    "macro_success": 0.9583333333333333,
+    "tasks": {
+      "insert": {
+        "episodes": 12,
+        "successes": 11,
+        "rate": 0.9166666666666666,
+        "mean_success_seconds": 1.6272727272727272
+      },
+      "remove": {
+        "episodes": 12,
+        "successes": 12,
+        "rate": 1.0,
+        "mean_success_seconds": 1.4
+      }
+    }
+  }
+}
