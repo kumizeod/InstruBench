@@ -50,6 +50,13 @@ def build(s, c, design, home):
     X.PhysxContactReportAPI.Apply(p).CreateThresholdAttr(0.0)
     X.PhysxRigidBodyAPI.Apply(p).CreateSleepThresholdAttr(0.0)
 
+    if c.get("access_probe"):
+        from challenges.geometry import decorate
+        X.PhysxRigidBodyAPI.Apply(p).CreateDisableGravityAttr(True)
+        decorate(s,c)
+        bench_base(s,c,design,1)
+        return base, {"Target": (np.array(origin), np.array(a["direction"]))}
+
     def box(name, size, pos, color=None):
         b = G.Cube.Define(s, "/World/" + name)
         b.CreateSizeAttr(1)

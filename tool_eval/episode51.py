@@ -12,7 +12,7 @@ from .cell51 import pose
 
 
 def episode(
-    app, c, key, folder, mode="normal", gui=False, disturbance=None
+    app, c, key, folder, mode="normal", gui=False, disturbance=None, *, capture=None
 ):
     _, design, condition, case = key
     ctx = omni.usd.get_context()
@@ -23,7 +23,12 @@ def episode(
     bare = design == "bare"
     from . import cell51, domains
 
-    if c.get("level") == 3:
+    if c.get("access_probe"):
+        from challenges.geometry import path
+        if not bare:
+            raise ValueError("Access probes require an empty gripper")
+        home, plan = path(c)
+    elif c.get("level") == 3:
         from .controller import pose as home_pose
 
         home = home_pose(
@@ -134,7 +139,10 @@ def episode(
                         break
                 sensor.reset()
                 w.step(render=False)
-                if gui and i % (hz // 60) == 0:
+                if capture is not None:
+                    if i % 12 == 0:
+                        capture(w,s,i)
+                elif gui and i % (hz // 60) == 0:
                     w.render()
                 if (
                     w.current_time_step_index != start + i + 1
@@ -195,6 +203,8 @@ def episode(
                 )
                 if bare and (trial.events or judge.clear):
                     trial.finish("abort")
+                    if capture is not None:
+                        capture(w,s,i+1)
                 if mode == "miss" and i >= hz * 1.5:
                     trial.finish("abort")
                 if mode == "drop" and trial.violation and i >= hz * 2:

@@ -191,9 +191,15 @@ for j, k in enumerate("door lid insert remove stage plate pan".split()):
                     "右侧门行程",
                     f"{travel:.1f} mm",
                     "操作阶段",
-                    "玻璃门关闭" if i <= 0 else "拉开右侧门",
+                    "玻璃门关闭"
+                    if i <= 0
+                    else "右侧门已打开"
+                    if travel > 137.5
+                    else "拉开右侧门",
                 ]
-            note = "虚拟夹持 · 右侧放入" if a["picked_outside"] else "左侧门和顶盖关闭"
+            note = (
+                "虚拟夹持 · 右侧放入" if a["picked_outside"] else "青色线标示右门边缘"
+            )
         else:
             val = a["axial_mm"] if j == 2 else a["delta_mm"][2]
             vals = [
@@ -240,10 +246,17 @@ for j, k in enumerate("door lid insert remove stage plate pan".split()):
         n = (
             44
             if i < 0
-            else [3, 2, 3, 4, 6, 7, 2][j]
+            else [3, 2, 3, 4, 6, 7, 3][j]
             + (36 if end else 16 if i == 0 else 22 if j == 0 and i == 13 else 0)
         )
 
+        if j == 6 and i == 21:
+            n += 30
+        if j == 6 and i == 92:
+            n += 15
+        if j == 6 and 82.5 <= px <= 105.5 and a["held"]:
+            d.rectangle((1524, 770, 1860, 851), fill="#132436")
+            tx(x, 814, f"距右门玻璃  {travel - 53 - py - 10:.1f} mm", 25, accent)
         packet = im.tobytes()
         for _ in range(n):
             p.stdin.write(packet)

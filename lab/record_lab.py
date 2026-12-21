@@ -58,7 +58,13 @@ try:
         light.CreateColorAttr((0.86, 0.92, 1.0))
         camera("RotorCam", (0.26, -0.485, 0.58), (0.031, -0.098, 0.218), 31)
         camera("TubeCam", (0.17, -0.42, 0.52), (0.022, -0.094, 0.238), 32)
-        camera("PanCam", (0.57, -0.36, 0.362), (0.066, 0.066, 0.093), 26)
+        if t == "pan":
+            edge = G.Cube.Define(s, "/World/Device/Links/right_door/Visuals/EdgeMarker")
+            edge.CreateSizeAttr(1)
+            edge.AddTranslateOp().Set((0, -0.101, 0))
+            edge.AddScaleOp().Set((0.0035, 0.003, 0.249))
+            edge.CreateDisplayColorAttr([(0.015, 0.48, 0.54)])
+        camera("PanCam", (0.72, 0.049, 0.53), (0.07, 0.049, 0.102), 27)
         camera("XYCam", (0.39, -0.65, 0.325), (0.048, -0.041, 0.159), 28)
 
     def shot(w, name, cam=None, warm=3):
