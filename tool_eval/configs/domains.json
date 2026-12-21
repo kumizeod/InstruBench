@@ -1,0 +1,87 @@
+{
+  "H02": {
+    "label": "Open the recessed sliding storage lid",
+    "kind": "lid",
+    "start": 0.014,
+    "seat": -0.006,
+    "dx": -0.05,
+    "dz": 0,
+    "goal": 0.032,
+    "direction": [
+      -1,
+      0,
+      0
+    ]
+  },
+  "H04": {
+    "label": "Recover a lost washer into the catch zone",
+    "kind": "washer",
+    "start": 0.016,
+    "seat": -0.0014,
+    "dx": -0.057,
+    "dz": 0,
+    "goal": 0.035,
+    "direction": [
+      -1,
+      0,
+      0
+    ]
+  },
+  "H07": {
+    "label": "Hold the recessed reset button",
+    "kind": "button",
+    "start": 0,
+    "seat": 0.003,
+    "dx": 0,
+    "dz": -0.01,
+    "goal": 0.005,
+    "direction": [
+      0,
+      0,
+      -1
+    ]
+  },
+  "I02": {
+    "label": "Turn the slotted cam lock",
+    "kind": "cam",
+    "start": 0,
+    "seat": -0.004,
+    "dx": 0,
+    "dz": 0,
+    "goal": 0.7,
+    "direction": [
+      -1,
+      0,
+      0
+    ],
+    "turn": 1.22
+  },
+  "I03": {
+    "label": "Press the guided locating pin to depth",
+    "kind": "pin",
+    "start": 0,
+    "seat": 0.003,
+    "dx": 0,
+    "dz": -0.016,
+    "goal": 0.01,
+    "direction": [
+      0,
+      0,
+      -1
+    ]
+  },
+  "I07": {
+    "label": "Seat the bearing carriage at its stop",
+    "kind": "bearing",
+    "start": -0.016,
+    "seat": -0.004,
+    "dx": 0.055,
+    "dz": 0,
+    "goal": 0.036,
+    "direction": [
+      1,
+      0,
+      0
+    ]
+  }
+}

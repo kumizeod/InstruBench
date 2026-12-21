@@ -1,0 +1,308 @@
+[
+  {
+    "task": "door",
+    "seed": 0,
+    "policy": "expert",
+    "success": true,
+    "steps": 13,
+    "failed": [],
+    "stable_steps": 6
+  },
+  {
+    "task": "lid",
+    "seed": 0,
+    "policy": "expert",
+    "success": true,
+    "steps": 76,
+    "failed": [],
+    "stable_steps": 6
+  },
+  {
+    "task": "insert",
+    "seed": 0,
+    "policy": "expert",
+    "success": true,
+    "steps": 32,
+    "failed": [],
+    "stable_steps": 6
+  },
+  {
+    "task": "remove",
+    "seed": 0,
+    "policy": "expert",
+    "success": true,
+    "steps": 28,
+    "failed": [],
+    "stable_steps": 6
+  },
+  {
+    "task": "stage",
+    "seed": 0,
+    "policy": "expert",
+    "success": true,
+    "steps": 13,
+    "failed": [],
+    "stable_steps": 6
+  },
+  {
+    "task": "plate",
+    "seed": 0,
+    "policy": "expert",
+    "success": true,
+    "steps": 14,
+    "failed": [],
+    "stable_steps": 6
+  },
+  {
+    "task": "pan",
+    "seed": 0,
+    "policy": "expert",
+    "success": true,
+    "steps": 144,
+    "failed": [],
+    "stable_steps": 6
+  },
+  {
+    "task": "door",
+    "seed": 5,
+    "policy": "expert",
+    "success": true,
+    "steps": 13,
+    "failed": [],
+    "stable_steps": 6
+  },
+  {
+    "task": "lid",
+    "seed": 5,
+    "policy": "expert",
+    "success": true,
+    "steps": 76,
+    "failed": [],
+    "stable_steps": 6
+  },
+  {
+    "task": "insert",
+    "seed": 5,
+    "policy": "expert",
+    "success": true,
+    "steps": 34,
+    "failed": [],
+    "stable_steps": 6
+  },
+  {
+    "task": "remove",
+    "seed": 5,
+    "policy": "expert",
+    "success": true,
+    "steps": 28,
+    "failed": [],
+    "stable_steps": 6
+  },
+  {
+    "task": "stage",
+    "seed": 5,
+    "policy": "expert",
+    "success": true,
+    "steps": 15,
+    "failed": [],
+    "stable_steps": 6
+  },
+  {
+    "task": "plate",
+    "seed": 5,
+    "policy": "expert",
+    "success": true,
+    "steps": 14,
+    "failed": [],
+    "stable_steps": 6
+  },
+  {
+    "task": "pan",
+    "seed": 5,
+    "policy": "expert",
+    "success": true,
+    "steps": 140,
+    "failed": [],
+    "stable_steps": 6
+  },
+  {
+    "task": "door",
+    "seed": 0,
+    "policy": "negative",
+    "success": false,
+    "steps": 40,
+    "failed": [
+      "key",
+      "unlatched",
+      "gap"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "task": "lid",
+    "seed": 0,
+    "policy": "negative",
+    "success": false,
+    "steps": 100,
+    "failed": [
+      "turned",
+      "lifted"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "task": "insert",
+    "seed": 0,
+    "policy": "negative",
+    "success": false,
+    "steps": 60,
+    "failed": [
+      "released",
+      "supported",
+      "depth"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "task": "remove",
+    "seed": 0,
+    "policy": "negative",
+    "success": false,
+    "steps": 60,
+    "failed": [
+      "clear"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "task": "stage",
+    "seed": 0,
+    "policy": "negative",
+    "success": false,
+    "steps": 60,
+    "failed": [
+      "both_knobs",
+      "xy"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "task": "plate",
+    "seed": 0,
+    "policy": "negative",
+    "success": false,
+    "steps": 60,
+    "failed": [
+      "supported",
+      "seated",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "task": "pan",
+    "seed": 0,
+    "policy": "negative",
+    "success": false,
+    "steps": 180,
+    "failed": [
+      "released",
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "task": "door",
+    "seed": 5,
+    "policy": "negative",
+    "success": false,
+    "steps": 40,
+    "failed": [
+      "key",
+      "unlatched",
+      "gap"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "task": "lid",
+    "seed": 5,
+    "policy": "negative",
+    "success": false,
+    "steps": 100,
+    "failed": [
+      "turned",
+      "lifted"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "task": "insert",
+    "seed": 5,
+    "policy": "negative",
+    "success": false,
+    "steps": 60,
+    "failed": [
+      "released",
+      "supported",
+      "depth"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "task": "remove",
+    "seed": 5,
+    "policy": "negative",
+    "success": false,
+    "steps": 60,
+    "failed": [
+      "clear"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "task": "stage",
+    "seed": 5,
+    "policy": "negative",
+    "success": false,
+    "steps": 60,
+    "failed": [
+      "both_knobs",
+      "xy"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "task": "plate",
+    "seed": 5,
+    "policy": "negative",
+    "success": false,
+    "steps": 60,
+    "failed": [
+      "supported",
+      "seated",
+      "center"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "task": "pan",
+    "seed": 5,
+    "policy": "negative",
+    "success": false,
+    "steps": 180,
+    "failed": [
+      "released",
+      "supported",
+      "entered",
+      "pan_only",
+      "height",
+      "center"
+    ],
+    "stable_steps": 0
+  }
+]

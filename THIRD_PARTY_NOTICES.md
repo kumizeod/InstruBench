@@ -611,3 +611,7 @@ uv run python tools/third_party_notices.py
 
 Review the `NEEDS MANUAL REVIEW` markers in the output, resolve them in `PY_OVERRIDES` or upstream,
 and commit the regenerated file together with the copied license texts.
+
+## Tool evaluation hardware
+
+[bd_warehouse](https://github.com/gumyr/bd_warehouse) 0.4.0, fastener.py Copyright 2024 Gumyr, bearing.py Copyright 2022 Gumyr. Apache License 2.0, see [license copy](tool_eval/hardware/LICENSE). Six derived parts in tool_eval/hardware were tessellated, translated to a top-centred origin, converted from millimetres to metres and exported as USD. Parameters are in export.py.

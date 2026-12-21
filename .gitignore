@@ -12,3 +12,7 @@ Run01/
 *.zip
 !TryCAD.zip
 !Sample.zip
+
+/lab/frames/
+/lab/*.mp4
+/lab/index.html

@@ -1,0 +1,20 @@
+{
+  "benchmark": "InstruBench",
+  "version": "0.1",
+  "task_ids": [
+    "door",
+    "lid",
+    "insert",
+    "remove",
+    "stage",
+    "plate",
+    "pan"
+  ],
+  "seeds": [
+    0,
+    5
+  ],
+  "policy": "check",
+  "control_hz": 20,
+  "gui": false
+}

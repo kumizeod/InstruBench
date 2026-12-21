@@ -1,0 +1,112 @@
+[
+  {
+    "task": "insert",
+    "seed": 9,
+    "policy": "gentle",
+    "success": true,
+    "steps": 33,
+    "failed": [],
+    "stable_steps": 6
+  },
+  {
+    "task": "insert",
+    "seed": 0,
+    "policy": "gentle",
+    "success": true,
+    "steps": 33,
+    "failed": [],
+    "stable_steps": 6
+  },
+  {
+    "task": "insert",
+    "seed": 1,
+    "policy": "gentle",
+    "success": true,
+    "steps": 32,
+    "failed": [],
+    "stable_steps": 6
+  },
+  {
+    "task": "insert",
+    "seed": 2,
+    "policy": "gentle",
+    "success": true,
+    "steps": 30,
+    "failed": [],
+    "stable_steps": 6
+  },
+  {
+    "task": "insert",
+    "seed": 3,
+    "policy": "gentle",
+    "success": true,
+    "steps": 33,
+    "failed": [],
+    "stable_steps": 6
+  },
+  {
+    "task": "insert",
+    "seed": 4,
+    "policy": "gentle",
+    "success": true,
+    "steps": 32,
+    "failed": [],
+    "stable_steps": 6
+  },
+  {
+    "task": "insert",
+    "seed": 5,
+    "policy": "gentle",
+    "success": true,
+    "steps": 34,
+    "failed": [],
+    "stable_steps": 6
+  },
+  {
+    "task": "insert",
+    "seed": 6,
+    "policy": "gentle",
+    "success": true,
+    "steps": 34,
+    "failed": [],
+    "stable_steps": 6
+  },
+  {
+    "task": "insert",
+    "seed": 7,
+    "policy": "gentle",
+    "success": false,
+    "steps": 60,
+    "failed": [
+      "still"
+    ],
+    "stable_steps": 0
+  },
+  {
+    "task": "insert",
+    "seed": 8,
+    "policy": "gentle",
+    "success": true,
+    "steps": 33,
+    "failed": [],
+    "stable_steps": 6
+  },
+  {
+    "task": "insert",
+    "seed": 10,
+    "policy": "gentle",
+    "success": true,
+    "steps": 34,
+    "failed": [],
+    "stable_steps": 6
+  },
+  {
+    "task": "insert",
+    "seed": 11,
+    "policy": "gentle",
+    "success": true,
+    "steps": 33,
+    "failed": [],
+    "stable_steps": 6
+  }
+]
