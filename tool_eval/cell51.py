@@ -54,6 +54,9 @@ def build(s, c, design, home):
         from challenges.geometry import decorate
         X.PhysxRigidBodyAPI.Apply(p).CreateDisableGravityAttr(True)
         decorate(s,c)
+        if c.get("challenge_level"):
+            from challenges.physics import configure
+            configure(s,c,p,origin)
         bench_base(s,c,design,1)
         return base, {"Target": (np.array(origin), np.array(a["direction"]))}
 

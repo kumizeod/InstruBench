@@ -5,7 +5,7 @@ Real2Sim 仪器重建工作台。支持 RGB-D 采集、相机配准、几何重�
 ## 仿真任务
 
 - [实验室七项交互](lab/README.md) 涵盖离心机、显微镜和天平。离心管采用虚拟夹持。
-- [家庭与工业空爪挑战](challenges/README.md) 使用二指夹爪直接尝试接近硬币、电池、复位键、垫圈、螺钉和定位销。
+- [家庭与工业空爪挑战](challenges/README.md) 使用二指夹爪直接尝试接近硬币、电池、复位键、垫圈、螺钉和定位销。参见[六场景 Level 1–3 运行与评分](challenges/LEVELS.md)。
 - [三级评测台架](tool_eval/LEVELS.md) 单独提供功能、扰动和 Agent 接口测试。
 
 ## 仪器目录

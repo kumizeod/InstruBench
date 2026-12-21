@@ -1,0 +1,433 @@
+{
+  "simulator": "Isaac Sim 5.1",
+  "seed": 3107,
+  "policy": "SR5 + RG75 bare direct approach",
+  "runs": [
+    {
+      "status": "collision",
+      "success": false,
+      "grip": false,
+      "collision": true,
+      "touched": false,
+      "time_s": 1.76875,
+      "path_m": 0.11933807726462868,
+      "error": null,
+      "task": "H1",
+      "case": "01",
+      "condition": "standard",
+      "level": 1
+    },
+    {
+      "status": "collision",
+      "success": false,
+      "grip": false,
+      "collision": true,
+      "touched": false,
+      "time_s": 1.9770833333333333,
+      "path_m": 0.11935719210785939,
+      "error": null,
+      "task": "H2",
+      "case": "01",
+      "condition": "standard",
+      "level": 1
+    },
+    {
+      "status": "collision",
+      "success": false,
+      "grip": false,
+      "collision": true,
+      "touched": false,
+      "time_s": 1.9916666666666667,
+      "path_m": 0.11933035227805681,
+      "error": null,
+      "task": "H3",
+      "case": "01",
+      "condition": "standard",
+      "level": 1
+    },
+    {
+      "status": "collision",
+      "success": false,
+      "grip": false,
+      "collision": true,
+      "touched": false,
+      "time_s": 1.8083333333333333,
+      "path_m": 0.11932898845022773,
+      "error": null,
+      "task": "I1",
+      "case": "01",
+      "condition": "standard",
+      "level": 1
+    },
+    {
+      "status": "collision",
+      "success": false,
+      "grip": false,
+      "collision": true,
+      "touched": false,
+      "time_s": 2.0479166666666666,
+      "path_m": 0.11932387988195035,
+      "error": null,
+      "task": "I2",
+      "case": "01",
+      "condition": "standard",
+      "level": 1
+    },
+    {
+      "status": "collision",
+      "success": false,
+      "grip": false,
+      "collision": true,
+      "touched": false,
+      "time_s": 1.9354166666666666,
+      "path_m": 0.1193344151116304,
+      "error": null,
+      "task": "I3",
+      "case": "01",
+      "condition": "standard",
+      "level": 1
+    },
+    {
+      "status": "collision",
+      "success": false,
+      "grip": false,
+      "collision": true,
+      "touched": false,
+      "time_s": 1.76875,
+      "path_m": 0.1193400222767096,
+      "error": null,
+      "task": "H1",
+      "case": "01",
+      "condition": "P2",
+      "level": 2,
+      "offset": {
+        "value": -0.0494149774312973,
+        "time_s": 1.0,
+        "unit": "rad"
+      }
+    },
+    {
+      "status": "collision",
+      "success": false,
+      "grip": false,
+      "collision": true,
+      "touched": false,
+      "time_s": 1.76875,
+      "path_m": 0.11935328234771701,
+      "error": null,
+      "task": "H1",
+      "case": "01",
+      "condition": "P3",
+      "level": 2,
+      "offset": {
+        "value": -0.0007556091295555234,
+        "time_s": 1.65,
+        "unit": "m"
+      }
+    },
+    {
+      "status": "collision",
+      "success": false,
+      "grip": false,
+      "collision": true,
+      "touched": false,
+      "time_s": 1.76875,
+      "path_m": 0.11948703154511256,
+      "error": null,
+      "task": "H1",
+      "case": "01",
+      "condition": "P1",
+      "level": 2,
+      "offset": {
+        "value": 0.003963202238082886,
+        "time_s": 1.0,
+        "unit": "m"
+      }
+    },
+    {
+      "status": "collision",
+      "success": false,
+      "grip": false,
+      "collision": true,
+      "touched": false,
+      "time_s": 1.9770833333333333,
+      "path_m": 0.1193578537419519,
+      "error": null,
+      "task": "H2",
+      "case": "01",
+      "condition": "P2",
+      "level": 2,
+      "offset": {
+        "value": -0.04941420257091522,
+        "time_s": 1.0,
+        "unit": "rad"
+      }
+    },
+    {
+      "status": "collision",
+      "success": false,
+      "grip": false,
+      "collision": true,
+      "touched": false,
+      "time_s": 1.9770833333333333,
+      "path_m": 0.11938378608810168,
+      "error": null,
+      "task": "H2",
+      "case": "01",
+      "condition": "P3",
+      "level": 2,
+      "offset": {
+        "value": -0.0007550792142865248,
+        "time_s": 1.65,
+        "unit": "m"
+      }
+    },
+    {
+      "status": "collision",
+      "success": false,
+      "grip": false,
+      "collision": true,
+      "touched": false,
+      "time_s": 1.9770833333333333,
+      "path_m": 0.11959924364397452,
+      "error": null,
+      "task": "H2",
+      "case": "01",
+      "condition": "P1",
+      "level": 2,
+      "offset": {
+        "value": 0.003963083028793335,
+        "time_s": 1.0,
+        "unit": "m"
+      }
+    },
+    {
+      "status": "collision",
+      "success": false,
+      "grip": false,
+      "collision": true,
+      "touched": false,
+      "time_s": 1.9916666666666667,
+      "path_m": 0.11933107666667175,
+      "error": null,
+      "task": "H3",
+      "case": "01",
+      "condition": "P2",
+      "level": 2,
+      "offset": {
+        "value": -0.049414992332458496,
+        "time_s": 1.0,
+        "unit": "rad"
+      }
+    },
+    {
+      "status": "collision",
+      "success": false,
+      "grip": false,
+      "collision": true,
+      "touched": false,
+      "time_s": 1.9916666666666667,
+      "path_m": 0.11935859141711114,
+      "error": null,
+      "task": "H3",
+      "case": "01",
+      "condition": "P3",
+      "level": 2,
+      "offset": {
+        "value": -0.0007547796703875065,
+        "time_s": 1.65,
+        "unit": "m"
+      }
+    },
+    {
+      "status": "collision",
+      "success": false,
+      "grip": false,
+      "collision": true,
+      "touched": false,
+      "time_s": 1.9916666666666667,
+      "path_m": 0.11958039479513119,
+      "error": null,
+      "task": "H3",
+      "case": "01",
+      "condition": "P1",
+      "level": 2,
+      "offset": {
+        "value": 0.0039632320404052734,
+        "time_s": 1.0,
+        "unit": "m"
+      }
+    },
+    {
+      "status": "collision",
+      "success": false,
+      "grip": false,
+      "collision": true,
+      "touched": false,
+      "time_s": 1.8083333333333333,
+      "path_m": 0.1193312702910102,
+      "error": null,
+      "task": "I1",
+      "case": "01",
+      "condition": "P2",
+      "level": 2,
+      "offset": {
+        "value": -0.049414217472076416,
+        "time_s": 1.0,
+        "unit": "rad"
+      }
+    },
+    {
+      "status": "collision",
+      "success": false,
+      "grip": false,
+      "collision": true,
+      "touched": false,
+      "time_s": 1.8083333333333333,
+      "path_m": 0.11934720377895558,
+      "error": null,
+      "task": "I1",
+      "case": "01",
+      "condition": "P3",
+      "level": 2,
+      "offset": {
+        "value": -0.0007556760683655739,
+        "time_s": 1.65,
+        "unit": "m"
+      }
+    },
+    {
+      "status": "collision",
+      "success": false,
+      "grip": false,
+      "collision": true,
+      "touched": false,
+      "time_s": 1.8083333333333333,
+      "path_m": 0.11950374097760075,
+      "error": null,
+      "task": "I1",
+      "case": "01",
+      "condition": "P1",
+      "level": 2,
+      "offset": {
+        "value": 0.00396314263343811,
+        "time_s": 1.0,
+        "unit": "m"
+      }
+    },
+    {
+      "status": "collision",
+      "success": false,
+      "grip": false,
+      "collision": true,
+      "touched": false,
+      "time_s": 2.0479166666666666,
+      "path_m": 0.1193241609054224,
+      "error": null,
+      "task": "I2",
+      "case": "01",
+      "condition": "P2",
+      "level": 2,
+      "offset": {
+        "value": -0.049414992332458496,
+        "time_s": 1.0,
+        "unit": "rad"
+      }
+    },
+    {
+      "status": "collision",
+      "success": false,
+      "grip": false,
+      "collision": true,
+      "touched": false,
+      "time_s": 2.0479166666666666,
+      "path_m": 0.11935371702405852,
+      "error": null,
+      "task": "I2",
+      "case": "01",
+      "condition": "P3",
+      "level": 2,
+      "offset": {
+        "value": -0.0007548704743385315,
+        "time_s": 1.65,
+        "unit": "m"
+      }
+    },
+    {
+      "status": "collision",
+      "success": false,
+      "grip": false,
+      "collision": true,
+      "touched": false,
+      "time_s": 2.0479166666666666,
+      "path_m": 0.1195989825435285,
+      "error": null,
+      "task": "I2",
+      "case": "01",
+      "condition": "P1",
+      "level": 2,
+      "offset": {
+        "value": 0.0039632320404052734,
+        "time_s": 1.0,
+        "unit": "m"
+      }
+    },
+    {
+      "status": "collision",
+      "success": false,
+      "grip": false,
+      "collision": true,
+      "touched": false,
+      "time_s": 1.9354166666666666,
+      "path_m": 0.11933537158995909,
+      "error": null,
+      "task": "I3",
+      "case": "01",
+      "condition": "P2",
+      "level": 2,
+      "offset": {
+        "value": -0.049414947628974915,
+        "time_s": 1.0,
+        "unit": "rad"
+      }
+    },
+    {
+      "status": "collision",
+      "success": false,
+      "grip": false,
+      "collision": true,
+      "touched": false,
+      "time_s": 1.9354166666666666,
+      "path_m": 0.11935912182674331,
+      "error": null,
+      "task": "I3",
+      "case": "01",
+      "condition": "P3",
+      "level": 2,
+      "offset": {
+        "value": -0.0007550977024948224,
+        "time_s": 1.65,
+        "unit": "m"
+      }
+    },
+    {
+      "status": "collision",
+      "success": false,
+      "grip": false,
+      "collision": true,
+      "touched": false,
+      "time_s": 1.9354166666666666,
+      "path_m": 0.11955517892857705,
+      "error": null,
+      "task": "I3",
+      "case": "01",
+      "condition": "P1",
+      "level": 2,
+      "offset": {
+        "value": 0.003963202238082886,
+        "time_s": 1.0,
+        "unit": "m"
+      }
+    }
+  ]
+}
