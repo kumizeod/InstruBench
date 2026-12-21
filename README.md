@@ -1,12 +1,21 @@
-# InstruBench
+# InstruBench · Isaac Sim 5.1
 
 Real2Sim 仪器重建工作台。支持 RGB-D 采集、相机配准、几何重建、实拍贴图和 OpenUSD 导出，也可以导入已有的 CAD 模型。
 
-## 仿真任务
+## Isaac Sim 5.1 仿真入口
 
-- [实验室七项交互](lab/README.md) 涵盖离心机、显微镜和天平。离心管采用虚拟夹持。
-- [家庭与工业空爪挑战](challenges/README.md) 使用二指夹爪直接尝试接近硬币、电池、复位键、垫圈、螺钉和定位销。参见[六场景 Level 1–3 运行与评分](challenges/LEVELS.md)。
-- [三级评测台架](tool_eval/LEVELS.md) 单独提供功能、扰动和 Agent 接口测试。
+仿真任务使用 **NVIDIA Isaac Sim 5.1** 和 Python 3.11。原有 Real2Sim 工作台的安装和使用步骤见[开始使用](开始使用.md)。
+
+| 场景 | 任务 | 运行与评分 |
+| --- | --- | --- |
+| [实验室](lab/README.md) | 离心机、显微镜、天平共七项独立交互，取管使用虚拟夹持 | 在仓库根目录执行 `./lab/run.sh --list` 查看任务，按各项成功判据评分 |
+| [家庭空爪挑战](challenges/README.md) | H1 沙发缝取硬币、H2 遥控器取电池、H3 按路由器复位键 | [三级评测](challenges/LEVELS.md) |
+| [工业空爪挑战](challenges/README.md) | I1 机床槽取垫圈、I2 松沉孔螺钉、I3 拔夹具定位销 | [三级评测](challenges/LEVELS.md) |
+| [原有工具评测台架](tool_eval/DOMAINS.md) | H02、H04、H07、I02、I03、I07，比较裸夹爪和工具操作 | [评分方法](tool_eval/README.md) · [三级评测指南](tool_eval/LEVELS.md) |
+
+家庭和工业空爪挑战均使用 SR5 和 RG75 二指夹爪，不安装工具。Level 1 测试标称条件下的功能，Level 2 对同一控制器施加三种独立扰动。Level 3 提供 RGB-D Agent 接口，尚未实测。
+
+空爪挑战与工具台架的编号各自独立。例如，`H2` 是取电池，`H02` 是拉开收纳盒滑盖。运行时请使用对应目录下的命令。
 
 ## 仪器目录
 
@@ -136,9 +145,3 @@ inventory.py 从训练视角中选最多六张，生成 registered/inventory.jso
 在重建环境执行 python benchmark.py，从 AstraExample/scene/lab.usda 读取网格。基准把解析模型表面按面积采样 50,000 点，排除贴桌底面，不额外做刚体配准，并反向采样网格。输出见 AstraExample/geometry.json。该解析测试的真值到网格 P95 为 0.765 mm，反向为 0.708 mm，外包尺寸误差为 +7.07、+7.38、+1.66 mm。留出视角深度差 P95 为 2.57 mm，配对覆盖率为 91.78%。虽然训练不提供真值尺寸或真值掩膜，模拟深度只在仪器表面有值，背景深度为空，而且姿态与生成器共享，明显比现场容易。不得据此宣称 335 实机达到毫米级。
 
 若要利用缓存重新构建，执行 python build.py AstraExample --out Rebuilt335。拟合采用三近邻观测支持过滤，默认阈值为 max(2 mm, 1.15 × 体素边长)，可通过部件的 support_radius_m 改动。调参后应另留新的测试视角。原始几何和纹理的误差来源不同，最终验收应以独立基准件和关键特征测量值为准。
-
-## Isaac Sim 5.1 交互与评测
-
-[实验室七项任务](lab/README.md) 覆盖离心机、显微镜和天平。录制和评分均使用虚拟夹持取出离心管。运行 `cd lab && ./run.sh --list` 查看任务。
-
-[家庭与工业六任务](tool_eval/DOMAINS.md) 提供裸夹爪对照与工具操作评测。参见[评分方法](tool_eval/README.md)和[三级评测指南](tool_eval/LEVELS.md)。
