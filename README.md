@@ -8,7 +8,7 @@ Real2Sim 仪器重建工作台。支持 RGB-D 采集、相机配准、几何重�
 
 | 场景 | 任务 | 运行与评分 |
 | --- | --- | --- |
-| [实验室](lab/README.md) | 离心机、显微镜、天平共七项独立交互，取管使用虚拟夹持 | 在仓库根目录执行 `./lab/run.sh --list` 查看任务，按各项成功判据评分 |
+| [实验室](lab/README.md) | 离心机、显微镜、天平共七项独立交互，取管使用虚拟夹持。仅离心机四项提供 [Level 3 三视角 RGB-D](lab/README.md#离心机-level-3-三视角-rgb-d) | 在仓库根目录执行 `./lab/run.sh --list` 查看任务，按各项成功判据评分 |
 | [家庭空爪挑战](challenges/README.md) | H1 沙发缝取硬币、H2 遥控器取电池、H3 按路由器复位键 | [三级评测](challenges/LEVELS.md) |
 | [工业空爪挑战](challenges/README.md) | I1 机床槽取垫圈、I2 松沉孔螺钉、I3 拔夹具定位销 | [三级评测](challenges/LEVELS.md) |
 | [原有工具评测台架](tool_eval/DOMAINS.md) | H02、H04、H07、I02、I03、I07，比较裸夹爪和工具操作 | [评分方法](tool_eval/README.md) · [三级评测指南](tool_eval/LEVELS.md) |

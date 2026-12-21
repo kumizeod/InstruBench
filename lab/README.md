@@ -37,7 +37,35 @@ Isaac Sim 5.1 上的三台仪器、七项独立交互任务。当前用于核对
 
 四项物体操作还要求速度低于 2 mm/s、角速度低于 3°/s。承托依据对应碰撞体的非零接触冲量，额外检查位置和速度。插拔孔位为 1 + seed % 12。插拔时外盖已开、内盖已移除，以便独立评测。管身和管帽的圆柱碰撞用 48 边凸包近似，保留球形底部，避免 Isaac Sim 5.1 原生圆柱与三角网格报告接触时出现面索引告警。
 
-## 接入策略
+## 离心机 Level 3 三视角 RGB-D
+
+在仓库根目录放置可导入的 `my_policy.py`，执行以下命令。每次指定新的输出目录，省略 `--task` 时运行全部四项离心机任务。显微镜和天平不使用这套机位。
+
+```bash
+./lab/run.sh --level 3 --task door lid insert remove --agent my_policy:Policy --out results-ct-l3
+```
+
+Isaac Sim 5.1 在每个控制步暂停物理推进，渲染三路图像。机位按实拍构图近似设置，未使用实机内外参标定。两个外部机位固定，分别从桌面后上方和前侧观察离心机。第三路模拟腕部近景，开门时面向操作面板，其他任务初始面向转子区域，虚拟夹持期间跟随夹持点，释放后保留最后机位。场景沿用虚拟夹持，没有实体机械臂和指尖遮挡。
+
+策略每回合在独立 Python 进程中初始化，调用无参 `reset()`。每步 `act(obs)` 只收到 [三路 RGB-D](ct_level3/__init__.py)。每路包含 640 × 360 的 RGB 和相机到表面的距离。缺帧即停止，不回退到状态策略。示例仅解码图像，返回空动作。
+
+```python
+import numpy as np
+
+class Policy:
+    def reset(self):
+        pass
+
+    def act(self, obs):
+        for view in (obs.overhead, obs.side, obs.wrist):
+            rgb = np.frombuffer(view.rgb, "u1").reshape(360, 640, 3)
+            depth_m = np.frombuffer(view.depth_m, "<f4").reshape(360, 640)
+        return {}
+```
+
+动作沿用下表中的任务接口。输入通道不传任务文本、编号、种子、关节、位姿、目标、接触、奖励、判定或相机参数。仿真端仍记录状态供评分和离线复核。进程隔离不限制同一用户的文件访问，只运行可信策略，评测时不得读取日志。运行 `python -m unittest lab.test_ct_level3` 可离线检查输入格式与任务范围。
+
+## 原有状态策略接口（非 Level 3）
 
 在自定义 Python 文件中定义 `act(obs)`，每步返回一项 JSON 兼容动作或空字典。模块在每回合重新加载。示例见 example_policy.py。只运行可信代码，当前进程未隔离策略。obs 包含 task、seed、step、目标和相关物理状态，详见 verified 内各任务第一条记录。
 
