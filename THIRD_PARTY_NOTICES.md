@@ -615,3 +615,7 @@ and commit the regenerated file together with the copied license texts.
 ## Tool evaluation hardware
 
 [bd_warehouse](https://github.com/gumyr/bd_warehouse) 0.4.0, fastener.py Copyright 2024 Gumyr, bearing.py Copyright 2022 Gumyr. Apache License 2.0, see [license copy](tool_eval/hardware/LICENSE). Six derived parts in tool_eval/hardware were tessellated, translated to a top-centred origin, converted from millimetres to metres and exported as USD. Parameters are in export.py.
+
+## Franka FR3 V2 and BrainCo Revo 2
+
+The combined assets under [robot/fr3v2_revo2](robot/fr3v2_revo2/README.md) derive from Franka Robotics franka_description and BrainCoTech revo2_description under Apache-2.0. The directory includes the upstream licenses, Franka NOTICE, pinned revisions and modification notes.

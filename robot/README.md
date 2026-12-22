@@ -1,4 +1,9 @@
-# xMate SR5 + RG75-300 hand
+# 机器人模型
+
+- [Franka FR3 V2 + BrainCo Revo 2](fr3v2_revo2/README.md) 提供 Isaac Sim 5.1 左右手组合 USD 和 URDF。
+- 原有 xMate SR5 + RG75-300 组合见下文。
+
+## xMate SR5 + RG75-300 hand
 
 珞石 xMate SR5 六轴机械臂 + 钧舵 RG75-300 夹爪（含 40×18×12 mm 照片重建黑色直指）的 Isaac Sim 6.1 组合资产。
 

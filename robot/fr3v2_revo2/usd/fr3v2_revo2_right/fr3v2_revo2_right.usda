@@ -1,0 +1,308 @@
+#usda 1.0
+(
+    defaultPrim = "fr3v2_revo2_right"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "fr3v2_revo2_right" (
+    variants = {
+        string Physics = "PhysX"
+        string Robot = "Robot"
+        string Sensor = "Sensors"
+    }
+    prepend variantSets = ["Physics", "Sensor", "Robot"]
+)
+{
+    over "joints"
+    {
+        over "fr3v2_joint1"
+        {
+            float drive:angular:physics:damping = 50
+            float drive:angular:physics:targetPosition = 0
+        }
+
+        over "fr3v2_joint2"
+        {
+            float drive:angular:physics:damping = 50
+            float drive:angular:physics:targetPosition = -40
+        }
+
+        over "fr3v2_joint3"
+        {
+            float drive:angular:physics:damping = 50
+            float drive:angular:physics:targetPosition = 0
+        }
+
+        over "fr3v2_joint4"
+        {
+            float drive:angular:physics:damping = 50
+            float drive:angular:physics:targetPosition = -130
+        }
+
+        over "fr3v2_joint5"
+        {
+            float drive:angular:physics:damping = 50
+            float drive:angular:physics:targetPosition = 0
+        }
+
+        over "fr3v2_joint6"
+        {
+            float drive:angular:physics:damping = 50
+            float drive:angular:physics:targetPosition = 90
+        }
+
+        over "fr3v2_joint7"
+        {
+            float drive:angular:physics:damping = 50
+            float drive:angular:physics:targetPosition = 45
+        }
+
+        over "right_index_proximal_joint"
+        {
+            float drive:angular:physics:damping = 200
+            float drive:angular:physics:stiffness = 10000
+        }
+
+        over "right_index_distal_joint"
+        {
+            custom float physxMimicJoint:rotY:dampingRatio = 0
+            custom float physxMimicJoint:rotY:naturalFrequency = 0
+        }
+
+        over "right_middle_proximal_joint"
+        {
+            float drive:angular:physics:damping = 200
+            float drive:angular:physics:stiffness = 10000
+        }
+
+        over "right_middle_distal_joint"
+        {
+            custom float physxMimicJoint:rotY:dampingRatio = 0
+            custom float physxMimicJoint:rotY:naturalFrequency = 0
+        }
+
+        over "right_pinky_proximal_joint"
+        {
+            float drive:angular:physics:damping = 200
+            float drive:angular:physics:stiffness = 10000
+        }
+
+        over "right_pinky_distal_joint"
+        {
+            custom float physxMimicJoint:rotY:dampingRatio = 0
+            custom float physxMimicJoint:rotY:naturalFrequency = 0
+        }
+
+        over "right_ring_proximal_joint"
+        {
+            float drive:angular:physics:damping = 200
+            float drive:angular:physics:stiffness = 10000
+        }
+
+        over "right_ring_distal_joint"
+        {
+            custom float physxMimicJoint:rotY:dampingRatio = 0
+            custom float physxMimicJoint:rotY:naturalFrequency = 0
+        }
+
+        over "right_thumb_metacarpal_joint"
+        {
+            float drive:angular:physics:damping = 200
+            float drive:angular:physics:stiffness = 10000
+        }
+
+        over "right_thumb_proximal_joint"
+        {
+            float drive:angular:physics:damping = 200
+            float drive:angular:physics:stiffness = 10000
+        }
+
+        over "right_thumb_distal_joint"
+        {
+            custom float physxMimicJoint:rotX:dampingRatio = 0
+            custom float physxMimicJoint:rotX:naturalFrequency = 0
+        }
+    }
+
+    over "fr3v2_link1"
+    {
+        quatd xformOp:orient = (1, 0, 0, 0)
+        double3 xformOp:translate = (0, 0, 0.3330000042915344)
+    }
+
+    over "fr3v2_link2"
+    {
+        quatd xformOp:orient = (-0.6644630130168744, 0.6644630357604748, 0.24184476678697203, 0.24184475850897844)
+        double3 xformOp:translate = (0, -4.1359030627651384e-25, 0.3330000042915344)
+    }
+
+    over "fr3v2_link3"
+    {
+        quatd xformOp:orient = (0.9396926207859084, 0, -0.34202014332566855, 1.1706850764980467e-8)
+        double3 xformOp:translate = (-0.20312087485278618, 1.630455415130982e-8, 0.5750700366282209)
+    }
+
+    over "fr3v2_link4"
+    {
+        quatd xformOp:orient = (0.5000000012527944, 0.49999999874719886, 0.5000000749318234, -0.4999999250681725)
+        double3 xformOp:translate = (-0.1399222229066085, 1.811969254228251e-8, 0.6281000021671596)
+    }
+
+    over "fr3v2_link5"
+    {
+        quatd xformOp:orient = (0.7071067811865388, -7.347798199442875e-8, 0.7071067811865301, 1.7767586235493945e-7)
+        double3 xformOp:translate = (0.24407778043125283, 7.368921485124993e-8, 0.7105999756430964)
+    }
+
+    over "fr3v2_link6"
+    {
+        quatd xformOp:orient = (0.7071067290876035, 0.7071068332854837, 5.387066478950419e-8, 5.387066281926559e-8)
+        double3 xformOp:translate = (0.24407778043125283, 7.368921485124995e-8, 0.7105999756430965)
+    }
+
+    over "fr3v2_link7"
+    {
+        quatd xformOp:orient = (2.5618193384342702e-8, 0.9238795616658769, -0.3826833619796743, 1.061140999760328e-8)
+        double3 xformOp:translate = (0.3320777501520923, 8.70977039726939e-8, 0.7105999756430974)
+    }
+
+    over "right_hand_base_link"
+    {
+        quatd xformOp:orient = (2.5618193384342702e-8, 0.9238795616658769, -0.3826833619796743, 1.061140999760328e-8)
+        double3 xformOp:translate = (0.33207775015209406, 8.11637121955755e-8, 0.6035999823188176)
+    }
+
+    over "right_index_proximal_link"
+    {
+        quatd xformOp:orient = (0.0782901524597916, 0.9481111700860059, -0.3036623507328662, 0.05239310959808986)
+        double3 xformOp:translate = (0.30967229977082483, -0.019409940330218006, 0.5227239906202923)
+    }
+
+    over "right_index_distal_link"
+    {
+        quatd xformOp:orient = (0.0782901524597916, 0.9481111700860059, -0.3036623507328662, 0.05239310959808986)
+        double3 xformOp:translate = (0.31132994410428055, -0.025178741661343665, 0.4912919583550737)
+    }
+
+    over "right_index_touch_link"
+    {
+        quatd xformOp:orient = (-0.5906921485034107, 0.7066223869071375, 0.026264764722390983, 0.3886872137749864)
+        double3 xformOp:translate = (0.32428091653646546, -0.03760829690961545, 0.4705321381062802)
+    }
+
+    over "right_middle_proximal_link"
+    {
+        quatd xformOp:orient = (0.04474043640720823, 0.9313133016821091, -0.35606498098771683, 0.06222183518893211)
+        double3 xformOp:translate = (0.32173440605287573, -0.0038708415093098025, 0.5186069777346014)
+    }
+
+    over "right_middle_distal_link"
+    {
+        quatd xformOp:orient = (0.04474043640720823, 0.9313133016821091, -0.35606498098771683, 0.06222183518893211)
+        double3 xformOp:translate = (0.3248437016178766, -0.008593697076782827, 0.4820416145893858)
+    }
+
+    over "right_middle_touch_link"
+    {
+        quatd xformOp:orient = (0.12735823734555096, 0.8904472075487375, -0.3355053767891177, 0.2798567349457256)
+        double3 xformOp:translate = (0.33887939454342364, -0.022494201055474103, 0.4581250728302186)
+    }
+
+    over "right_pinky_proximal_link"
+    {
+        quatd xformOp:orient = (-0.018891822499513003, 0.885253567682388, -0.45567127406148944, 0.09128477388606339)
+        double3 xformOp:translate = (0.351176278660236, 0.022431342071377827, 0.5249059951358019)
+    }
+
+    over "right_pinky_distal_link"
+    {
+        quatd xformOp:orient = (-0.018891822499513003, 0.885253567682388, -0.45567127406148944, 0.09128477388606339)
+        double3 xformOp:translate = (0.3563625592247819, 0.02098877582894338, 0.4964100278276507)
+    }
+
+    over "right_pinky_touch_link"
+    {
+        quatd xformOp:orient = (0.08898007275107234, 0.8388377526764353, -0.447298290915132, 0.29725075320739497)
+        double3 xformOp:translate = (0.36809885421031796, 0.008586842498793767, 0.4776762290578856)
+    }
+
+    over "right_ring_proximal_link"
+    {
+        quatd xformOp:orient = (0.01213921528389908, 0.9103549939349117, -0.4067687443305392, 0.0751372950392464)
+        double3 xformOp:translate = (0.3358721572308922, 0.010400129704821806, 0.519617990927844)
+    }
+
+    over "right_ring_distal_link"
+    {
+        quatd xformOp:orient = (0.01213921528389908, 0.9103549939349117, -0.4067687443305392, 0.0751372950392464)
+        double3 xformOp:translate = (0.3403146212173461, 0.007487113466946818, 0.4850235148664019)
+    }
+
+    over "right_ring_touch_link"
+    {
+        quatd xformOp:orient = (0.10761855254990652, 0.8670362625315445, -0.3924619977195539, 0.28747164546850645)
+        double3 xformOp:translate = (0.3537775785932283, -0.006087755462660369, 0.46153392115970165)
+    }
+
+    over "right_thumb_metacarpal_link"
+    {
+        quatd xformOp:orient = (2.6417628484194737e-8, 0.9527098946329207, -0.30388132003880886, 8.426313519105757e-9)
+        double3 xformOp:translate = (0.32200289351214323, -0.018021242949001107, 0.5757749854163252)
+    }
+
+    over "right_thumb_proximal_link"
+    {
+        quatd xformOp:orient = (-0.03497635063051141, 0.917832891064634, -0.36898697324679863, 0.1421550299872435)
+        double3 xformOp:translate = (0.3137651554437413, -0.02962069043419388, 0.5757749860596058)
+    }
+
+    over "right_thumb_distal_link"
+    {
+        quatd xformOp:orient = (-0.03497635063051141, 0.917832891064634, -0.36898697324679863, 0.1421550299872435)
+        double3 xformOp:translate = (0.27906073753228616, -0.06733371996491769, 0.5669811572795074)
+    }
+
+    over "right_thumb_touch_link"
+    {
+        quatd xformOp:orient = (-0.004329685322427999, 0.9184888753349612, -0.37352505951777454, 0.12976312890482497)
+        double3 xformOp:translate = (0.2720569022590797, -0.07764937347620807, 0.5573010655168442)
+    }
+    variantSet "Physics" = {
+        "None" (
+            prepend references = @configuration/fr3v2_revo2_right_base.usd@
+        ) {
+            over "joints" (
+                active = false
+            )
+            {
+            }
+
+        }
+        "PhysX" (
+            prepend payload = @configuration/fr3v2_revo2_right_physics.usd@
+        ) {
+
+        }
+    }
+    variantSet "Sensor" = {
+        "None" {
+
+        }
+        "Sensors" (
+            prepend payload = @configuration/fr3v2_revo2_right_sensor.usd@
+        ) {
+
+        }
+    }
+    variantSet "Robot" = {
+        "None" {
+
+        }
+        "Robot" (
+            prepend payload = @configuration/fr3v2_revo2_right_robot.usd@
+        ) {
+
+        }
+    }
+}
